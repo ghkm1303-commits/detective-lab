@@ -1,0 +1,1 @@
+export { auth, db } from './firebase-config'; // if your Firestore export has another name, change it here

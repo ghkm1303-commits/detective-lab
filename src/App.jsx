@@ -14,19 +14,31 @@ import ParasiteClassSelector from './components/parasitology/ParasiteClassSelect
 import ParasiteGame from './components/parasitology/ParasiteGame';
 import ParasiteDirectory from './components/parasitology/ParasiteDirectory';
 import ParasiteLessonSelector from './components/parasitology/ParasiteLessonSelector';
+import PharmacognosyClassSelector from './components/pharmacognosy/PharmacognosyClassSelector';
+import PharmacognosyGame from './components/pharmacognosy/PharmacognosyGame';
+import PharmacognosyDirectory from './components/pharmacognosy/PharmacognosyDirectory';
+import PharmacognosyLessonSelector from './components/pharmacognosy/PharmacognosyLessonSelector';
 import PharmaClassSelector from './components/pharmacology/PharmaClassSelector';
 import PharmaGame from './components/pharmacology/PharmaGame';
 import PharmaDirectory from './components/pharmacology/PharmaDirectory';
+import ChemistrySelector from './components/chemistry/ChemistrySelector';
+import ChemistryGame from './components/chemistry/ChemistryGame';
+import ChemistryDirectory from './components/chemistry/ChemistryDirectory';
 import parasitesData from './data/parasites.json';
+import pharmacognosyData from './data/pharmacognosy.json';
 import pharmaV2Data from './data/pharmacology_drugs_v2.json';
+import chemistryData from './data/therapeutic_chemistry.json';
 import './App.css';
 import Logo from './components/Logo';
+import TrialBanner from './components/TrialBanner';
+import { useAuth } from './hooks/useAuth';
+import { useTrialStatus } from './hooks/useTrialStatus';
 import { isAdmin } from './utils/admin';
 import { getAccessStatus, requestAccess, submitPaymentConfirmation, getReference } from './utils/subscription';
 
 // Accès sur approbation + abonnement : chaque nouveau compte voit la page des tarifs et envoie une
-// demande d'accès que l'admin traite depuis le panneau d'administration (formule 1 mois, 1 an ou
-// gratuit ; onglet Membres pour couper / redonner l'accès).
+// demande d'accès que l'admin traite depuis le panneau d'administration (formule 1 mois, 1 an,
+// essai d'1 semaine ou gratuit ; onglet Membres pour couper / redonner l'accès).
 // Mettre à false pour désactiver complètement la vérification (accès direct après connexion).
 const SUBSCRIPTION_ENABLED = true;
 
@@ -46,7 +58,9 @@ export default function App() {
   const [screen, setScreen] = useState('dashboard');
   const [authMode, setAuthMode] = useState(null);
   const [parasites] = useState(parasitesData.organisms);
+  const [pharmacognosyDrugs] = useState(pharmacognosyData.drugs);
   const [pharmaV2Drugs] = useState(pharmaV2Data.drugs);
+  const [chemistryMolecules] = useState(chemistryData.molecules);
   const [selectedClass, setSelectedClass] = useState(null);
   const [selectedFilters, setSelectedFilters] = useState(null);
   const [selectedLessons, setSelectedLessons] = useState([]);
@@ -61,6 +75,10 @@ export default function App() {
   const [subStatus, setSubStatus] = useState(null);
   const [subInfo, setSubInfo] = useState({ requestedPlan: null, paymentSent: false });
   const checkingUidRef = useRef(null);
+
+  // Essai gratuit de 24 h : profil Firestore (users/{uid}) + compte à rebours
+  const { profile: trialProfile, loading: trialProfileLoading } = useAuth();
+  const trial = useTrialStatus(trialProfile);
 
   useEffect(() => {
     setTheme('dark');
@@ -142,6 +160,22 @@ export default function App() {
   };
 
   const reference = user ? getReference(user.uid) : '';
+
+  // Badge "Free Trial" : visible uniquement pendant l'essai, pas pour l'admin ni pour un abonné actif.
+  // Placé en bas à droite pour ne jamais recouvrir la barre de navigation / la recherche.
+  const showTrialBadge = !!user && trial.isTrialActive && subStatus !== 'active' && !isAdmin(user);
+  const trialBadge = showTrialBadge ? (
+    <div style={{ position: 'fixed', bottom: 16, right: 16, zIndex: 1000, maxWidth: 'calc(100vw - 32px)' }}>
+      <TrialBanner
+        isTrialActive={trial.isTrialActive}
+        hours={trial.hours}
+        minutes={trial.minutes}
+        seconds={trial.seconds}
+        onUpgrade={() => setScreen('subscription')}
+        className="shadow-lg shadow-black/40 bg-[#0B0D0D]/90"
+      />
+    </div>
+  ) : null;
 
   // Après une inscription ou une connexion : on met à jour le nom affiché tout de suite
   // (sinon il resterait vide / égal au préfixe de l'e-mail jusqu'au rechargement de la page)
@@ -311,7 +345,7 @@ export default function App() {
 
   // ---- Vérification de l'accès (désactivée si SUBSCRIPTION_ENABLED = false) ----
   if (SUBSCRIPTION_ENABLED) {
-    if (subStatus === null) {
+    if (subStatus === null || trialProfileLoading) {
       return (
         <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '24px', color: 'var(--text-secondary)' }}>
           <Logo variant="stacked" theme={theme} />
@@ -359,7 +393,11 @@ export default function App() {
       );
     }
 
-    if (['pending', 'expired', 'suspended'].includes(subStatus)) {
+    // Un compte neuf (statut 'pending') avec un essai de 24 h en cours passe directement au jeu.
+    // Les comptes 'expired' / 'suspended' (coupés par l'admin) ne sont jamais débloqués par l'essai.
+    const trialUnlocksAccess = subStatus === 'pending' && trial.isTrialActive;
+
+    if (['pending', 'expired', 'suspended'].includes(subStatus) && !trialUnlocksAccess) {
       // Le joueur a déjà signalé son paiement : écran d'attente de vérification
       if (subInfo.paymentSent) {
         return (
@@ -389,27 +427,30 @@ export default function App() {
     }
   }
 
-  // ---- Accès normal au jeu (accès actif, ou vérification désactivée) ----
+  // ---- Accès normal au jeu (accès actif, essai en cours, ou vérification désactivée) ----
 
   // Hub : étape 1 (choix du module) si aucun module n'est choisi, sinon étape 2 (choix du mode de jeu)
   if (screen === 'dashboard') {
     return (
-      <Dashboard
-        user={user}
-        userName={userName}
-        organisms={parasites}
-        isPro={SUBSCRIPTION_ENABLED && subStatus === 'active'}
-        selectedSubject={selectedSubject}
-        onSelectModule={setSelectedSubject}
-        onSwitchModule={() => setSelectedSubject(null)}
-        onSelectMode={handleModeSelect}
-        onStats={() => setScreen('stats')}
-        onGoAdmin={() => setScreen('admin')}
-        onLogout={handleLogout}
-        onLanguageChange={handleLanguageChange}
-        theme={theme}
-        currentLang={currentLang}
-      />
+      <>
+        {trialBadge}
+        <Dashboard
+          user={user}
+          userName={userName}
+          organisms={parasites}
+          isPro={SUBSCRIPTION_ENABLED && subStatus === 'active'}
+          selectedSubject={selectedSubject}
+          onSelectModule={setSelectedSubject}
+          onSwitchModule={() => setSelectedSubject(null)}
+          onSelectMode={handleModeSelect}
+          onStats={() => setScreen('stats')}
+          onGoAdmin={() => setScreen('admin')}
+          onLogout={handleLogout}
+          onLanguageChange={handleLanguageChange}
+          theme={theme}
+          currentLang={currentLang}
+        />
+      </>
     );
   }
 
@@ -427,15 +468,52 @@ export default function App() {
   if (screen === 'stats') {
     return (
       <StatsPanel
-        user={user} userName={userName} organisms={parasites} onBack={() => setScreen('dashboard')}
-        onLogout={handleLogout} theme={theme} onThemeChange={handleThemeChange}
+        user={user}
+        userName={userName}
+        organisms={parasitesData.organisms}
+        molecules={chemistryData.molecules}
+        onBack={() => setScreen('dashboard')}
+        onLogout={handleLogout}
+        theme={theme}
         currentLang={currentLang}
+      />
+    );
+  }
+
+  // Bouton "Upgrade" du badge d'essai : page des tarifs, avec retour possible vers le hub
+  if (screen === 'subscription') {
+    if (subInfo.paymentSent) {
+      return (
+        <PendingConfirmationPage
+          userName={userName}
+          status="review"
+          plan={subInfo.requestedPlan}
+          reference={reference}
+          onCheckAgain={checkSubscription}
+          onLogout={handleLogout}
+          onBack={() => setScreen('dashboard')}
+          currentLang={currentLang}
+        />
+      );
+    }
+    return (
+      <SubscriptionPage
+        onSubmitPayment={handleSubmitPayment}
+        onCheckAgain={checkSubscription}
+        onLogout={handleLogout}
+        onBack={() => setScreen('dashboard')}
+        currentLang={currentLang}
+        userName={userName}
+        reference={reference}
+        mode="new"
       />
     );
   }
 
   return (
     <div className="app">
+      {trialBadge}
+
       {/* ---- Pharmacology (full domain-based curriculum) ---- */}
       {screen === 'classSelector' && selectedSubject === 'pharmacology_new' && (
         <PharmaClassSelector
@@ -484,6 +562,68 @@ export default function App() {
         <ParasiteDirectory
           organisms={parasites} onBack={handleBackToMode} currentLang={currentLang}
           userName={userName} onStats={() => setScreen('stats')} theme={theme} onThemeChange={handleThemeChange}
+          initialSearch={archiveSearch} initialOpenId={archiveOpenId} userId={user.uid}
+        />
+      )}
+
+      {/* ---- Therapeutic Chemistry ---- */}
+      {screen === 'classSelector' && selectedSubject === 'chimie_therapeutique' && (
+        <ChemistrySelector
+          variant="focused"
+          molecules={chemistryMolecules} chapters={chemistryData.chapters}
+          onStart={handleClassSelect} onBack={handleBackFromClassSelector}
+          currentLang={currentLang}
+        />
+      )}
+      {screen === 'lessonSelector' && selectedSubject === 'chimie_therapeutique' && (
+        <ChemistrySelector
+          variant="lesson"
+          molecules={chemistryMolecules} chapters={chemistryData.chapters}
+          onStart={handleLessonsSelected} onBack={handleBackFromLessonSelector}
+          currentLang={currentLang}
+        />
+      )}
+      {screen === 'mainGame' && selectedSubject === 'chimie_therapeutique' && (
+        <ChemistryGame
+          molecules={chemistryMolecules} chapters={chemistryData.chapters}
+          selectedFilters={selectedFilters} selectedLessons={selectedLessons} retryOrganismId={retryOrganismId} gameMode={gameMode}
+          onGameEnd={handleGameEnd} onBack={handleBackToMode} currentLang={currentLang}
+        />
+      )}
+      {screen === 'drugDirectory' && selectedSubject === 'chimie_therapeutique' && (
+        <ChemistryDirectory
+          molecules={chemistryMolecules} chapters={chemistryData.chapters}
+          onBack={handleBackToMode} currentLang={currentLang}
+          initialSearch={archiveSearch} initialOpenId={archiveOpenId} userId={user.uid}
+        />
+      )}
+
+      {/* ---- Pharmacognosy ---- */}
+      {screen === 'classSelector' && selectedSubject === 'pharmacognosy' && (
+        <PharmacognosyClassSelector
+          drugs={pharmacognosyDrugs}
+          onSelectClass={handleClassSelect} onBack={handleBackFromClassSelector}
+          currentLang={currentLang}
+        />
+      )}
+      {screen === 'lessonSelector' && selectedSubject === 'pharmacognosy' && (
+        <PharmacognosyLessonSelector
+          drugs={pharmacognosyDrugs}
+          lessons={pharmacognosyData.lessons}
+          onStart={handleLessonsSelected}
+          onBack={handleBackFromLessonSelector}
+          currentLang={currentLang}
+        />
+      )}
+      {screen === 'mainGame' && selectedSubject === 'pharmacognosy' && (
+        <PharmacognosyGame
+          drugs={pharmacognosyDrugs} selectedClass={selectedClass} selectedFilters={selectedFilters} selectedLessons={selectedLessons} retryOrganismId={retryOrganismId} gameMode={gameMode}
+          onGameEnd={handleGameEnd} onBack={handleBackToMode} currentLang={currentLang}
+        />
+      )}
+      {screen === 'drugDirectory' && selectedSubject === 'pharmacognosy' && (
+        <PharmacognosyDirectory
+          drugs={pharmacognosyDrugs} onBack={handleBackToMode} currentLang={currentLang}
           initialSearch={archiveSearch} initialOpenId={archiveOpenId} userId={user.uid}
         />
       )}

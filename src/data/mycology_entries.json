@@ -1,0 +1,1008 @@
+{
+  "organisms": [
+    {
+      "id": "mycology-introduction",
+      "lessonId": 17,
+      "names": {
+        "en": "Introduction to medical mycology",
+        "fr": "Introduction à la mycologie médicale"
+      },
+      "category": "overview",
+      "class": {
+        "en": "Overview: fungi (Regnum Fungorum) — eukaryotic, heterotrophic, non-motile organisms that feed by absorption",
+        "fr": "Vue d'ensemble : champignons (Regnum Fungorum) — organismes eucaryotes, hétérotrophes, immobiles, se nourrissant par absorption"
+      },
+      "morphology": {
+        "en": "Rigid wall made of chitin, glucans, mannoproteins and pigments (melanin in black fungi); ergosterol in the plasma membrane. Thallus (mycelium) = system of hyphae: coenocytic/siphoned hyphae (lower fungi, no septa, irregular diameter 5-15 µm) or septate hyphae (higher fungi, incomplete septa, narrow regular diameter 2-5 µm); or unicellular yeast thallus (3-10 µm). Dimorphic fungi: filamentous in vitro at 25 °C (saprophytic state), yeast-like in vivo at 37 °C (parasitic state). Sexual reproduction: zygospores (Zygomycetes), asci/ascospores (Ascomycetes), basidia/basidiospores (Basidiomycetes). Asexual reproduction (most frequent, diagnostic value): endospores in a sporangium (Mucorales) or conidia — blastospores (budding, Candida), arthrospores (thallus fragmentation, Geotrichum), phialospores (Aspergillus, Penicillium); chlamydospores = resistance spores (terminal in Candida albicans, intercalary in dermatophytes). Anamorph = asexual strain, teleomorph = sexual strain, holomorph = both; no sporulation = sterile mycelium (identification impossible)",
+        "fr": "Paroi rigide faite de chitine, glucanes, mannoprotéines et pigments (mélanine chez les champignons noirs) ; ergostérol dans la membrane plasmique. Thalle (mycélium) = système d'hyphes : filaments siphonés/coenocytiques (champignons inférieurs, sans cloison, diamètre irrégulier 5-15 µm) ou septés/cloisonnés (champignons supérieurs, cloisons incomplètes, diamètre étroit et régulier 2-5 µm) ; ou thalle levuriforme unicellulaire (3-10 µm). Champignons dimorphiques : filamenteux in vitro à 25 °C (état saprophytique), levuriformes in vivo à 37 °C (état parasitaire). Reproduction sexuée : zygospores (Zygomycètes), asques/ascospores (Ascomycètes), basides/basidiospores (Basidiomycètes). Reproduction asexuée (la plus fréquente, intérêt diagnostique) : endospores dans un sporange (Mucorales) ou conidies — blastospores (bourgeonnement, Candida), arthrospores (fragmentation du thalle, Geotrichum), phialospores (Aspergillus, Penicillium) ; chlamydospores = spores de résistance (terminales chez Candida albicans, intercalaires chez les dermatophytes). Anamorphe = souche asexuée, téléomorphe = souche sexuée, holomorphe = les deux ; absence de sporulation = mycélium stérile (identification impossible)"
+      },
+      "transmission": {
+        "en": "Routes of contamination: transcutaneous (thorn, splinter, barefoot walking — Sporothrix schenckii, mycetomas; medical acts: catheters, cardiac surgery), respiratory (inhaled spores — Aspergillus, Coccidioides, Cryptococcus), direct contact with infected human or animal (ringworm: Trichophyton violaceum, Microsporum canis), indirect contact (soil, pools, public baths — Trichophyton rubrum), haematogenous/lymphatic dissemination (systemic candidiasis). In general mycoses are NOT contagious; exceptions: ringworm (interhuman or animal-to-human) and genital candidiasis (between partners)",
+        "fr": "Voies de contamination : transcutanée (épine, écharde, marche pieds nus — Sporothrix schenckii, mycétomes ; actes médicaux : cathéters, chirurgie cardiaque), respiratoire (inhalation de spores — Aspergillus, Coccidioides, Cryptococcus), contact direct avec un humain ou un animal infecté (teignes : Trichophyton violaceum, Microsporum canis), contact indirect (sol, piscines, bains publics — Trichophyton rubrum), dissémination hématogène ou lymphatique (candidoses systémiques). En règle générale les mycoses ne sont PAS contagieuses ; exceptions : teignes (interhumaine ou animal-homme) et candidoses génitales (entre partenaires)"
+      },
+      "lifecycle": {
+        "en": "Lifestyles: saprophytes (degrade dead organic matter) — exosaprophytes live in the environment (Coccidioides immitis in desert soil, Sporothrix schenckii in plant debris), endosaprophytes colonise natural cavities of humans/animals and are usually commensal (Candida albicans), endo-exosaprophytes live in both (Cryptococcus neoformans in pigeon crop and droppings); commensals (cutaneous or digestive microbiota); pathogens (mycoses). Growth needs a carbon source (glucose, maltose), a nitrogen source (peptone), solid support (agar); mostly aerobic",
+        "fr": "Modes de vie : saprophytes (dégradent la matière organique morte) — exosaprophytes vivant dans l'environnement (Coccidioides immitis dans les sols désertiques, Sporothrix schenckii dans les débris végétaux), endosaprophytes colonisant les cavités naturelles de l'homme/animal, souvent commensaux (Candida albicans), endo-exosaprophytes vivant dans les deux (Cryptococcus neoformans dans le jabot du pigeon et les fientes) ; commensaux (microbiote cutané ou digestif) ; pathogènes (mycoses). Croissance : source de carbone (glucose, maltose), source d'azote (peptone), support solide (gélose) ; surtout aérobies"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Superficial mycoses: skin, appendages or mucosae (dermatophytosis, superficial candidiasis)",
+          "Subcutaneous mycoses: dermis, subcutaneous tissue, sometimes lymph nodes (sporotrichosis, mycetomas)",
+          "Deep mycoses: internal organs and deep tissues (deep candidiasis, deep aspergillosis)",
+          "Mycoses are generally chronic or subacute, evolving over months to years, usually afebrile except invasive/septicaemic forms (Cryptococcus, Candida)",
+          "Opportunistic fungi: predisposing factors = physiological (extreme ages), pathological (haematological malignancies, endocrinopathies, immunodeficiencies e.g. low CD4), drug-related (prolonged antibiotic therapy, corticosteroids), surgical (catheters, probes, cardiac surgery, post-tuberculous cavities → aspergilloma)",
+          "Host defences — non-specific: mucociliary clearance, sebum fatty acids, oral lysozyme, gastric acidity, mucus, phagocytosis (neutrophils key against yeasts and hyphae); specific: cellular immunity predominant (macrophage activation, IFN-γ, NO), humoral immunity minor (mostly useful for serological diagnosis, unreliable in immunocompromised)"
+        ],
+        "fr": [
+          "Mycoses superficielles : peau, phanères ou muqueuses (dermatophyties, candidoses superficielles)",
+          "Mycoses sous-cutanées : derme, tissu sous-cutané, parfois ganglions (sporotrichose, mycétomes)",
+          "Mycoses profondes : organes internes et tissus profonds (candidoses profondes, aspergilloses profondes)",
+          "Les mycoses sont généralement chroniques ou subaiguës, évoluant sur des mois voire des années, le plus souvent sans fièvre sauf dans les formes invasives/septicémiques (Cryptococcus, Candida)",
+          "Champignons opportunistes : facteurs favorisants = physiologiques (âges extrêmes), pathologiques (hémopathies malignes, endocrinopathies, déficits immunitaires ex. CD4 bas), médicamenteux (antibiothérapie prolongée, corticothérapie), chirurgicaux (cathéters, sondes, chirurgie cardiaque, cavernes post-tuberculeuses → aspergillome)",
+          "Défenses de l'organisme — non spécifiques : clairance mucociliaire, acides gras du sébum, lysozyme buccal, acidité gastrique, mucus, phagocytose (neutrophiles majeurs contre levures et hyphes) ; spécifiques : immunité cellulaire prépondérante (activation des macrophages, IFN-γ, NO), immunité humorale mineure (utile surtout au diagnostic sérologique, peu fiable chez l'immunodéprimé)"
+        ]
+      },
+      "diagnosis": {
+        "en": "Sampling before any antifungal treatment, each lesion separately, sterile material + information form. Direct examination (yeasts, filaments, spores; clearing ± stain). Culture on Sabouraud + chloramphenicol ± actidione, 25-30 °C (superficial) or 37 °C (deep). Complementary: histopathology (deep mycoses), serology (antibodies and antigens), molecular biology, MALDI-TOF; animal inoculation for some dangerous fungi",
+        "fr": "Prélèvements avant tout traitement antifongique, chaque lésion séparément, matériel stérile + fiche de renseignements. Examen direct (levures, filaments, spores ; éclaircissement ± coloration). Culture sur Sabouraud + chloramphénicol ± actidione, 25-30 °C (superficiel) ou 37 °C (profond). Examens complémentaires : anatomopathologie (mycoses profondes), sérologie (anticorps et antigènes), biologie moléculaire, MALDI-TOF ; inoculation animale pour certains champignons dangereux"
+      },
+      "treatment": {
+        "en": "Medical: topical antifungals (creams, lotions, ointments) and systemic antifungals (oral or IV according to severity); surgical: debridement/excision of deep lesions and abscesses; combined according to extent. Prevention: personal hygiene (hands, feet, skin folds), avoid prolonged humidity/maceration, disinfection of premises and clothing, protection against contaminated animals/soil/plants (shoes, gloves), manage predisposing factors, follow prescriptions and avoid antifungal self-medication",
+        "fr": "Médical : antifongiques topiques (crèmes, lotions, pommades) et systémiques (voie orale ou IV selon la gravité) ; chirurgical : débridement/excision des lésions profondes et des abcès ; combiné selon l'étendue. Prévention : hygiène personnelle (mains, pieds, plis cutanés), éviter l'humidité prolongée et la macération, désinfection des locaux et vêtements, protection lors des contacts avec animaux/sols/végétaux contaminés (chaussures, gants), maîtrise des facteurs favorisants, respect des prescriptions et pas d'automédication antifongique"
+      },
+      "geographicDistribution": {
+        "en": "Cosmopolitan mycoses (aspergillosis, candidiasis, cryptococcosis, dermatophytoses) vs geographically limited mycoses (coccidioidomycosis, histoplasmoses); with international travel, limited mycoses can now appear anywhere",
+        "fr": "Mycoses cosmopolites (aspergillose, candidose, cryptococcose, dermatophyties) vs mycoses géographiquement limitées (coccidioïdomycose, histoplasmoses) ; avec les échanges internationaux, les mycoses limitées peuvent apparaître n'importe où"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "candida-spp",
+      "lessonId": 18,
+      "names": {
+        "en": "Candida albicans / non-albicans spp.",
+        "fr": "Candida spp."
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Opportunistic yeast — Fungi, Deuteromycetes, Blastomycetes, Cryptococcales, Cryptococcaceae, genus Candida (sexual form: Ascomycetes, Saccharomycetales, e.g. Pichia guilliermondii). >360 species, ~40 involved in human pathology; C. auris = emerging multidrug-resistant hospital pathogen",
+        "fr": "Levure opportuniste — Fungi, Deuteromycètes, Blastomycètes, Cryptococcales, Cryptococcaceae, genre Candida (forme sexuée : Ascomycètes, Saccharomycétales, ex. Pichia guilliermondii). >360 espèces, ~40 impliquées en pathologie humaine ; C. auris = pathogène hospitalier émergent multirésistant"
+      },
+      "morphology": {
+        "en": "Macroscopy: white, creamy, smooth colonies. Microscopy: oval unicellular blastospores 3-6 µm, colourless, non-capsulated, budding, with or without pseudomycelium or true mycelium (filaments favour pathogenicity). C. albicans: germ tube test positive (filamentation in serum), chlamydospores on poor medium",
+        "fr": "Macroscopie : colonies blanches, crémeuses, lisses. Microscopie : blastospores unicellulaires ovalaires de 3-6 µm, incolores, non capsulées, bourgeonnantes, associées ou non à du pseudomycélium ou du mycélium vrai (les filaments sont en faveur de la pathogénicité). C. albicans : test de germination positif (filamentation dans le sérum), chlamydospores sur milieu pauvre"
+      },
+      "transmission": {
+        "en": "Endogenous (overgrowth of commensal species); exogenous: contaminated medical material (probes, catheters, prostheses) and hand carriage",
+        "fr": "Endogène (prolifération des espèces commensales) ; exogène : matériel médical souillé (sondes, cathéters, prothèses) et manuportage"
+      },
+      "lifecycle": {
+        "en": "Commensal becoming pathogenic with predisposing factors. Habitat: C. albicans = commensal of digestive and genital mucosae (not naturally on skin); C. glabrata similar; C. parapsilosis on skin; environmental species accidentally ingested: C. tropicalis (soil, water, cereals), C. krusei (grape juice), C. kefyr (fermented dairy). Predisposing factors — intrinsic: children, elderly, pregnancy, humidity/maceration, diabetes, immunodepression, neoplasia; extrinsic (iatrogenic): broad-spectrum antibiotics, immunosuppressants, corticosteroids, radiotherapy, contraceptive hormones, antiseptics, catheters, transplantation, digestive/cardiac surgery",
+        "fr": "Commensale devenant pathogène avec des facteurs favorisants. Habitat : C. albicans = commensale des muqueuses digestives et génitales (absente naturellement de la peau) ; C. glabrata proche ; C. parapsilosis sur la peau ; espèces de l'environnement ingérées accidentellement : C. tropicalis (sol, eau, céréales), C. krusei (jus de raisin), C. kefyr (produits laitiers fermentés). Facteurs favorisants — intrinsèques : enfants, sujets âgés, grossesse, humidité/macération, diabète, immunodépression, néoplasies ; extrinsèques (iatrogènes) : antibiotiques à large spectre, immunosuppresseurs, corticoïdes, radiothérapie, hormones contraceptives, antiseptiques, cathéters, transplantations, chirurgie digestive/cardiaque"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Cutaneous candidiasis (intertrigo): oozing, smooth, itchy, sometimes painful erythema starting at the bottom of the fold, often with whitish coating",
+          "Nail: periungual inflammation (perionyxis: red painful swollen nail fold, may become purulent), then onychomycosis from the proximal edge (rough, striated, brownish nail → possible total onychodystrophy); more frequent in women, hands",
+          "Oropharyngeal: thrush (pseudomembranous form — whitish coating detaching to reveal red eroded mucosa, C. albicans), perlèche (fissured inflamed lip commissures), cheilitis",
+          "Digestive: oesophagus most common site (dysphagia, retrosternal pain, diagnosis by endoscopy); oesophageal candidiasis is a marker of HIV infection",
+          "Genital: vulvovaginal candidiasis (hormone-dependent; intense vulvar pruritus, whitish leucorrhoea, burning, dyspareunia); balanitis in men (erythematous lesions with pultaceous centre) → look for diabetes and partner infection",
+          "Other: chronic mucocutaneous candidiasis, otomycosis, folliculitis",
+          "Invasive: candidaemia (≥1 positive blood culture), disseminated candidiasis (septicaemia with ≥2 non-contiguous sterile sites), deep candidiasis (single sterile site, e.g. peritoneum); no specific symptoms: irregular fever resistant to broad-spectrum antibiotics, altered general state, chills, myalgia, cardiovascular disorders; high-risk units: intensive care, haematology"
+        ],
+        "fr": [
+          "Candidose cutanée (intertrigo) : érythème suintant, lisse, prurigineux, parfois douloureux, débutant au fond du pli, souvent avec enduit blanchâtre",
+          "Unguéale : périonyxis (bourrelet rouge et douloureux du pourtour de l'ongle, pouvant devenir purulent), puis onychomycose à partir du bord proximal (ongle rugueux, strié, brunâtre → onychodystrophie totale possible) ; plus fréquente chez la femme, aux mains",
+          "Oropharyngée : muguet (forme pseudomembraneuse — enduit blanchâtre qui en se détachant révèle une muqueuse rouge érosive, C. albicans), perlèche (fissuration et inflammation des commissures labiales), chéilite",
+          "Digestive : œsophage = localisation la plus commune (dysphagie, douleurs rétrosternales, diagnostic par endoscopie) ; l'œsophagite à Candida est un marqueur de l'infection à VIH",
+          "Génitale : candidose vulvo-vaginale (hormonodépendante ; prurit vulvaire intense, leucorrhées blanchâtres, brûlures, dyspareunie) ; balanite chez l'homme (lésions érythémateuses à centre pultacé) → rechercher un diabète et une candidose chez le(s) partenaire(s)",
+          "Autres : candidose cutanéo-muqueuse chronique, otomycose, folliculite",
+          "Invasive : candidémie (≥1 hémoculture positive), candidose disséminée (septicémie avec atteinte d'≥2 sites stériles non contigus), candidose profonde (un seul site stérile, ex. péritoine) ; pas de symptomatologie spécifique : fièvre irrégulière résistante aux antibiotiques à large spectre, altération de l'état général, frissons, myalgies, troubles cardiovasculaires ; services à risque : réanimation, hématologie"
+        ]
+      },
+      "diagnosis": {
+        "en": "Superficial: sampling before any antifungal (scrape periphery of dry lesions; scrape nail to the junction with healthy nail; press perionyxis and collect serosity with 2 swabs; swab mucosae/oozing lesions). Direct exam: skin/nails with clearing agent ± chlorazole black; mucosae fresh or stained — rounded/oval yeasts 3-6 µm, budding; filaments favour pathogenicity; negative direct exam does not exclude. Culture always: Sabouraud + chloramphenicol ± actidione, 25-30 °C and 37 °C, 24-48 h, white-cream colonies; chromogenic media (isolation + identification); germ tube test, chlamydospores, sugar assimilation galleries, monoclonal antibody tests, MALDI-TOF/molecular biology. Invasive: blood cultures (key but insensitive; one positive confirms, repeat if suspicion), deep samples (smears, MGG, silver stain; culture 37 °C 1-4 weeks) + histology, peripheral samples (colonisation index), β-(1,3)-D-glucan (excellent negative predictive value), mannan antigen + anti-mannan antibodies, PCR, antifungigram (deep infections)",
+        "fr": "Superficiel : prélèvement avant tout antifongique (gratter la périphérie des lésions sèches ; gratter l'ongle jusqu'à la jonction avec la zone saine ; presser le périonyxis et recueillir les sérosités sur 2 écouvillons ; écouvillonner muqueuses/lésions suintantes). Examen direct : peau/ongles avec éclaircissant ± noir chlorazole ; muqueuses à l'état frais ou colorées — levures rondes/ovalaires de 3-6 µm, bourgeonnantes ; les filaments sont en faveur de la pathogénicité ; un direct négatif n'exclut pas. Culture toujours : Sabouraud + chloramphénicol ± actidione, 25-30 °C et 37 °C, 24-48 h, colonies blanc crème ; milieux chromogéniques (isolement + identification) ; test de germination, chlamydospores, galeries d'assimilation des sucres, tests aux anticorps monoclonaux, MALDI-TOF/biologie moléculaire. Invasif : hémocultures (examen clé mais peu sensible ; une seule positive confirme, à répéter en cas de suspicion), prélèvements profonds (frottis, MGG, imprégnation argentique ; culture 37 °C 1 à 4 semaines) + histologie, prélèvements périphériques (indice de colonisation), β-(1,3)-D-glucane (excellente valeur prédictive négative), antigènes mannanes + anticorps anti-mannanes, PCR, antifongigramme (infections profondes)"
+      },
+      "treatment": {
+        "en": "Remove predisposing factors, manage underlying disease. Cutaneous: topical ketoconazole, econazole, amphotericin B, ciclopirox olamine, miconazole (+ systemic in relapse/severe forms). Nail: topical if no matrix involvement; fluconazole capsule if matrix involved. Oropharyngeal: mild → topicals (amphotericin B suspension, nystatin, miconazole oral gel); extensive → oral fluconazole (except C. glabrata/C. krusei), itraconazole oral solution or posaconazole suspension. Genital: sustained-release imidazole ovules (vulvovaginitis), local imidazoles (balanitis). Invasive: treat every candidaemia rapidly, fungicidal agents preferred (echinocandins, polyenes) over fungistatic azoles; choice by species susceptibility. Prophylaxis only in major-risk patients (neutropenia, prolonged broad-spectrum antibiotics): fluconazole 400 mg/day — but selects C. krusei and C. glabrata",
+        "fr": "Supprimer les facteurs favorisants, maîtriser la maladie sous-jacente. Cutanée : forme locale (kétoconazole, éconazole, amphotéricine B, ciclopiroxolamine, miconazole) (+ voie systémique en cas de récidive/forme sévère). Unguéale : antifongique local si pas d'atteinte matricielle ; fluconazole gélule si atteinte matricielle. Oropharyngée : lésions discrètes → topiques (amphotéricine B suspension, nystatine, miconazole gel buccal) ; lésions étendues → fluconazole per os (sauf C. glabrata/C. krusei), itraconazole solution buvable ou posaconazole suspension. Génitale : ovules d'imidazolés à libération prolongée (vulvo-vaginite), imidazolés locaux (balanite). Invasive : traiter rapidement tout épisode de candidémie, agents fongicides préférés (échinocandines, polyènes) aux fongistatiques (azolés) ; choix selon la sensibilité de l'espèce. Prophylaxie réservée aux patients à risque majeur (neutropénie, antibiothérapie large et prolongée) : fluconazole 400 mg/j — mais sélection de C. krusei et C. glabrata"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide (cosmopolitan)",
+        "fr": "Mondiale (cosmopolite)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "malassezia-spp",
+      "lessonId": 19,
+      "names": {
+        "en": "Malassezia spp.",
+        "fr": "Malassezia spp."
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Lipophilic, keratinophilic commensal yeast — Deuteromycetes, Blastomycetes; 19 species in human/animal pathology, all lipid-dependent except M. pachydermatis; M. globosa, M. restricta, M. sympodialis and M. furfur most isolated in humans",
+        "fr": "Levure commensale lipophile et kératinophile — Deutéromycètes, Blastomycètes ; 19 espèces en pathologie humaine/animale, toutes lipodépendantes sauf M. pachydermatis ; M. globosa, M. restricta, M. sympodialis et M. furfur les plus isolées chez l'homme"
+      },
+      "morphology": {
+        "en": "Small globose, ellipsoid to cylindrical budding yeasts (2-8 µm), with or without short stocky filaments. Direct exam in pityriasis versicolor: yeasts in « bunches of grapes » (10-30 elements) ± pseudo-filaments; in seborrhoeic dermatitis: budding yeasts in clusters",
+        "fr": "Petites levures globuleuses, ellipsoïdes à cylindriques (2-8 µm), bourgeonnantes, avec ou sans filaments courts et trapus. Examen direct dans le pityriasis versicolor : levures en « grappes de raisin » (10-30 éléments) ± pseudo-filaments ; dans la dermite séborrhéique : levures bourgeonnantes en amas"
+      },
+      "transmission": {
+        "en": "Endogenous: overgrowth of the commensal skin flora (no true contagion)",
+        "fr": "Endogène : prolifération de la flore cutanée commensale (pas de véritable contagion)"
+      },
+      "lifecycle": {
+        "en": "Part of the commensal skin flora, more frequent in sebaceous-rich areas (scalp, trunk, limb roots) because of lipophily. Opportunistic: favouring factors = humidity, heat, hormonal influence, immune abnormalities, stress, malnutrition, genetic predisposition, use of body oils",
+        "fr": "Fait partie de la flore cutanée commensale, plus fréquente dans les zones riches en glandes sébacées (cuir chevelu, tronc, racines des membres) en raison de la lipophilie. Opportuniste : facteurs favorisants = humidité, chaleur, influence hormonale, anomalies immunitaires, stress, malnutrition, prédisposition génétique, utilisation d'huiles corporelles"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Pityriasis versicolor: frequent, benign, often recurrent; thorax, neck, may spread to whole body (except palms and soles); pruritus usually absent; hyperpigmented form = fawn-brown finely scaly macules (« sign of the wood shaving / signe du copeau »), hypopigmented (achromic) form",
+          "Seborrhoeic dermatitis: erythematous-scaly lesions of eyebrows, nasolabial folds, scalp margin (also trunk, neck); pruritus usual; favoured by stress and immunodepression; pityriasis capitis = scalp form (dandruff); neonatal/infant form (cradle cap, « croûtes de lait »)",
+          "Other: folliculitis, neonatal pustulosis, ciliary blepharitis, rarely deep/systemic infections"
+        ],
+        "fr": [
+          "Pityriasis versicolor : fréquent, bénin mais souvent récidivant ; thorax, cou, peut s'étendre à tout le corps (sauf paumes et plantes) ; prurit le plus souvent absent ; forme hyperpigmentée = macules brun chamois finement squameuses (« signe du copeau »), forme hypopigmentée (achromiante)",
+          "Dermite séborrhéique : lésions érythémato-squameuses des sourcils, plis nasogéniens, lisière du cuir chevelu (aussi tronc, cou) ; prurit habituel ; favorisée par le stress et l'immunodépression ; pityriasis capitis = forme du cuir chevelu (état pelliculaire) ; forme du nouveau-né et du nourrisson (croûtes de lait)",
+          "Autres : folliculites, pustuloses néonatales, blépharite ciliaire, plus rarement atteintes profondes/systémiques"
+        ]
+      },
+      "diagnosis": {
+        "en": "Information form (look for favouring factors). Wood's lamp: yellow-greenish fluorescence. Sampling: scrape lesions and collect scales; scotch test in pityriasis versicolor. Direct exam (x10 then x40). Culture on 3 media: Sabouraud + chloramphenicol, Sabouraud + chloramphenicol + actidione, and a lipid-containing medium (Sabouraud + olive oil, Dixon); incubation 32-35 °C, 4-15 days. Genus identification: lipophily, microscopy, urease positive; species by phenotype or molecular methods",
+        "fr": "Fiche de renseignements (rechercher les facteurs favorisants). Lampe de Wood : fluorescence vert jaunâtre. Prélèvement : gratter les lésions et récupérer les squames ; scotch test cutané dans le pityriasis versicolor. Examen direct (x10 puis x40). Culture sur 3 milieux : Sabouraud + chloramphénicol, Sabouraud + chloramphénicol + actidione et un milieu contenant des lipides (Sabouraud + huile d'olive, milieu de Dixon) ; incubation 32-35 °C, 4 à 15 jours. Identification du genre : lipophilie, microscopie, uréase positive ; espèces par méthode phénotypique ou moléculaire"
+      },
+      "treatment": {
+        "en": "Eradicate favouring factors. Pityriasis versicolor: single-application foaming gels with azoles (ketoconazole, econazole, miconazole); systemic route in extensive/resistant forms. Seborrhoeic dermatitis: local treatment usually sufficient — keratolytic, antiseptic dermatological hygiene products + topical antifungal; transient topical corticosteroids at the start; oral treatment if resistant. Well tolerated and effective but relapses are frequent",
+        "fr": "Éradiquer les facteurs favorisants. Pityriasis versicolor : gels moussants à application unique, azolés (kétoconazole, éconazole, miconazole) ; voie générale dans les formes étendues et résistantes. Dermite séborrhéique : traitement local suffisant le plus souvent — produits d'hygiène dermatologiques kératolytiques, antiseptiques + antifongique topique ; dermocorticoïdes transitoirement au début ; voie orale si résistance. Bien toléré et efficace mais rechutes fréquentes"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide, more frequent in hot and humid conditions",
+        "fr": "Mondiale, plus fréquente en climat chaud et humide"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "cryptococcus-neoformans",
+      "lessonId": 20,
+      "names": {
+        "en": "Cryptococcus neoformans / C. gattii",
+        "fr": "Cryptococcus neoformans / C. gattii"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Encapsulated opportunistic yeast — asexual: Deuteromycotina, Blastomycetes, Cryptococcales, Cryptococcaceae; sexual: Basidiomycotina, Filobasidiella (F. neoformans, F. bacillispora). >80 species; two pathogenic species complexes: C. neoformans (serotypes A, D, AD hybrid; C. neoformans var grubii = A, C. deneoformans = D) and C. gattii (serotypes B/C: C. gattii, C. bacillisporus, C. deuterogattii, C. tetragattii, C. decagattii); emerging species: C. albidus, C. laurentii, C. terreus, C. uniguttulatus",
+        "fr": "Levure encapsulée opportuniste — asexuée : Deuteromycotina, Blastomycètes, Cryptococcales, Cryptococcacées ; sexuée : Basidiomycotina, Filobasidiella (F. neoformans, F. bacillispora). >80 espèces ; deux complexes pathogènes : C. neoformans (sérotypes A, D, hybride AD ; C. neoformans var grubii = A, C. deneoformans = D) et C. gattii (sérotypes B/C : C. gattii, C. bacillisporus, C. deuterogattii, C. tetragattii, C. decagattii) ; espèces émergentes : C. albidus, C. laurentii, C. terreus, C. uniguttulatus"
+      },
+      "morphology": {
+        "en": "Spherical or ovoid yeasts 3-7 µm, thick wall, surrounded by a characteristic mucilaginous capsule, no mycelium or pseudomycelium; unipolar or multipolar budding. Capsule = polysaccharide, 88% glucuronoxylomannan (GXM) — major virulence factor and determinant of antigenic specificity. India ink: clear white halo (capsule) around yeast (4-6 µm) on a black background",
+        "fr": "Levures sphériques ou ovoïdes de 3 à 7 µm, paroi épaisse, entourées d'une capsule mucilagineuse caractéristique, sans mycélium ni pseudomycélium ; bourgeonnement uni ou multipolaire. Capsule polyosidique dont 88 % de glucuronoxylomannane (GXM) — facteur majeur de virulence et déterminant de la spécificité antigénique. Encre de Chine : auréole blanche nette (capsule) autour de la levure (4-6 µm) sur fond noir"
+      },
+      "transmission": {
+        "en": "Pulmonary portal of entry (+++): inhalation of desiccated yeasts/basidiospores suspended in air; rarely cutaneous by post-traumatic inoculation; dissemination by blood or lymph",
+        "fr": "Porte d'entrée pulmonaire (+++) : inhalation de levures desséchées / basidiospores en suspension dans l'air ; rarement cutanée par inoculation post-traumatique ; dissémination par voie sanguine ou lymphatique"
+      },
+      "lifecycle": {
+        "en": "Complex C. neoformans: exosaprophyte (soils rich in organic matter, amoebae, wood debris, water, air around birds) and endosaprophyte (bird crop, pigeon ++, droppings); ubiquitous (serotype A: USA, Canada; serotype D: central Europe). Complex C. gattii: tree hollows (Eucalyptus ++), animal reservoir (cat, dog, goat, koala); tropical/subtropical Africa, Southeast Asia, Australia, Southern California. Asymptomatic pulmonary primary infection in childhood → persistent carriage in alveolar macrophages and lymph nodes; reactivation in immunodeficiency",
+        "fr": "Complexe C. neoformans : exosaprophyte (sols enrichis en matières organiques, amibes, débris de bois, eau, air environnant les oiseaux) et endosaprophyte (jabot des oiseaux, pigeon ++, fientes) ; ubiquitaire (sérotype A : USA, Canada ; sérotype D : Europe centrale). Complexe C. gattii : creux d'arbres (Eucalyptus ++), réservoir animal (chat, chien, chèvre, koala) ; zones tropicales et subtropicales d'Afrique, Asie du Sud-Est, Australie et Californie du Sud. Primo-infection pulmonaire asymptomatique dans l'enfance → portage persistant dans les macrophages alvéolaires et les ganglions ; réactivation en cas d'immunodépression"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Risk factors: strain virulence, inoculum size; main predisposing factor = AIDS (CD4 < 100-200/mm³); also solid organ transplant, lymphoma, prolonged corticosteroids, immunosuppressants, sarcoidosis, cirrhosis, diabetes, chronic renal failure, tuberculosis. C. neoformans = ~80% of cases worldwide (cerebral +++); C. gattii more often in apparently immunocompetent subjects (Colombia, Pacific Northwest; pulmonary +++)",
+          "Pulmonary (inaugural): immunocompetent — asymptomatic or persistent flu-like syndrome; immunocompromised — reactivation = interstitial pneumonia with pleurisy and mediastinal lymphadenopathy, then haematogenous dissemination with meningeal tropism",
+          "Cerebral: progressive insidious meningo-encephalitis, intense headache, fever, neck stiffness, intracranial hypertension (poor prognostic factor); extracerebral localisations in 50% of cases (hence work-up: urine and blood cultures)",
+          "Cutaneous (rare): umbilicated pustules (face ++) or disseminated over the body, resembling Molluscum contagiosum; other rare sites: bone, eye, kidney, prostate, heart"
+        ],
+        "fr": [
+          "Facteurs de risque : virulence de la souche, importance de l'inoculum ; principal facteur prédisposant = SIDA (CD4 < 100-200/mm³) ; aussi greffe d'organe solide, lymphome, corticothérapie prolongée, immunosuppresseurs, sarcoïdose, cirrhose, diabète, IRC, tuberculose. C. neoformans = ~80 % des cas dans le monde (atteinte cérébrale +++) ; C. gattii plus souvent chez des sujets apparemment immunocompétents (Colombie, Nord-Ouest du Pacifique ; atteinte pulmonaire +++)",
+          "Pulmonaire (inaugurale) : immunocompétent — asymptomatique ou syndrome pseudo-grippal persistant ; immunodéprimé — réactivation = pneumopathie interstitielle avec pleurésie et adénopathies médiastinales, puis dissémination hématogène à tropisme méningé",
+          "Cérébrale : méningo-encéphalite d'installation progressive et insidieuse, céphalées intenses, fièvre, raideur de la nuque, HTIC (facteur de mauvais pronostic) ; localisations extracérébrales associées dans 50 % des cas (d'où le bilan d'extension : urines et hémocultures)",
+          "Cutanée (rare) : pustules ombiliquées localisées (visage ++) ou disséminées sur tout le corps, ressemblant à un Molluscum contagiosum ; autres localisations rares : osseuse, oculaire, rénale, prostatique, cardiaque"
+        ]
+      },
+      "diagnosis": {
+        "en": "Orientation: meningeal syndrome, molluscum-like skin lesions, immunodepression; non-specific CSF: hyperproteinorachia, hypoglycorachia, clear lymphocytic fluid. Samples: lumbar puncture (CSF = diagnostic emergency), BAL, sputum, skin pus/biopsy, lymph node, blood culture, serum, urine, organ biopsy. Direct exam on centrifugation pellet/pus/apposition: India ink diluted 1/3 or 1/5, x40 → capsule halo; also Giemsa, Gomori-Grocott. Culture (essential for species): Sabouraud + chloramphenicol WITHOUT actidione (inhibits cryptococci), 37 °C for 15-21 days; growth in 2-5 days, white-to-ochre mucoid shiny colonies. Selective media: Niger seed agar (phenoloxidase oxidises caffeic acid → brown colonies); CGB medium (canavanine-glycine-bromothymol blue) — only C. gattii grows and turns the medium BLUE. Biochemical: urease + (3 h), inositol +, phenol oxidase +, growth at 37 °C +; canavanine: C. neoformans −, C. gattii +; MALDI-TOF identifies within both complexes. Molecular (PCR multiplex, PCR-RFLP) in specialised labs for serotypes/genotypes. Immunology: circulating GXM antigen (serum, CSF, BAL, urine) by latex agglutination or immunochromatographic rapid test — also post-therapeutic follow-up (CSF titre from D15 and serum; antigenaemia may stay positive for months); antibodies useless in immunocompromised",
+        "fr": "Orientation : syndrome méningé, lésions cutanées type molluscum, immunodépression ; LCS non spécifique : hyperprotéinorachie, hypoglycorachie, liquide clair lymphocytaire. Prélèvements : ponction lombaire (LCS = urgence diagnostique), LBA, expectorations, pus/biopsie cutanée, ganglion, hémoculture, sérum, urine, biopsie d'organe. Examen direct sur culot de centrifugation/pus/apposition : encre de Chine diluée au 1/3 ou 1/5, GX40 → auréole capsulaire ; aussi Giemsa, Gomori-Grocott. Culture (indispensable pour l'espèce) : Sabouraud + chloramphénicol SANS actidione (inhibe les cryptocoques), 37 °C pendant 15-21 jours ; pousse en 2-5 jours, colonies blanches à ocres, muqueuses et brillantes. Milieux sélectifs : graines de Niger (phénoloxydase oxyde l'acide caféique → colonies brun foncé) ; milieu CGB (canavanine-glycine-bleu de bromothymol) — seul C. gattii se développe et fait virer le milieu au BLEU. Biochimie : uréase + (3 h), inositol +, phénol oxydase +, croissance à 37 °C + ; canavanine : C. neoformans −, C. gattii + ; MALDI-TOF : identification au sein des deux complexes. Biologie moléculaire (PCR multiplex, PCR-RFLP) en laboratoire spécialisé pour sérotypes/génotypes. Immunologie : antigène circulant GXM (sérum, LCS, LBA, urine) par agglutination de particules de latex ou test immunochromatographique (TDR) — suivi post-thérapeutique (titrage LCS à partir de J15 et sérum ; antigénémie positive plusieurs mois) ; recherche d'anticorps sans intérêt chez l'immunodéprimé"
+      },
+      "treatment": {
+        "en": "EMERGENCY. Pulmonary form: fluconazole PO 400 mg/day for 6-12 months. Meningo-encephalitis and disseminated forms: induction = amphotericin B IV 0.7-1 mg/kg/day (alternative: liposomal AmB) + 5-flucytosine 100-150 mg/kg/day IV or PO for 2 weeks (CSF sterilisation); consolidation = fluconazole PO 400 mg/day for 8-10 weeks. In HIV+: start antiretroviral therapy 4-6 weeks after the start of antifungal treatment. Prophylaxis: avoid contamination/relapse in at-risk subjects; in HIV+, secondary prophylaxis with fluconazole PO 200 mg/day until stable immune restoration over several months and serum Ag titre < 1/512",
+        "fr": "URGENCE. Forme pulmonaire : fluconazole PO 400 mg/j pendant 6 à 12 mois. Méningo-encéphalite et formes disséminées : attaque = amphotéricine B IV 0,7-1 mg/kg/j (alternative : AmB liposomale) + 5-fluorocytosine 100-150 mg/kg/j IV ou PO pendant 2 semaines (stérilisation du LCS) ; consolidation = fluconazole PO 400 mg/j pendant 8 à 10 semaines. Chez le VIH+ : traitement antirétroviral 4-6 semaines après le début du traitement antifongique. Prophylaxie : éviter contamination et rechutes chez les sujets à risque ; chez le VIH+, chimioprophylaxie secondaire par fluconazole PO 200 mg/j jusqu'à restauration immunitaire stable sur plusieurs mois et titre d'Ag sériques < 1/512"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide (C. neoformans ubiquitous); C. gattii in tropical/subtropical zones (Africa, Southeast Asia, Australia, Southern California, Colombia, Pacific Northwest)",
+        "fr": "Mondiale (C. neoformans ubiquitaire) ; C. gattii en zones tropicales/subtropicales (Afrique, Asie du Sud-Est, Australie, Californie du Sud, Colombie, Nord-Ouest du Pacifique)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "pneumocystis-jirovecii",
+      "lessonId": 21,
+      "names": {
+        "en": "Pneumocystis jirovecii",
+        "fr": "Pneumocystis jirovecii"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Atypical opportunistic, non-cultivable fungus — Fungi, Ascomycota, Taphrinomycota, Pneumocystidomycetes, Pneumocystidales, Pneumocystidaceae. Strict host specificity: P. jirovecii (man), P. murina (mouse), P. wakefieldiae (rat), P. oryctolagi (rabbit). Disease: pneumocystosis (PCP), first described in Europe after WWII as pneumonia of premature and malnourished infants in orphanages",
+        "fr": "Champignon atypique opportuniste, non cultivable — Fungi, Ascomycota, Taphrinomycota, Pneumocystidomycètes, Pneumocystidales, Pneumocystidacées. Spécificité d'hôte étroite : P. jirovecii (homme), P. murina (souris), P. wakefieldiae (rat), P. oryctolagi (lapin). Maladie : pneumocystose (PCP), apparue en Europe après la Seconde Guerre mondiale comme pneumonie des prématurés et nourrissons malnutris des orphelinats"
+      },
+      "morphology": {
+        "en": "Trophic forms 2-10 µm (irregular, with filopodia attaching to type I pneumocytes); pre-cysts 3.5-6 µm; mature asci/cysts 5-8 µm; intracystic bodies (ascospores) 1-2 µm; empty crescent-shaped ascus 5-6.5 µm",
+        "fr": "Formes trophiques de 2 à 10 µm (irrégulières, munies de filipodes assurant l'attachement aux pneumocytes de type I) ; prékystes de 3,5 à 6 µm ; asques ou kystes mûrs de 5 à 8 µm ; ascospores ou corps intra-kystiques de 1 à 2 µm ; asque vide en croissant de 5 à 6,5 µm"
+      },
+      "transmission": {
+        "en": "Airborne transmission (person to person); man is the only reservoir of human pneumocystosis",
+        "fr": "Voie aérienne ; l'homme est le seul réservoir de la pneumocystose humaine"
+      },
+      "lifecycle": {
+        "en": "Hypothetical cycle in the alveoli; the cyst is probably the infectious form. Two modes of reproduction: asexual (trophic forms, binary fission) and sexual (obligatory: homothallic mating → fusion → karyogamy → diploid zygote → meiosis → mitosis → ascus with 8 ascospores released). Predisposing factors: CD4 < 200/mm³, antineoplastic/anti-inflammatory/immunosuppressive treatments, long-term corticosteroids, solid organ transplantation, allograft or autograft of haematopoietic stem cells",
+        "fr": "Cycle hypothétique, au niveau alvéolaire ; la forme kystique est probablement la forme infectante. Deux modes de reproduction : asexuée (formes trophiques, scissiparité) et sexuée (obligatoire : conjugaison homothallique → fusion → caryogamie → zygote diploïde → méiose → mitose → asque à 8 ascospores libérées). Facteurs favorisants : taux de LT CD4 < 200/mm³, traitements antinéoplasiques/anti-inflammatoires/immunosuppresseurs, corticothérapie au long cours, transplantation d'organe solide, allogreffe ou autogreffe de cellules souches hématopoïétiques"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Classic PCP: fever (hyperthermia), non-productive cough, dyspnoea, chest pain",
+          "Severe forms: acute respiratory distress syndrome (ARDS)",
+          "Chest CT: bilateral peri-hilar interstitial infiltrates, diffuse ground-glass",
+          "Orientation biology: CD4 < 200/mm³, raised LDH, low room-air O2 saturation, PaO2 < 50 mmHg"
+        ],
+        "fr": [
+          "PCP classique : hyperthermie, toux non productive, dyspnée, douleurs thoraciques",
+          "Formes graves : syndrome de détresse respiratoire aigu (SDRA)",
+          "TDM thoracique : infiltrats péri-hilaires interstitiels bilatéraux, diffus, en verre dépoli",
+          "Orientation biologique : CD4 < 200/mm³, élévation des LDH, saturation en O2 en air ambiant basse, PaO2 < 50 mmHg"
+        ]
+      },
+      "diagnosis": {
+        "en": "Information form (immunodepression: CD4, transplants, stem cell graft). Sample: BAL (sample of choice), induced sputum, protected bronchial aspiration, whole blood, lung biopsy. Direct exam: associate 2 stains — one for the ascus wall (toluidine blue, Gomori-Grocott methenamine silver) and one for the ascospores/nuclei (Giemsa); calcofluor (fluorescent), direct immunofluorescence (fluorescein-labelled monoclonal antibodies on trophic forms and cysts); quantitative real-time PCR on respiratory samples; β-1,3-D-glucan (non-specific, raised in fungal infection). NOT cultivable on usual media; animal (guinea pig) inoculation not feasible",
+        "fr": "Fiche de renseignements (immunodépression : CD4, transplantations, greffe de cellules souches). Prélèvement : LBA (prélèvement de choix), expectoration induite, aspiration bronchique protégée, sang total, biopsie pulmonaire. Examen direct : associer 2 colorations — une pour la paroi des asques (bleu de toluidine, Gomori-Grocott à l'argent méthénamine) et une pour les ascospores/noyaux (Giemsa) ; calcofluor (fluorescent), immunofluorescence directe (anticorps monoclonaux marqués à la fluorescéine, formes trophiques et kystes) ; PCR en temps réel quantitative sur prélèvements pulmonaires ; β-1,3-D-glucane (non spécifique, élevé dans les infections fongiques). NON cultivable sur les milieux usuels ; inoculation au cobaye non envisageable"
+      },
+      "treatment": {
+        "en": "First line: cotrimoxazole 15-20 mg/kg/day TMP + 75-100 mg/kg/day SMX, total dose divided in 3-4 intakes/day for 15-21 days. Intolerance to cotrimoxazole: pentamidine isethionate. HIV+ with Pneumocystis pneumonia: caspofungin–cotrimoxazole. Prophylaxis: single-room isolation of infected patients, mask for care staff, primary and secondary chemoprophylaxis with cotrimoxazole",
+        "fr": "1ère intention : cotrimoxazole 15-20 mg/kg/j de TMP + 75-100 mg/kg/j de SMX, dose totale fractionnée en 3 à 4 prises par jour pendant 15 à 21 jours. Intolérance au cotrimoxazole : iséthionate de pentamidine. VIH+ atteints de pneumonie à P. jirovecii : caspofungine–cotrimoxazole. Prophylaxie : isolement en chambre seule des patients atteints, port de bavette par le personnel soignant, chimioprophylaxie primaire et secondaire par cotrimoxazole"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide (cosmopolitan)",
+        "fr": "Mondiale (cosmopolite)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "microsporidia-spp",
+      "lessonId": 22,
+      "names": {
+        "en": "Microsporidia (Enterocytozoon bieneusi, Encephalitozoon spp.)",
+        "fr": "Microsporidies (Enterocytozoon bieneusi, Encephalitozoon spp.)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Obligate intracellular opportunistic fungi — Fungi, Microsporidiomycota, order Microsporidia; ~150 genera, ~1500 species, 17 in humans; Encephalitozoon and Enterocytozoon most isolated (E. bieneusi, E. intestinalis)",
+        "fr": "Champignons intracellulaires obligatoires opportunistes — Fungi, Microsporidiomycota, ordre Microsporidia ; ~150 genres, ~1500 espèces, 17 chez l'homme ; Encephalitozoon et Enterocytozoon les plus isolés (E. bieneusi, E. intestinalis)"
+      },
+      "morphology": {
+        "en": "The spore (1-3 µm) is the characteristic stage: double wall (protein exospore + thicker chitin endospore), sporoplasm (infectious element: cytoplasm + 1-2 nuclei, covered by plasma membrane), polar filament/tube (rigid anteriorly, coiled in a variable number of turns over the posterior 2/3 of the spore, inserted on an anchoring disk at the anterior end), posterior vacuole. Stool: ovoid spores 1-3 µm with an eccentric colourless vacuole (Weber trichrome)",
+        "fr": "La spore (1-3 µm) est le stade caractéristique : paroi à double enveloppe (exospore protéique + endospore plus épaisse, faite de chitine), sporoplasme (élément infectieux : cytoplasme + 1 à 2 noyaux, recouvert par la membrane plasmique), filament (tube) polaire (rigide à la partie antérieure, enroulé en un nombre variable de spires sur les 2/3 postérieurs de la spore, inséré sur un disque d'ancrage à l'extrémité antérieure), vacuole postérieure. Dans les selles : spores ovoïdes de 1 à 3 µm avec vacuole incolore excentrée (trichrome de Weber)"
+      },
+      "transmission": {
+        "en": "Ingestion (contaminated food, probably non-negligible role); inhalation (spores very small, light and resistant in the environment — mainly sinus and ocular involvement)",
+        "fr": "Par ingestion (aliments souillés, rôle probablement non négligeable) ; par inhalation (spores très petites, légères et résistantes dans le milieu extérieur — surtout atteintes sinusales et oculaires)"
+      },
+      "lifecycle": {
+        "en": "3 phases: infectious phase (polar tube everts and injects the sporoplasm into the host cell), proliferative phase (sporoplasm divides by binary fission inside the host cell; germination and swelling of the spore by water entry), differentiation/sporogony phase (formation of spores/sporont). E. bieneusi develops free in the cytoplasm; E. intestinalis (and E. hellem, E. cuniculi) inside a parasitophorous vacuole. Mature spores released by cell rupture",
+        "fr": "3 phases : phase infectieuse (le tube polaire s'évagine et injecte le sporoplasme dans la cellule hôte), phase proliférative (division du sporoplasme par scission binaire dans la cellule hôte ; germination et grossissement de la spore par pénétration d'eau), phase de différenciation ou sporogonie (formation des spores/sporonte). E. bieneusi se développe librement dans le cytoplasme ; E. intestinalis (et E. hellem, E. cuniculi) dans une vacuole parasitophore. Spores matures libérées par rupture cellulaire"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Opportunistic infections observed essentially in AIDS patients with profound immunodepression (CD4+ < 50/mm³)",
+          "Intestinal microsporidiosis (E. bieneusi, E. intestinalis): villous atrophy with lymphocytic infiltrate → malabsorption syndrome; chronic diarrhoea +++ (5-10 stools/day)",
+          "Biliary involvement by contiguity: sclerosing cholangitis possible with epigastric pain, nausea, vomiting, weight loss and anorexia",
+          "Other rare manifestations (other species): encephalitis, rhinitis/sinusitis, keratitis, disseminated forms"
+        ],
+        "fr": [
+          "Infections opportunistes observées essentiellement chez les sidéens présentant une immunodépression profonde (CD4+ < 50/mm³)",
+          "Microsporidiose intestinale (E. bieneusi, E. intestinalis) : atrophie villositaire avec infiltrat lymphocytaire → syndrome de malabsorption ; diarrhée chronique +++ (5 à 10 selles/jour)",
+          "Envahissement des voies biliaires par contiguïté : cholangite sclérosante possible avec douleurs épigastriques, nausées, vomissements, amaigrissement et anorexie",
+          "Autres manifestations rares (autres espèces) : encéphalites, rhinites/sinusites, kératites, formes disséminées"
+        ]
+      },
+      "diagnosis": {
+        "en": "Information form (CD4). Samples: stool, duodenal aspirates, bile, urine, BAL, nasal/sinus/pleural secretions, corneal scraping. Direct exam of extracellular spores: Weber modified trichrome stain; chemifluorescent agents (Uvitex 2B, Calcofluor White, Fungifluor = Calcofluor in 10% KOH); electron microscopy (differential diagnosis of species). Molecular: PCR (sensitive, specific, species diagnosis); real-time PCR extremely sensitive (detection limit ~20 spores/mL). Serology not envisageable (immunodepression of patients)",
+        "fr": "Fiche de renseignements (CD4). Prélèvements : selles, liquides d'aspiration duodénale, bile, urines, LBA, sécrétions nasales/sinusales/pleurales, grattage cornéen. Examen direct des spores extracellulaires : coloration au trichrome de Weber (modifié) ; agents chimioluminescents (Uvitex 2B, Calcofluor White, Fungifluor = Calcofluor dans de la potasse à 10 %) ; microscopie électronique (diagnostic différentiel des espèces). Moléculaire : PCR (sensible, spécifique, diagnostic d'espèce) ; PCR en temps réel extrêmement sensible (limite de détection ~20 spores/mL). Sérologie non envisageable (immunodépression des patients)"
+      },
+      "treatment": {
+        "en": "Species identification (PCR or monoclonal immunostaining) is essential to guide treatment. E. intestinalis: albendazole 400 mg twice a day for 21 days. E. bieneusi: albendazole INACTIVE — at present only fumagillin eradicates it, 60 mg/day for 14 days. Prophylaxis: hygienic-dietary rules",
+        "fr": "L'identification de l'espèce (PCR ou immunomarquage par anticorps monoclonaux) est indispensable pour orienter le traitement. E. intestinalis : albendazole 400 mg deux fois par jour pendant 21 jours. E. bieneusi : albendazole INACTIF — actuellement seule la fumagilline permet de l'éradiquer, 60 mg/jour pendant 14 jours. Prophylaxie : règles hygiéno-diététiques"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide, mainly in immunocompromised patients (AIDS)",
+        "fr": "Mondiale, surtout chez le patient immunodéprimé (SIDA)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "dermatophytes",
+      "lessonId": 23,
+      "names": {
+        "en": "Dermatophytes (Trichophyton, Microsporum, Epidermophyton)",
+        "fr": "Dermatophytes (Trichophyton, Microsporum, Epidermophyton)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Keratinophilic and keratinolytic filamentous fungi with septate mycelium. Asexual (anamorph): Fungi, Deuteromycotina, Hyphomycetes, 7 genera — Epidermophyton, Trichophyton, Microsporum, Lophophyton, Nannizzia, Arthroderma, Paraphyton. Sexual (teleomorph): Ascomycotina, Ascomycetes, Onygenales, Arthrodermataceae, genus Arthroderma",
+        "fr": "Champignons filamenteux à mycélium cloisonné, kératinophiles et kératinolytiques. Asexuée (anamorphe) : Fungi, Deuteromycotina, Hyphomycètes, 7 genres — Epidermophyton, Trichophyton, Microsporum, Lophophyton, Nannizzia, Arthroderma, Paraphyton. Sexuée (téléomorphe) : Ascomycotina, Ascomycètes, Onygénales, Arthrodermataceae, genre Arthroderma"
+      },
+      "morphology": {
+        "en": "Direct exam of hair — 5 parasitic types: favic (short intrapilar mycelial filaments « tarsi favici », air bubbles in KOH — T. schoenleinii); endothrix (chains of large spores inside the hair, « bag of nuts » — T. violaceum); microsporic (few filaments inside + continuous sheath of spores forming a sleeve around the hair — M. canis); endo-ectothrix microid (spore chains 2-4 µm — T. mentagrophytes); endo-ectothrix macroid/megaspore (spores 4-6 µm — T. rosaceum). Skin/nails: mycelial filaments. Culture: macro- and microscopic phenotypic aspect; macroconidia shape by genus",
+        "fr": "Examen direct du cheveu — 5 modes parasitaires : favique (filaments mycéliens intrapilaires courts « tarses faviques », bulles d'air à la potasse — T. schoenleinii) ; endothrix (chaîne de grosses spores à l'intérieur du cheveu, « sac à noisettes » — T. violaceum) ; microsporique (quelques filaments à l'intérieur + gaine continue de spores en manchon — M. canis) ; endo-ectothrix de type microïde (chaînes de spores de 2-4 µm — T. mentagrophytes) ; endo-ectothrix de type macroïde/mégaspore (spores de 4-6 µm — T. rosaceum). Peau/ongles : filaments mycéliens. Culture : aspect phénotypique macro- et microscopique ; forme des macroconidies selon le genre"
+      },
+      "transmission": {
+        "en": "Natural reservoir = soil. Anthropophilic (human; direct contact with parasitised children or indirect via scales: bathrooms, gyms, tatamis, pools, combs, brushes, scarves, clothes, shoes) — M. audouinii, T. tonsurans (school ringworm), T. schoenleinii (favus), E. floccosum, T. rubrum, T. interdigitale (smooth skin). Zoophilic (animals, accidental in humans: livestock/pets, wild small mammals; exposed: veterinarians, slaughterhouse staff, farmers) — M. canis (dogs, cats), T. verrucosum (cattle). Geophilic (soiled soil) — Nannizzia gypsea (ex M. gypseum), T. mentagrophytes",
+        "fr": "Réservoir naturel = sol. Anthropophiles (homme ; contact direct avec des enfants parasités ou indirect par les squames : salles de bains, salles de sport, tatamis, piscines, peignes, brosses, foulards, vêtements, chaussures) — M. audouinii, T. tonsurans (teignes scolaires), T. schoenleinii (favus), E. floccosum, T. rubrum, T. interdigitale (peau glabre). Zoophiles (animaux, accidentellement chez l'homme : animaux d'élevage/de compagnie, petits mammifères sauvages ; professions exposées : vétérinaires, personnel d'abattoirs, agriculteurs) — M. canis (chiens, chats), T. verrucosum (bovidés). Géophiles (sol souillé) — Nannizzia gypsea (ex M. gypseum), T. mentagrophytes"
+      },
+      "lifecycle": {
+        "en": "Colonise only keratinised tissue (stratum corneum, hair, nails); no deep invasion in immunocompetent hosts; they digest keratin for nutrition. Reproduction: asexual (anamorph) and sexual (teleomorph)",
+        "fr": "Colonisent uniquement le tissu kératinisé (couche cornée, poils, cheveux, ongles) ; pas d'invasion profonde chez l'immunocompétent ; digèrent la kératine pour se nourrir. Reproduction : asexuée (anamorphe) et sexuée (téléomorphe)"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Favouring factors — local: heat, humidity, synthetic clothes, closed shoes, maceration of folds, trauma (big toe in footballers); lifestyle/profession (sport, agriculture, veterinary); general: immunodepression, hormonal (ringworm disappears at puberty; >15 years rarely scalp ringworm), sex (Hébra marginated eczema in men)",
+          "Dermatophytosis = skin; ringworm (teignes) = scalp; onychomycosis/onyxis = nails; also allergic manifestations (dermatophytides) and rarely visceral involvement (dermatophytic disease)",
+          "Scalp ringworm (TTC; school-age 4-12 years): MICROSPORIC — large alopecic scaly patches 2-5 cm, hairs broken a few mm from emergence, UV/Wood fluorescent, regress at puberty; school exclusion if anthropophilic (M. canis is now #1 in Algeria). TRICHOPHYTIC — many small scaly patches that tend to merge, NO Wood fluorescence, cure without sequelae (T. violaceum var glabrum, T. tonsurans, T. soudanense in migrants; T. violaceum #2 in Algeria). SUPPURATIVE (kerion of Celsus) — zoophilic/geophilic (T. mentagrophytes, T. verrucosum, N. gypsea): raised, very inflammatory pus-draining round plaque (« watering-can »), in men = beard sycosis; ~3.85% in an Algerian study. FAVUS — T. schoenleinii: long dull hairs that do not break, yellow friable « favic cups », definitive alopecia, no spontaneous cure at puberty; almost extinct in Algeria (recent family in Tlemcen)",
+          "Smooth skin: circinate dermatophytosis (herpes circiné: erythematous pruritic ring with vesicular/scaly border and healing centre); kerion; Tokelau (T. concentricum — concentric rings, Pacific/South America/SE Asia); intertrigo — large folds (Hébra marginated eczema, inguinocrural: T. rubrum, T. interdigitale, rarely E. floccosum) and small folds (athlete's foot: last interdigital toe space, fissure + pearly hyperkeratosis; T. rubrum, T. mentagrophytes); palmar keratoderma (T. rubrum, men, dry floury cardboard-like skin)",
+          "Onyxis (no perionyxis): distolateral (most frequent), leukonychia, proximal (near lunula), total onychodystrophy; T. rubrum, T. interdigitale",
+          "Rare: granulomatous perifolliculitis, Majocchi granuloma, dermatophytic mycetoma, deep dermatophytosis/dermatophytic disease (nodules, CARD9 autosomal recessive deficiency, T. violaceum, T. rubrum, T. schoenleinii; North Africa/Algeria), chronic dermatophytic syndrome (T. rubrum), extensive terbinafine-resistant dermatophytosis (T. indotineae)"
+        ],
+        "fr": [
+          "Facteurs favorisants — locaux : chaleur, humidité, vêtements synthétiques, chaussures fermées, macération des plis, traumatismes (gros orteil des footballeurs) ; mode de vie/profession (sport, agriculture, vétérinaires) ; généraux : immunodépression, hormonaux (disparition des teignes à la puberté ; >15 ans rarement des teignes du cuir chevelu), sexe (eczéma marginé de Hébra chez l'homme)",
+          "Dermatophyties = peau ; teignes = cuir chevelu ; onychomycoses/onyxis = ongles ; aussi manifestations allergiques (dermatophytides) et plus rarement atteinte viscérale (maladie dermatophytique)",
+          "Teignes du cuir chevelu (TTC ; enfant d'âge scolaire 4-12 ans) : MICROSPORIQUES — grandes plaques alopéciques squameuses de 2-5 cm, cheveux cassés à quelques mm de l'émergence, fluorescentes à la lumière de Wood, régressent à la puberté ; éviction scolaire si anthropophile (M. canis est maintenant n°1 en Algérie). TRICHOPHYTIQUES — nombreuses petites plaques squameuses tendant à confluer, PAS de fluorescence, guérison sans séquelles (T. violaceum var glabrum, T. tonsurans, T. soudanense chez les migrants ; T. violaceum n°2 en Algérie). SUPPURÉES (kérion de Celse) — zoophiles/géophiles (T. mentagrophytes, T. verrucosum, N. gypsea) : placard rond surélevé très inflammatoire avec pus (« pomme d'arrosoir »), chez l'homme = sycosis de la barbe ; 3,85 % dans une étude algérienne. FAVUS — T. schoenleinii : cheveux longs, ternes, qui ne cassent pas, godets faviques jaunâtres friables, alopécie définitive, pas de guérison à la puberté ; presque éteint en Algérie (famille récemment décrite à Tlemcen)",
+          "Peau glabre : dermatophytie circinée (herpès circiné : anneau érythémateux prurigineux à bordure vésiculeuse/squameuse et centre guéri) ; kérion ; Tokelau (T. concentricum — anneaux concentriques, Pacifique/Amérique du Sud/Asie du Sud-Est) ; intertrigos — grands plis (eczéma marginé de Hébra, inguino-crural : T. rubrum, T. interdigitale, rarement E. floccosum) et petits plis (athlete's foot : dernier espace interorteils, fissure + hyperkératose blanc nacré ; T. rubrum, T. mentagrophytes) ; kératodermie palmaire (T. rubrum, sexe masculin, peau épaissie squameuse farineuse, aspect cartonné)",
+          "Onyxis (sans périonyxis) : latéro-distal (le plus fréquent), leuconychie, proximal (près de la lunule), onychodystrophie totale ; T. rubrum, T. interdigitale",
+          "Rares : périfolliculite granulomateuse, granulome de Majocchi, mycétome à dermatophytes, dermatophytose profonde/maladie dermatophytique (nodules, déficit autosomique récessif du gène CARD9, T. violaceum, T. rubrum, T. schoenleinii ; Afrique du Nord/Algérie), syndrome dermatophytique chronique (T. rubrum), dermatophytie extensive résistante à la terbinafine (T. indotineae)"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples in sterile containers: scales scraped, hairs pulled out with forceps, pus swab; nails scraped with a vaccinostyle down to healthy tissue. Direct exam (indispensable, rapid): clearing with potash/chlorazole black E (nails, scales), chloral lactophenol (hair). Culture: Sabouraud + chloramphenicol ± actidione (isolation) and identification media (Lactrimel–Borelli, malt extract), 25-30 °C up to 4 weeks, read weekly, identification by phenotype. Wood's lamp (Microsporum fluoresce). PCR (gold standard for species identification, detection of resistance), MALDI-TOF (rapid identification of young/atypical/non-fruiting cultures), immunochromatographic test (recent), histopathology (indispensable in dermatophytic disease, may be justified in onychomycosis). Differential diagnosis of ringworm: psoriasis, pseudo-amiantaceous ringworm, pityriasis capitis, lupus erythematosus, lichen planus, staphylococcal infection, eczema; nail: psoriasis, eczema, lichen and mould onyxis (Scytalidium, Arachnomyces nodosetosus, Scopulariopsis, Aspergillus, Fusarium)",
+        "fr": "Prélèvements en récipients stériles : squames grattées, cheveux arrachés à la pince, écouvillonnage du pus ; ongle gratté au vaccinostyle jusqu'au contact des tissus sains. Examen direct (indispensable, rapide) : éclaircissement par potasse/noir chlorazole E (ongles, squames), chloral lactophénol (cheveux). Culture : Sabouraud + chloramphénicol ± actidione (isolement) et milieux d'identification (Lactrimel–Borelli, extrait de malt), 25-30 °C jusqu'à 4 semaines, lecture hebdomadaire, identification phénotypique. Lampe de Wood (Microsporum fluorescents). PCR (gold standard pour l'identification d'espèce, détection des résistances), spectrométrie de masse (identification rapide des cultures jeunes, atypiques ou non fructifiées), test immunochromatographique (récent), anatomopathologie (indispensable dans la maladie dermatophytique, peut être justifiée dans les onychomycoses). Diagnostic différentiel des teignes : psoriasis, fausse teigne amiantacée, pityriasis capitis, lupus érythémateux, lichen plan, staphylococcie, eczéma ; ongles : psoriasis, eczéma, lichen et onyxis à moisissures (Scytalidium, Arachnomyces nodosetosus, Scopulariopsis, Aspergillus, Fusarium)"
+      },
+      "treatment": {
+        "en": "Epidermophytosis/folds: topical imidazoles (econazole/Pevaryl, ketoconazole/Ketoderm 2%, isoconazole/Fazol, tioconazole/Trosyd) or ciclopirox olamine (Mycoster) for 3 weeks; terbinafine (Lamisil) 1 week. Onyxis: simple — amorolfine (Loceryl) or ciclopirox (Mycoster) for 3-6 months; with matrix involvement — terbinafine tablets for 2-3 months. Ringworm: griseofulvin (fungistatic; 15-20 mg/kg/day for 6 weeks + local imidazole lotion; corticoid a few days in inflammatory forms) is no longer produced since 2021 → new scheme for children >10 kg: itraconazole for microsporic ringworm, terbinafine for trichophytic ringworm. Resistance: terbinafine resistance linked to squalene epoxidase (SQLE) mutations in T. rubrum, T. interdigitale and T. mentagrophytes type VIII (T. indotineae, ~70% of resistances) → switch to azoles; azole reduced susceptibility via overexpression of 2 efflux transporter genes. Prophylaxis: individual — do not share toiletries/clothes; school exclusion in anthropophilic ringworm until cure; cut hair around lesions or shave completely in trichophytic ringworm; athlete's foot — wash and dry between toes, cotton socks, no shared towels/sandals, no barefoot walking in pools; collective — sandals in public showers/pools/hammams, screening and treatment of animal or human contaminators",
+        "fr": "Épidermophyties/plis : topiques imidazolés (éconazole/Pevaryl, kétoconazole/Ketoderm 2 %, isoconazole/Fazol, tioconazole/Trosyd) ou ciclopiroxolamine (Mycoster) pendant 3 semaines ; terbinafine (Lamisil) 1 semaine. Onyxis : simple — amorolfine (Loceryl) ou ciclopirox (Mycoster) pendant 3 à 6 mois ; avec atteinte matricielle — terbinafine comprimés pendant 2 à 3 mois. Teignes : griséofulvine (fongistatique ; 15-20 mg/kg/j pendant 6 semaines + lotion imidazolée locale ; corticoïde quelques jours dans les formes inflammatoires), plus produite depuis 2021 → nouveau schéma chez l'enfant >10 kg : itraconazole dans les teignes microsporiques, terbinafine dans les teignes trichophytiques. Résistance : résistance à la terbinafine liée à des mutations du gène de la squalène époxydase (SQLE) chez T. rubrum, T. interdigitale et T. mentagrophytes génotype VIII (T. indotineae, ~70 % des résistances) → passer aux azolés ; susceptibilité réduite aux azolés par surexpression de 2 gènes de transporteurs d'efflux. Prophylaxie : individuelle — ne pas échanger objets de toilette/vêtements ; éviction scolaire dans les teignes anthropophiles jusqu'à guérison ; couper les cheveux autour des lésions ou rasage complet dans les teignes trichophytiques ; athlete's foot — laver les pieds et essuyer les espaces interorteils, chaussettes en coton, pas d'échange de serviettes/sandalettes, ne pas marcher pieds nus dans les piscines ; collective — sandalettes dans les douches publiques, piscines, hammams, dépistage et traitement des agents contaminateurs animaux ou humains"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide; some species cosmopolitan (N. gypsea, M. audouinii, E. floccosum), others restricted: T. concentricum (Far East, Tokelau), M. ferrugineum (Asia, Central Africa), T. schoenleinii (Mediterranean rim), T. soudanense (West Africa)",
+        "fr": "Mondiale ; certaines espèces cosmopolites (N. gypsea, M. audouinii, E. floccosum), d'autres à répartition limitée : T. concentricum (Extrême-Orient, Tokelau), M. ferrugineum (Asie, Afrique centrale), T. schoenleinii (rive méditerranéenne), T. soudanense (Afrique occidentale)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "aspergillus-spp",
+      "lessonId": 24,
+      "names": {
+        "en": "Aspergillus fumigatus / flavus / niger / terreus / nidulans",
+        "fr": "Aspergillus spp."
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Opportunistic, ubiquitous saprophytic filamentous fungus — asexual: Deuteromycotina, Hyphomycetes, Moniliales, Aspergillaceae; sexual: Ascomycotina, Ascomycetes, Eurotiales. >450 species, ~20 in human pathology; A. fumigatus = most pathogenic (80% of cases); others: A. flavus, A. terreus, A. nidulans, A. niger, A. versicolor",
+        "fr": "Champignon filamenteux saprophyte, ubiquitaire, opportuniste — asexuée : Deuteromycotina, Hyphomycètes, Moniliales, Aspergillacées ; sexuée : Ascomycotina, Ascomycètes, Eurotiales. >450 espèces, une vingtaine en pathologie humaine ; A. fumigatus = la plus pathogène (80 % des cas) ; autres : A. flavus, A. terreus, A. nidulans, A. niger, A. versicolor"
+      },
+      "morphology": {
+        "en": "Hyaline, septate filaments 2-4 µm, regular, dichotomous branching at acute 45° angles. Unseptate stipe perpendicular to the filament bearing a terminal vesicle: stipe + vesicle = conidiophore. Phialides borne directly on the vesicle (uniseriate head) or via metulae (biseriate head); phialides produce phialospores (conidia 2-5 µm, very volatile = dissemination). Vesicle + phialides + phialospores = aspergillar head. Sexual stage in some species (A. nidulans = Emericella nidulans): cleistothecia with asci of 8 ascospores and « Hülle cells »",
+        "fr": "Filaments hyalins, septés de 2 à 4 µm, réguliers, ramification dichotomique à angle aigu de 45°. Stipe non septé perpendiculaire au filament portant une vésicule terminale : stipe + vésicule = conidiophore. Phialides portées directement par la vésicule (tête unisériée) ou par l'intermédiaire de métules (tête bisériée) ; les phialides produisent des phialospores (conidies de 2 à 5 µm, très volatiles = dissémination). Vésicule + phialides + phialospores = tête aspergillaire. Stade sexué chez certaines espèces (A. nidulans = Emericella nidulans) : cléistothèces contenant des asques à 8 ascospores et « Hülle cells » (cellules en noisette)"
+      },
+      "transmission": {
+        "en": "Inhalation of airborne conidia (main route); direct inoculation (burnt skin, contaminated object, corneal trauma by plant, per-operative); haematogenous dissemination of a localised form; food contamination controversial; NO interhuman transmission. Hospital: construction/demolition works resuspend spores, ventilation/air conditioning systems spread them (« aspergillar clouds »)",
+        "fr": "Inhalation de conidies aériennes (voie principale) ; inoculation directe (peau lésée/brûlés, objet contaminé, traumatisme cornéen par corps végétal, peropératoire) ; dissémination hématogène d'une forme localisée ; contamination alimentaire controversée ; PAS de contamination interhumaine. Milieu hospitalier : les travaux (démolition, terrassement, rénovation) remettent les spores en suspension, les systèmes de ventilation/climatisation les véhiculent (« nuages aspergillaires »)"
+      },
+      "lifecycle": {
+        "en": "Biotope: air, soil, water, compost, mouldy hay, straw, grain silos, decaying organic matter, dust, air conditioning, some foods (pepper, kiwi, tea). Virulence factors: abundance and small size of spores (2-3 µm in A. fumigatus → reach alveoli), hydrophobicity, thermotolerance, filamentation, low nutritional requirements, osmophily/xerophily/microaerophily, adhesion molecules, toxins (aflatoxin of A. flavus → primary liver cancer; mycotoxins → allergy), vascular tropism/angioinvasion, proteases. Host defences: skin barrier, mucociliary clearance, surfactant (proteins A and D), alveolar macrophage (spores only; inactive on pregerminated spores/filaments), neutrophils +++ (filaments, pregerminated conidia), monocytes",
+        "fr": "Biotope : air, sol, eau, compost, foin moisi, paille, silos à grain, matières organiques en décomposition, poussière, climatisation, certains aliments (poivre, kiwi, thé). Facteurs de virulence : abondance et petite taille des spores (2-3 µm chez A. fumigatus → atteignent les alvéoles), hydrophobicité, thermotolérance, filamentation, faible exigence nutritive, osmophilie/xérophilie/microaérophilie, molécules d'adhésion, toxines (aflatoxine d'A. flavus → cancer primitif du foie ; mycotoxines → allergie), tropisme vasculaire/angioinvasion, protéases. Défenses de l'hôte : barrière cutanée, clairance mucociliaire, surfactant (protéines A et D), macrophage alvéolaire (spores seulement ; inactif sur spores prégermées/filaments), polynucléaires neutrophiles +++ (filaments, conidies prégermées), monocytes"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Immunoallergic: allergic asthma (inhalation of conidia + atopy, type I); extrinsic allergic alveolitis (massive repeated exposure, farmer's lung, type III, no atopy: cough, dyspnoea, fever, crackles at each exposure, BAL lymphocytosis, anti-Aspergillus precipitins); ABPA / Hinson-Pepys disease (colonisation of the bronchial tree in asthma/cystic fibrosis; asthmatic episodes, thick sputum, bronchial casts containing mycelial filaments; hypersensitivity I + III; hypereosinophilia, raised specific IgE; transient or persistent opacities); allergic aspergillar sinusitis (persistent sinusitis, nasal obstruction, polyps, hypereosinophilia)",
+          "Aspergilloma (fungus ball/« truffe »): mass in a pre-existing cavity (tuberculous cavern, hydatid cyst, bronchiectasis, fibrocystic sarcoidosis, bullous emphysema, excavated cancer, silicosis…) without tissue/vascular invasion; often asymptomatic, haemoptysis, chest pain, cough, fever resistant to antibiotics; usually single, upper lobes; simple (thin-walled cavity) or complex",
+          "Chronic cavitary pulmonary aspergillosis (CCPA) → chronic fibrosing (CFPA); chronic necrotising (semi-invasive, CNPA) in partially immunosuppressed (alcoholism, diabetes, corticosteroids, chronic respiratory disease): micro-invasion without vascular involvement; bronchial aspergillosis; pleural aspergillosis; sinus fungus ball (often dental origin)",
+          "Invasive pulmonary aspergillosis (IPA): angioinvasive, profound immunodepression — neutropenia <500/mm³ for >10 days or <100/mm³, prolonged corticosteroids (>3 weeks), allogeneic HSC graft (GVHD), solid organ transplant, CMV, chronic granulomatous disease, AIDS CD4 <50, influenza/SARS-CoV-2, ICU; fever resistant to broad-spectrum antibiotics >2 days, cough, dyspnoea, chest pain; CT: early halo sign, late air-crescent sign; classified proven/probable/possible; metastatic localisations (brain, bone, sinus, liver, kidney, heart, skin); invasive sinusitis with bone invasion",
+          "Extra-respiratory: deep (cerebral, bone, renal, splenic, thyroid, endophthalmitis, endocarditis, post-surgical/traumatic); superficial: subungual onychomycosis (A. versicolor; neutropenic entry port), otomycosis (A. niger; itching, hypoacusis, otorrhoea), aspergillar keratitis (plant trauma, contact lenses; may progress to endophthalmitis), cutaneous (burns +++, drug use, catheters; or metastatic); can cause fungal mycetoma after trauma"
+        ],
+        "fr": [
+          "Immunoallergiques : asthme aspergillaire (inhalation de conidies + atopie, type I) ; alvéolite allergique extrinsèque (exposition massive et répétée, poumon de fermier, type III, sans atopie : toux, dyspnée, fièvre, râles crépitants à chaque exposition, lymphocytose au LBA, précipitines anti-Aspergillus) ; ABPA / maladie de Hinson-Pepys (colonisation de l'arbre trachéobronchique dans l'asthme/mucoviscidose ; épisodes asthmatiques, expectoration épaisse, moules bronchiques contenant des filaments mycéliens ; hypersensibilité I + III ; hyperéosinophilie, IgE spécifiques élevées ; opacités transitoires ou persistantes) ; sinusite aspergillaire allergique (sinusite persistante, obstruction nasale, polypes, hyperéosinophilie)",
+          "Aspergillome (truffe aspergillaire) : masse dans une cavité préexistante (caverne tuberculeuse, kyste hydatique, DDB, sarcoïdose fibrokystique, emphysème bulleux, cancer excavé, silicose…) sans invasion tissulaire ni vasculaire ; souvent asymptomatique, hémoptysies, douleur thoracique, toux, fièvre résistante aux antibiotiques ; généralement unique, lobes supérieurs ; simple (cavité à paroi mince) ou complexe",
+          "Aspergillose pulmonaire chronique cavitaire (APCC) → fibrosante (APCF) ; chronique nécrosante (semi-invasive, APCN) chez le sujet partiellement immunodéprimé (éthylisme, diabète, corticothérapie, pathologie respiratoire chronique) : micro-invasion sans atteinte vasculaire ; bronchite aspergillaire ; aspergillose pleurale ; balle fongique sinusienne (souvent d'origine dentaire)",
+          "Aspergillose pulmonaire invasive (API) : angio-invasive, immunodépression profonde — neutropénie <500/mm³ >10 jours ou <100/mm³, corticothérapie prolongée (>3 semaines), allogreffe de CSH (GVH), greffe d'organe solide, CMV, granulomatose septique chronique, SIDA CD4 <50, grippe/SARS-CoV-2, réanimation ; fièvre résistante >2 jours aux antibiotiques à large spectre, toux, dyspnée, douleur thoracique ; TDM : signe du halo précoce, signe du croissant gazeux tardif ; classée prouvée/probable/possible ; localisations métastatiques (cerveau, os, sinus, foie, rein, cœur, peau) ; sinusite invasive avec envahissement osseux",
+          "Extra-respiratoires : profondes (cérébrale, osseuse, rénale, splénique, thyroïdienne, endophtalmie, endocardite, post-chirurgicale/traumatique) ; superficielles : onychomycose sous-unguéale (A. versicolor ; porte d'entrée du neutropénique), otomycose (A. niger ; démangeaisons, hypoacousie, otorrhées), kératite aspergillaire (traumatisme végétal, lentilles ; peut évoluer en endophtalmie), cutanée (brûlés +++, toxicomanie, cathéters ; ou métastatique) ; peut donner un mycétome fongique après traumatisme"
+        ]
+      },
+      "diagnosis": {
+        "en": "Difficult (ubiquitous mould): oriented by terrain, risk factors, imaging, clinical and biological data. Superficial: direct exam (filaments 2-4 µm, 45° dichotomous branching; heads exceptionally); culture mandatory (tubes preferable to Petri dishes; Sabouraud + chloramphenicol with and without actidione; 25 °C and 37 °C; 48 h-1 week; selective subculture Czapek/malt agar; adhesive-tape « flag » method). Interpretation: repeat 3 times, same species, positive direct exam, abundant culture on all points, no dermatophyte; negative direct exam + positive culture = probable contamination; nails: histology shows filament penetration. Respiratory: sputum, bronchial aspirate (contamination/colonisation possible), BAL (sensitivity 50% for IPA), biopsies (mycology + histology: PAS, Gram, Gomori-Grocott, silver). Imaging: aspergilloma = « grelot/air-crescent » image (dense round mobile opacity in cavity with gas crescent); ABPA transient/persistent opacities; IPA CT halo then air-crescent; invasive sinusitis bone invasion. Serology: antibodies (IFI, HAI, ELISA, WB; immunoprecipitation IEP/IDD/electrosyneresis most specific — ABPA 1-5 arcs, aspergilloma 3-10+ arcs, CNPA/AAE positive; rise = relapse; poor sensitivity in IPA); antigens in IPA: galactomannan (ELISA) and β-(1,3)-D-glucan (panfungal except Cryptococcus and Zygomycetes). MALDI-TOF, real-time PCR, animal inoculation, antifungigram (agar diffusion)",
+        "fr": "Difficile (moisissure omniprésente) : orienté par le terrain, les facteurs de risque, l'imagerie, la clinique et la biologie. Superficiel : examen direct (filaments de 2-4 µm, ramification dichotomique à 45° ; têtes exceptionnellement) ; culture obligatoire (tubes préférables aux boîtes de Pétri ; Sabouraud + chloramphénicol avec et sans actidione ; 25 °C et 37 °C ; 48 h à 1 semaine ; repiquage sélectif Czapek/gélose au malt ; méthode du drapeau au ruban adhésif). Interprétation : répéter 3 fois, même espèce, direct positif, culture abondante sur tous les points, absence de dermatophyte ; direct négatif + culture positive = souillure probable ; ongles : l'histologie visualise la pénétration des filaments. Respiratoire : expectorations, aspiration bronchique (contamination/colonisation possibles), LBA (sensibilité 50 % pour l'API), biopsies (mycologie + anatomopathologie : PAS, Gram, Gomori-Grocott, imprégnation argentique). Imagerie : aspergillome = image « en grelot » (opacité dense ronde mobile dans une cavité surmontée d'un croissant gazeux) ; ABPA opacités transitoires/persistantes ; API TDM halo puis croissant gazeux ; sinusite invasive envahissement osseux. Sérologie : anticorps (IFI, HAI, ELISA, WB ; immunoprécipitation IEP/IDD/électrosynérèse les plus spécifiques — ABPA 1 à 5 arcs, aspergillome 3 à 10 arcs et plus, APCN/AAE positives ; remontée = récidive ; peu sensible dans l'API) ; antigènes dans l'API : galactomannane (ELISA) et β-(1,3)-D-glucane (panfongique sauf Cryptococcus et Zygomycètes). MALDI-TOF, PCR en temps réel, inoculation animale, antifongigramme (diffusion en gélose)"
+      },
+      "treatment": {
+        "en": "Immunoallergic: anti-inflammatory + local care (bronchodilators, mucolytics) + allergen avoidance; extrinsic allergic alveolitis: corticosteroids + stop contaminating activity; ABPA: corticosteroids + oral antifungal (itraconazole or voriconazole). Aspergilloma: surgery (++); if contraindicated, intracavitary amphotericin B deoxycholate or prolonged oral itraconazole; embolisation of arteries for haemoptysis; preventive: excision/collapse of residual cavities. Localised aspergillosis: remove fungal mass (surgery, curettage, drainage) + oral itraconazole or voriconazole. Invasive: voriconazole IV (loading 2 × 6 mg/kg day 1, then 2 × 4 mg/kg/day); second line amphotericin B IV, caspofungin acetate IV or oral posaconazole; surgery (prevent haemorrhagic complications); empirical treatment of possible IPA with liposomal amphotericin B (AmBisome) and caspofungin. Prevention in high-risk units: HEPA air filtration, rigorous bio-cleaning, Aspergillus-free environment (no plants, no pepper sachets), decontaminated diet, avoid demolition works or partition work zones, restrict visits, regular surveillance (CT, galactomannan); primary and secondary chemoprophylaxis with posaconazole",
+        "fr": "Immuno-allergiques : traitement anti-inflammatoire + soins locaux (bronchodilatateurs, mucolytiques) + éviction de l'allergène ; alvéolite allergique extrinsèque : corticothérapie + arrêt de l'activité contaminante ; ABPA : corticothérapie + antifongique oral (itraconazole ou voriconazole). Aspergillome : chirurgie (++) ; si contre-indication, amphotéricine B désoxycholate intracavitaire ou itraconazole oral en cure prolongée ; embolisation sélective des artères pour les hémoptysies ; préventif : exérèse ou affaissement des cavités résiduelles. Aspergilloses localisées : supprimer la masse fongique (chirurgie, curetage, drainage) + itraconazole ou voriconazole oral. Invasives : voriconazole IV (dose de charge 2 × 6 mg/kg le 1er jour puis 2 × 4 mg/kg/j) ; seconde intention amphotéricine B IV, acétate de caspofungine IV ou posaconazole oral ; chirurgie (prévention des complications hémorragiques) ; traitement empirique des API possibles par AmBisome (amphotéricine B liposomale) et caspofungine. Prévention dans les services à haut risque : filtration d'air HEPA, bio-nettoyage rigoureux, environnement exempt d'Aspergillus (pas de plantes, pas de poivre en sachet), alimentation décontaminée, éviter les travaux de démolition ou cloisonner les zones de travaux, visites limitées, surveillance régulière (scanner, galactomannane) ; chimioprophylaxie primaire et secondaire par posaconazole"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide (ubiquitous environmental mould)",
+        "fr": "Mondiale (moisissure environnementale ubiquitaire)"
+      },
+      "eosinophilia": true
+    },
+    {
+      "id": "mucorales",
+      "lessonId": 25,
+      "names": {
+        "en": "Mucorales (Rhizopus, Mucor, Rhizomucor, Lichtheimia, Saksenaea)",
+        "fr": "Mucorales (Rhizopus, Mucor, Rhizomucor, Lichtheimia, Saksenaea)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Opportunistic angioinvasive filamentous fungi (agents of mucormycosis) — Fungi, Mucormycota, Mucoromycotina, Mucoromycetes, order Mucorales; 12 genera in human pathology, 39 species (Rhizopus arrhizus, Mucor racemosus, Lichtheimia corymbifera…). 3rd invasive fungal infection after aspergillosis and candidiasis; rare but mortality 40-100%; surge of COVID-associated mucormycosis (CAM): ~half of cases Rhizopus, then Mucor and Lichtheimia (type 2 diabetes/ketoacidosis, steroids, antibiotics)",
+        "fr": "Champignons filamenteux opportunistes angio-invasifs (agents des mucormycoses) — Fungi, Mucormycota, Mucoromycotina, Mucoromycètes, ordre des Mucorales ; 12 genres en pathologie humaine, 39 espèces (Rhizopus arrhizus, Mucor racemosus, Lichtheimia corymbifera…). 3ème infection fongique invasive après l'aspergillose et la candidose ; rare mais mortalité de 40 à 100 % ; recrudescence des mucormycoses associées au COVID (CAM) : près de la moitié des cas à Rhizopus, puis Mucor et Lichtheimia (diabète de type 2/acidocétose, stéroïdes, antibiotiques)"
+      },
+      "morphology": {
+        "en": "Hyalohyphomycetes with little or no septate (coenocytic) mycelium, broad irregular ribbon-like hyphae (5-15 µm) with non-parallel edges and RIGHT-ANGLE branching (vs 45° acute angle of Aspergillus); abundant sporulation, airborne spores. Culture: rhizoids, sporangiophores (sporocystophores) bearing sporangia/sporocysts containing endospores; columella; woolly aerial mycelium, white to grey/dark grey, pale reverse",
+        "fr": "Hyalohyphomycètes à mycélium peu ou pas cloisonné (coenocytique), filaments larges, irréguliers, rubanés (5-15 µm), à bords non parallèles et ramification à ANGLE DROIT (vs angle aigu de 45° chez Aspergillus) ; sporulation abondante, spores aéroportées. En culture : rhizoïdes, sporangiophores (sporocystophores) portant des sporanges/sporocystes contenant les endospores ; columelle ; colonies duveteuses à mycélium aérien blanc à gris, gris foncé, pâles au verso"
+      },
+      "transmission": {
+        "en": "Inhalation (+++), ingestion, or transcutaneous (trauma, burns, surgery). Cosmopolitan exogenous thermotolerant saprophytes of soil, decaying matter, fruits, vegetables, cereal grains, compost, plant debris, animal droppings",
+        "fr": "Inhalation (+++), ingestion, ou voie transcutanée (traumatisme, brûlures, chirurgie). Saprophytes exogènes cosmopolites et thermotolérants du sol, matières en décomposition, fruits, légumes, graines de céréales, compost, débris végétaux, excréments d'animaux"
+      },
+      "lifecycle": {
+        "en": "Alveolar macrophages = 1st line of defence against spores; neutrophils inhibit spore germination and hyphal growth; hyperglycaemia, corticosteroids and low pH impair macrophage function. Iron overload (thalassaemia, allografts, deferoxamine, haemodialysis) favours growth and virulence. Spores germinate, invade host cells and secrete lytic enzymes and toxins (« mucoricin ») → angiotropism with thrombosis and tissue necrosis (+++). Risk factors: neutropenia +++ (haematological malignancies), diabetes ± ketoacidosis, trauma (burns, surgery), solid organ/bone marrow transplant, renal failure, chemotherapy, corticosteroids, immunosuppressants, AIDS, malnutrition, prematurity, IV drug use, iron overload",
+        "fr": "Les macrophages alvéolaires sont la 1ère ligne de défense contre les spores ; les polynucléaires neutrophiles inhibent la germination des spores et le développement des filaments ; hyperglycémie, corticoïdes et pH bas altèrent la fonction des macrophages. La surcharge en fer (thalassémie, allogreffes, déféroxamine, hémodialyse) favorise la croissance et la virulence. Les spores germent, envahissent les cellules hôtes et sécrètent des enzymes lytiques et des toxines (« mucoricine ») → angiotropisme avec thrombose et nécrose tissulaire (+++). Facteurs de risque : neutropénie +++ (hémopathies malignes), diabète ± acidocétose, traumatisme (brûlures, chirurgie), transplantation d'organe solide/moelle osseuse, insuffisance rénale, chimiothérapie, corticothérapie, immunosuppresseurs, SIDA, dénutrition, prématurité, toxicomanie IV, surcharge en fer"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Acute disease, 5 clinical forms according to entry portal and terrain; mortality up to 40-100%",
+          "Rhino-orbito-cerebral (ROCM) — most common worldwide, after inhalation; diabetics in ketoacidosis, neutropenia, transplant; Rhizopus arrhizus in most cases: starts in the (maxillary) sinuses, blackish palate and nasal mucosa; unilateral facial pain/headache, soft tissue swelling and peri-nasal ulceration, haemorrhagic nasal discharge, fever; black necrotic eschar of palate/nasal mucosa = important sign; regional extension to nose, palate, orbit (nasal wing necrosis, ocular involvement), brain",
+          "Pulmonary — 2nd most frequent: profound neutropenia +++, prolonged corticosteroids ++, ± diabetes, transplant, HIV, haematological malignancies, deferoxamine; fever, cough, chest pain, haemoptysis; X-ray/CT: infiltrate, cavitation, halo, unilateral upper lobe, pleural effusion, nodules; rapid progression, extensive parenchymal necrosis, vascular invasion with haemorrhage and dissemination; mortality up to 83%. Differential: invasive pulmonary aspergillosis (galactomannan + and β-D-glucan + in aspergillosis; β-D-glucan NEGATIVE in Mucorales — little in their wall)",
+          "Primary cutaneous and subcutaneous: mostly immunocompetent after trauma (burns, road accidents) or superinfection of pre-existing lesion: inflammation, ulceration, suppuration, necrosis (cellulitis; newborns)",
+          "Gastro-intestinal: rare, often fatal, in immunocompetent and immunocompromised and newborns (necrotising enterocolitis), malnutrition, prematurity; ingestion of spores; fever, abdominal pain, transit disorders, nausea, haematemesis, vomiting, peritonitis, digestive perforations and haemorrhages; endoscopy: ulcerations with grey-black mucosa by wall necrosis",
+          "Disseminated: severe prognosis, death within days by vessel thrombosis and tissue necrosis, mortality up to 100%; severely immunocompromised, major trauma, transplant, haematological malignancy, IV drug use; endocarditis, cerebral/renal abscess, peritonitis (catheter), bone, otitis"
+        ],
+        "fr": [
+          "Maladie aiguë, 5 formes cliniques selon la porte d'entrée et le terrain ; mortalité jusqu'à 40-100 %",
+          "Rhino-orbito-cérébrale (ROCM) — la plus courante dans le monde, après inhalation ; diabétiques en acidocétose, neutropénie, transplantation ; Rhizopus arrhizus isolé dans la majorité des cas : début dans les sinus (maxillaire), aspect noirâtre du palais et de la muqueuse nasale ; douleur faciale/céphalées unilatérales, tuméfaction des tissus mous et ulcérations péri-nasales, écoulement nasal hémorragique, fièvre ; escarre nécrotique noire du palais ou de la muqueuse nasale = signe important ; extension régionale au nez, palais, orbite (nécrose de l'aile du nez, atteinte oculaire), cerveau",
+          "Pulmonaire — 2ème manifestation la plus fréquente : neutropénies profondes +++, corticothérapie prolongée ++, diabète ±, transplantés, VIH, hémopathies malignes, déféroxamine ; fièvre, toux, douleurs thoraciques, hémoptysie ; radio/scanner : infiltrat, excavation, halo, siège unilatéral lobe supérieur, épanchement pleural, nodules ; progression rapide, nécrose parenchymateuse extensive, atteinte vasculaire avec hémorragie et dissémination ; mortalité jusqu'à 83 %. Diagnostic différentiel : aspergillose pulmonaire invasive (galactomannane + et β-D-glucane + dans l'aspergillose ; β-D-glucane NÉGATIF chez les Mucorales — paroi qui en contient peu)",
+          "Cutanée primitive et sous-cutanée : surtout chez l'immunocompétent après un traumatisme (brûlure, accidents de la route) ou surinfection d'une lésion préexistante : inflammation, ulcération, suppuration, nécrose (cellulite ; nouveau-né)",
+          "Gastro-intestinale : rare, souvent fatale, chez l'immunocompétent et l'immunodéprimé et le nouveau-né (entérocolite nécrosante), dénutrition, prématurité ; ingestion de spores ; fièvre, douleurs abdominales, troubles du transit, nausées, hématémèses, vomissements, péritonite, perforations et hémorragies digestives ; endoscopie : ulcérations à aspect gris-noir de la muqueuse par nécrose de la paroi",
+          "Disséminée : pronostic sévère, évolution en quelques jours vers la mort par thrombose des vaisseaux et nécrose tissulaire, mortalité jusqu'à 100 % ; grands immunodéprimés, traumatisme majeur, transplantation, hémopathies malignes, toxicomanie IV ; endocardite, abcès cérébral/rénal, péritonite (cathéter), os, otite"
+        ]
+      },
+      "diagnosis": {
+        "en": "Difficult, rarely made before death. Samples: tracheal aspirate, BAL (centrifuge), sinus pus, skin/bone biopsies — biopsies are the best specimens (cut in small pieces, do NOT grind: hyphae are easily damaged). Direct exam (+++): between slide and coverslip with 10-20% KOH; fluorescent Calcofluor (blue-green hyphae under UV): irregular very broad hyphae (5-15 µm), little or non-septate, right-angle branching. Culture (essential for genus/species and susceptibility testing; rarely positive): Sabouraud + chloramphenicol WITHOUT actidione, rapid growth 24-72 h at 25-37 °C filling the tube/dish, woolly colonies; valuable if sterile site or repeated isolation (Mucorales are frequent contaminants). Histopathology = reference (PAS, Gomori-Grocott, HES: hyphae invading tissues and vessels, tissue necrosis with neutrophil infiltrate and focal granulomatous inflammation). MALDI-TOF (species; limited by database), tissue PCR (species; urgent need for molecular test on blood, respiratory samples, tissue, urine). No serological test",
+        "fr": "Difficile, rarement posé avant le décès. Prélèvements : aspiration trachéale, LBA (à concentrer par centrifugation), pus de sinus, biopsies cutanées/osseuses — les biopsies sont les meilleurs échantillons (couper en petits morceaux, NE PAS broyer : hyphes facilement endommagés). Examen direct (+++) : entre lame et lamelle avec KOH à 10-20 % ; Calcofluor fluorescent (hyphes bleu-vert en lumière UV) : filaments irréguliers très larges (5 à 15 µm), peu ou non cloisonnés, ramification à angle droit. Culture (essentielle pour genre/espèce et tests de sensibilité ; rarement positive) : Sabouraud + chloramphénicol SANS actidione, croissance rapide en 24-72 h à 25-37 °C envahissant le tube/la boîte, colonies duveteuses ; valeur si site stérile ou isolements répétés (les Mucorales sont de fréquents contaminants). Histopathologie = référence (PAS, Gomori-Grocott, HES : hyphes envahissant tissus et vaisseaux, nécrose tissulaire avec infiltration neutrophile et inflammation granulomateuse focale). MALDI-TOF (espèce ; limité par la base de données), PCR sur tissus (espèce ; besoin urgent d'un test moléculaire sur sang, prélèvements respiratoires, tissus, urines). Pas de test sérologique"
+      },
+      "treatment": {
+        "en": "Medico-surgical. Correct the terrain: reduce corticosteroids, stop immunosuppressants, control diabetes, stop deferoxamine, correct neutropenia (G-CSF). First line: liposomal amphotericin B (L-AmB) 5-10 mg/kg for 10-14 days, or amphotericin B 1-1.5 mg/kg/day (nephrotoxicity), or amphotericin B lipid complex (ABLC) 3-5 mg/kg. Alternatives: isavuconazole (oral and IV) or posaconazole (oral). Wide and early surgical excision of infected tissue; antifungal + surgery, combination (echinocandin + liposomal AmB) seems to give good results. Continue until resolution of signs/symptoms, resolution or improvement of radiological image, and resolution of immunodepression. NB: Mucorales are RESISTANT to voriconazole (used for invasive aspergillosis)",
+        "fr": "Médico-chirurgical. Correction du terrain : diminuer la corticothérapie, arrêter les immunosuppresseurs, équilibrer le diabète, arrêter la déféroxamine, corriger la neutropénie (G-CSF). 1ère intention : amphotéricine B liposomale (L-AmB) 5-10 mg/kg pendant 10 à 14 jours, ou amphotéricine B 1-1,5 mg/kg/j (néphrotoxicité), ou complexe lipidique d'amphotéricine B (ABLC) 3-5 mg/kg. Alternatives : isavuconazole (oral et IV) ou posaconazole (oral). Excision chirurgicale large et précoce des tissus infectés ; association antifongique + chirurgie, traitement combiné (échinocandine + AmB liposomale) semblant donner de bons résultats. Poursuivre jusqu'à résolution des signes et symptômes, résolution ou amélioration de l'image radiologique et résolution de l'immunodépression. NB : les Mucorales sont RÉSISTANTS au voriconazole (utilisé dans l'aspergillose invasive)"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide; increased incidence in uncontrolled diabetics and immunosuppressed; surge during the COVID-19 pandemic",
+        "fr": "Mondiale ; incidence accrue chez le diabétique déséquilibré et l'immunodéprimé ; recrudescence pendant la pandémie de COVID-19"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "fusarium-spp",
+      "lessonId": 26,
+      "names": {
+        "en": "Fusarium spp. (F. solani, F. oxysporum, F. verticillioides, F. moniliforme)",
+        "fr": "Fusarium spp. (F. solani, F. oxysporum, F. verticillioides, F. moniliforme)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Cosmopolitan opportunistic saprophytic hyalohyphomycete (soil, plants/cereals, air, water, organic substrates) — Fungi, Ascomycota, Sordariomycetes, Hypocreales, Fusarium; >300 species (~70 well studied) grouped in species complexes; 2nd filamentous fungus after Aspergillus (esp. in bone marrow graft recipients); mainly plant pathogens (cereal losses, mycotoxins); main human pathogens: F. solani (+++), F. oxysporum, F. verticillioides, F. moniliforme",
+        "fr": "Hyalohyphomycète saprophyte opportuniste cosmopolite (sol, plantes/céréales, air, eau, substrats organiques) — Fungi, Ascomycota, Sordariomycètes, Hypocréales, Fusarium ; >300 espèces (~70 bien étudiées) regroupées en complexes d'espèces ; 2ème champignon filamenteux après Aspergillus (notamment chez les greffés de moelle) ; surtout phytopathogènes (pertes de récoltes, mycotoxines) ; principales espèces pathogènes pour l'homme : F. solani (+++), F. oxysporum, F. verticillioides, F. moniliforme"
+      },
+      "morphology": {
+        "en": "Culture (3-7 days at 25 °C, Sabouraud or PDA, no actidione): colonies white, lavender, pink, salmon or grey, velvety/cottony — pigmentation is the most important macroscopic feature. Microscopy: hyaline septate hyphae, branching at acute or right angle; characteristic multicellular macroconidia (3-5 septa), curved, fusoid or banana-shaped; unicellular ovoid-cylindrical microconidia; chlamydospores in some species. Direct exam: thin septate hyphae, acute or right-angle branching",
+        "fr": "Culture (3 à 7 jours à 25 °C, Sabouraud ou PDA, sans actidione) : colonies blanches, lavande, roses, saumon ou grises, veloutées/cotonneuses — la pigmentation est la caractéristique macroscopique la plus importante. Microscopie : filaments hyalins cloisonnés à ramification en angle aigu ou droit ; macroconidies multicellulaires caractéristiques (3 à 5 septa), courbées, fusoïdes ou en forme de banane ; microconidies unicellulaires ovoïdes à cylindriques ; chlamydospores chez certaines espèces. Examen direct : hyphes septés fins, ramifiés à angle aigu ou droit"
+      },
+      "transmission": {
+        "en": "Breach of mucosal or skin barrier = major factor of invasive fusariosis. Entry: respiratory (aerocontamination), cutaneous (trauma, burns), keratitis (contact lens), onyxis/perionyxis/interdigital intertrigo (→ dissemination in immunocompromised)",
+        "fr": "La rupture de la barrière muqueuse ou cutanée est le facteur majeur de la fusariose invasive. Porte d'entrée : respiratoire (aérocontamination), cutanée (traumatisme, brûlures), kératite (lentille cornéenne), onyxis/périonyxis/intertrigo interdigital (→ dissémination chez l'immunodéprimé)"
+      },
+      "lifecycle": {
+        "en": "Haematogenous dissemination with angioinvasion (thrombosis, necrosis). Immunocompromised: acute leukaemia (90% of cases), myeloma, cancer, bone marrow or solid organ transplant, burns, diabetes; deep (<100/mm³) and prolonged (>10 days) neutropenia, high-dose corticosteroids, T-cell immunity deficiency, skin infections and onychomycosis. Immunocompetent: localised forms (onychomycosis, keratitis, keratitis on lens), better prognosis",
+        "fr": "Dissémination hématogène avec angio-invasion (thrombose, nécrose). Immunodéprimés : leucémies aiguës (90 % des cas), myélomes, cancéreux, greffés de moelle ou d'organe solide, brûlés, diabétiques ; neutropénie profonde (<100/mm³) et prolongée (>10 jours), corticothérapie à fortes doses, déficit de l'immunité cellulaire T, infections cutanées et onychomycoses. Immunocompétents : formes localisées (onychomycose, kératite, kératite sur lentille), pronostic moins grave"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "3 types of manifestations: allergic (hypersensitivity → sinusitis, allergic bronchopneumopathy), toxinic (mycotoxins after ingestion of contaminated cereals), infectious",
+          "Immunocompetent: localised infections — keratitis, endophthalmitis (lenses), onychomycosis, cutaneous infections, mycetomas, osteitis, arthritis",
+          "Immunocompromised: disseminated infection (neutropenic +++ and/or corticosteroids: haematological malignancy, marrow graft): fever resistant to antibiotics (92%), secondary skin lesions (50-90%) on extremities, trunk, face — painful nodules or papules, erythema → target-like (cocarde) necrosis, sometimes the only clue; blood cultures positive in ~50% (unusual for a mould); mortality 70-90% (~75% in neutropenic), poor treatment response",
+          "Other sites: sinusitis/pneumo-sinusitis, pneumonia (infiltrates → nodules, cavity), palatal necrosis (black eschar), periorbital, ocular, cerebral",
+          "Differential: disseminated aspergillosis — fusariosis favoured by skin lesions and positive blood cultures"
+        ],
+        "fr": [
+          "3 types de manifestations : allergiques (hypersensibilité → sinusite, broncho-pneumopathie allergique), toxiniques (mycotoxines après ingestion de céréales contaminées), infectieuses",
+          "Immunocompétent : infections localisées — kératites, endophtalmies (lentilles), onychomycoses, infections cutanées, mycétomes, ostéites, arthrites",
+          "Immunodéprimé : infection disséminée (neutropénique +++ et/ou corticothérapie : hémopathie maligne, greffé médullaire) : fièvre résistante aux antibiotiques (92 %), lésions cutanées secondaires (50-90 %) aux extrémités, tronc, face — nodules ou papules douloureux, érythème → nécrose en cocarde, parfois seul élément évocateur ; hémocultures positives dans ~50 % (inhabituel pour une moisissure) ; mortalité 70-90 % (~75 % chez les neutropéniques), réponse au traitement médiocre",
+          "Autres localisations : sinusite/pneumo-sinusite, pneumopathie (infiltrats → nodules, cavité), nécrose du palais (escarre noire), périorbitaires, oculaires, cérébrales",
+          "Diagnostic différentiel : aspergillose disséminée — fusariose plus évoquée devant les lésions cutanées et des hémocultures positives"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples: skin, BAL, blood (blood culture positive in 50-60%), skin biopsy if necrosis. Direct exam: rapid, thin septate hyphae with acute or right-angle branching. Culture on media WITHOUT cycloheximide (actidione) which inhibits growth: colonies in 3-7 days at 25 °C (Sabouraud, PDA). Fusarium can contaminate laboratory material → isolate from several colonies/cultures; sterile site = always take into account; skin scraping in immunocompetent patient raises contamination → request another sample. Histopathology: PAS/Gomori-Grocott show vascular invasion by hyphae with infarction and necrosis. Molecular: PCR (differentiate species directly from blood, BAL, biopsy or culture); MALDI-TOF MS (rapid accurate identification)",
+        "fr": "Prélèvements : peau, LBA, sang (hémoculture positive dans 50 à 60 % des cas), biopsie cutanée en cas de nécrose. Examen direct : rapide, hyphes septés fins ramifiés à angle aigu ou droit. Culture sur milieux SANS cycloheximide (actidione) qui inhibe la croissance : colonies en 3 à 7 jours à 25 °C (Sabouraud, PDA). Fusarium peut contaminer le matériel de laboratoire → isoler à partir de plusieurs colonies/cultures ; site stérile = toujours à prendre en considération ; raclage cutané chez un patient immunocompétent = suspicion de contamination → demander un autre prélèvement. Histopathologie : PAS/Gomori-Grocott montrent une invasion vasculaire par des hyphes avec infarctus et nécrose. Moléculaire : PCR (différencier les espèces directement à partir du sang, LBA, biopsie ou culture) ; MALDI-TOF MS (identification rapide et précise)"
+      },
+      "treatment": {
+        "en": "Difficult — Fusarium relatively resistant to antifungals. Resect infected tissue (sinus, eye, skin, bone), remove infected catheter; amphotericin B 1-1.5 mg/kg/day or lipid forms 5 mg/kg/day; voriconazole (43% favourable response); posaconazole 2nd line; echinocandins INACTIVE; granulocyte transfusion. Invasive/disseminated: ABLC or IV voriconazole, switch to oral once significant response; continue until all signs resolved, radiology stable and immune reconstitution. Keratitis (emergency, risk of corneal perforation/endophthalmitis): topical + systemic — natamycin 5% (++), amphotericin B drops, voriconazole eye drops, hourly at first; systemic voriconazole in severe cases; corneal graft if non-responders. Onychomycosis (high failure rates): immunocompetent without matrix involvement — ciclopirox (Mycoster) or amorolfine (Loceryl) film-forming solution, chemical avulsion (urea ointment, bifonazole-urea), daily amphotericin B solution; matrix involved — terbinafine tablets ± topical ciclopirox/amorolfine/keratolytics, or itraconazole; mechanical removal of infected nail; immunocompromised: oral voriconazole. Prophylaxis: primary — thorough dermatological exam of extremities at admission, debridement of infected wounds, avulsion of infected nail if neutropenic, mycological exam of suspect lesions, voriconazole or posaconazole if cultures positive for Fusarium; HEPA filter, avoid contact with reservoirs (tap water), clean showers before use by high-risk patients. Secondary (previous fusariosis): reduce immunosuppression if possible, granulocyte transfusion, blood cultures and imaging before immunosuppressive treatment, prophylaxis active on the previously isolated species (voriconazole, posaconazole or lipid amphotericin B)",
+        "fr": "Difficile — Fusarium relativement résistant aux antifongiques. Réséquer les tissus infectés (sinus, œil, peau, os), retirer un cathéter infecté ; amphotéricine B 1-1,5 mg/kg/j ou formes lipidiques 5 mg/kg/j ; voriconazole (43 % de réponse favorable) ; posaconazole en 2ème intention ; échinocandines INACTIVES ; transfusion de granulocytes. Invasives/disséminées : ABLC ou voriconazole IV, relais oral dès réponse significative ; poursuivre jusqu'à disparition de tous les signes, stabilisation radiologique et reconstitution immunitaire. Kératite (urgence, risque de perforation cornéenne/endophtalmie) : association topique + systémique — natamycine 5 % (++), amphotéricine B collyre, voriconazole collyre, toutes les heures au début ; voriconazole systémique dans les cas graves ; greffe de cornée si non-répondeurs. Onychomycose (taux d'échec élevés) : immunocompétent sans atteinte matricielle — solution filmogène de ciclopirox (Mycoster) ou d'amorolfine (Loceryl), avulsion chimique (pommade à l'urée, bifonazole-urée), solution d'amphotéricine B quotidienne ; matrice atteinte — terbinafine comprimés ± ciclopirox/amorolfine/kératolytiques topiques, ou itraconazole ; élimination mécanique de l'ongle infecté ; immunodéprimé : voriconazole per os. Prophylaxie : primaire — examen dermatologique approfondi des extrémités à l'admission, parage des plaies infectées, avulsion d'un ongle infecté si neutropénie, examen mycologique de toute lésion suspecte, voriconazole ou posaconazole si cultures positives à Fusarium ; filtre à air HEPA, éviter le contact avec les réservoirs (eau du robinet), nettoyage soigneux des douches avant utilisation par les patients à haut risque. Secondaire (antécédent de fusariose) : réduire l'immunodépression si possible, transfusion de GB, hémocultures et imagerie avant le traitement immunosuppresseur, prophylaxie active sur l'espèce précédemment isolée (voriconazole, posaconazole ou amphotéricine B lipidique)"
+      },
+      "geographicDistribution": {
+        "en": "Worldwide (cosmopolitan)",
+        "fr": "Mondiale (cosmopolite)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "madurella-mycetomatis",
+      "lessonId": 27,
+      "names": {
+        "en": "Eumycetoma — Madurella mycetomatis (fungal mycetoma)",
+        "fr": "Eumycétome — Madurella mycetomatis (mycétome fongique)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Chronic exogenous fungal subcutaneous infection (neglected tropical disease) producing parasitic grains. Black-grain agents (always fungal): Madurella mycetomatis (main fungal species; Sahelian Africa, Yemen, India), Leptosphaeria senegalensis (fairly frequent; West Africa, India), L. tompkinsii (very rare), Pyrenochaeta romeroi (rare), Madurella grisea (South America), Exophiala jeanselmei (rare). White fungal grains: Scedosporium apiospermum (fairly frequent; equatorial Africa, USA), Acremonium sp., Fusarium sp. (rare)",
+        "fr": "Infection sous-cutanée fongique exogène chronique (maladie tropicale négligée) produisant des grains parasitaires. Agents à grains noirs (toujours fongiques) : Madurella mycetomatis (principale espèce fongique ; Afrique sahélienne, Yémen, Inde), Leptosphaeria senegalensis (assez fréquent ; Afrique de l'Ouest, Inde), L. tompkinsii (très rare), Pyrenochaeta romeroi (rare), Madurella grisea (Amérique du Sud), Exophiala jeanselmei (rare). Grains blancs fongiques : Scedosporium apiospermum (assez fréquent ; Afrique équatoriale, États-Unis), Acremonium sp., Fusarium sp. (rares)"
+      },
+      "morphology": {
+        "en": "Grains 0.5-5 mm, black in Madurella (fistulas in relief); fungal grains show fungal hyphae (PAS, Gomori); slow-growing colonies in culture",
+        "fr": "Grains de 0,5 à 5 mm, noirs chez Madurella (fistules en relief) ; les grains fongiques montrent des filaments fongiques (PAS, Gomori) ; colonies à croissance lente en culture"
+      },
+      "transmission": {
+        "en": "Traumatic inoculation of saprophytes living in soil and plants of endemic zones: dry thorns (Acacia, Balanites aegyptiaca in the Sahel), wounds, pricks, soiled tools, stones, fish bones, animal/insect bites or stings. Mostly men aged 20-40, poor rural populations (farmers, herders), immunocompetent hosts (no link with cellular immunity deficit); individual genetic susceptibility described (Madurella mycetomatis)",
+        "fr": "Inoculation traumatique de saprophytes du sol et des végétaux des zones d'endémie : épines sèches d'Acacia ou de Balanites aegyptiaca au Sahel, plaies, piqûres, outils souillés, pierres, arêtes de poisson, morsures ou piqûres d'animaux et d'insectes. Surtout l'homme de 20-40 ans, populations rurales défavorisées (agriculteurs, éleveurs), sujets immunocompétents (sans lien avec un déficit de l'immunité cellulaire) ; susceptibilité génétique individuelle décrite (Madurella mycetomatis)"
+      },
+      "lifecycle": {
+        "en": "Local implantation after inoculation → long incubation → chronic granulomatous inflammation with production of parasitic grains; extension to muscle, bone and joints, lymphatic spread",
+        "fr": "Implantation locale après inoculation → incubation longue → inflammation granulomateuse chronique avec production de grains parasitaires ; extension aux muscles, os et articulations, extension lymphatique"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Chronic infection: unnoticed inoculation, long incubation, then small painless nodule → adherent subcutaneous mass → after months abscesses connected by fistulised sinuses with serous/purulent discharge and local deformity (spread toes on the foot); then muscle, bone, joint involvement with destructive « honeycomb » osteolysis and lymphatic extension",
+          "Mostly podal (Madura foot); also leg, knee, thigh, hand, arm, scalp (Microsporum ferrugineum), thoracic wall in Latin America (N. brasiliensis), West Africa (Actinomadura pelletieri), abdominal wall (severe, Streptomyces somaliensis)",
+          "Grain colour and fistulas: black grains → raised fistulas (always fungal); red grains → protruding fistulas (always actinomycotic); white/yellow grains → flat fistulas (fungal or actinomycotic)"
+        ],
+        "fr": [
+          "Infection chronique : inoculation souvent inaperçue, incubation longue, puis petit nodule indolore → masse sous-cutanée adhérente → après plusieurs mois abcès reliés par des sinus fistulisés avec écoulement séreux ou purulent et déformation locale (orteils écartés au pied) ; puis atteinte des muscles, os et articulations avec ostéolyse destructrice en « nid d'abeilles » et extension lymphatique",
+          "Localisation surtout podale (pied de Madura) ; aussi jambe, genou, cuisse, main, bras, cuir chevelu (Microsporum ferrugineum), paroi thoracique en Amérique latine (N. brasiliensis), Afrique de l'Ouest (Actinomadura pelletieri), paroi abdominale (forme grave, Streptomyces somaliensis)",
+          "Couleur des grains et fistules : grains noirs → fistules en relief (toujours fongiques) ; grains rouges → fistules saillantes (toujours actinomycosiques) ; grains blancs/jaunes → fistules plates (fongiques ou actinomycosiques)"
+        ]
+      },
+      "diagnosis": {
+        "en": "Clinical: easy in endemic zone, late consultation, typical Madura foot. Imaging: radiography (always look for bone involvement), ultrasound (grains, inflammation, extension), CT/MRI (deep tissues). Samples: pus, serosity, biopsy → grains (0.5-5 mm, macroscopic; Nocardia grains invisible to the naked eye). Direct exam indispensable: crush grains between slide and coverslip with 10% KOH, morphology of grains. Culture — wash grains in saline: eumycetoma = saline + antibiotics, grain-by-grain seeding on Sabouraud glucose 2% + antibiotics, avoid actidione, 27-30 °C and 37 °C, slow growth (8-10 days minimum, typical morphology ~1 month, wait 1-1.5 months before negative); actinomycetoma = saline without antibiotics, Sabouraud without antibiotics, Löwenstein-Jensen, ordinary nutrient agar. Identification: macroscopic aspect (colour, size, pigment), microscopy, biochemical tests (sugar assimilation, gelatin, nitrates). Histopathology (atypical forms/no grains): inflammatory granulomatous reaction containing the grain; fungal stains (PAS, Gomori) for eumycetomas, bacterial stains (Gram) for actinomycetomas. Serology (no grain emission, negative/imprecise culture; follow-up: disappearance of antibodies = cure, rise = relapse); molecular biology for species identification",
+        "fr": "Clinique : facile en zone d'endémie, consultation tardive, tableau typique du pied de Madura. Imagerie : radiographie (toujours rechercher une atteinte osseuse), échographie (grains, inflammation, extension), TDM/IRM (tissus profonds). Prélèvements : pus, sérosités, biopsies → grains (0,5 à 5 mm, macroscopiques ; grains de Nocardia invisibles à l'œil nu). Examen direct indispensable : écrasement des grains entre lame et lamelle avec KOH à 10 %, étude morphologique. Culture — laver les grains au sérum physiologique : eumycétomes = sérum + antibiotiques, ensemencement grain par grain sur Sabouraud glucosé 2 % + antibiotiques, éviter l'actidione, 27-30 °C et 37 °C, croissance lente (8-10 jours minimum, morphologie typique vers 1 mois, attendre 1 à 1,5 mois avant de conclure à une culture négative) ; actinomycétomes = sérum sans antibiotiques, Sabouraud sans antibiotiques, Löwenstein-Jensen, gélose nutritive ordinaire. Identification : aspect macroscopique (couleur, taille, pigment), microscopie, tests biochimiques (assimilation des sucres, gélatine, nitrates). Histopathologie (formes atypiques/absence de grains) : granulome inflammatoire contenant le grain ; colorations fongiques (PAS, Gomori) pour les eumycétomes, bactériennes (Gram) pour les actinomycétomes. Sérologie (pas d'émission de grains, culture négative/imprécise ; suivi : disparition des anticorps = guérison, réapparition = rechute) ; biologie moléculaire pour l'identification d'espèce"
+      },
+      "treatment": {
+        "en": "Eumycetoma: antifungals alone are often insufficient; main treatment is surgical (complete excision, sometimes amputation); an antifungal (e.g. ketoconazole) may be given before surgery to reduce infection. Prevention: early diagnosis (limited surgery, cure), wearing shoes, improved socio-economic conditions, disinfection of all accidental wounds",
+        "fr": "Eumycétome : les antifongiques seuls sont souvent insuffisants ; le traitement principal est chirurgical (exérèse complète, parfois amputation) ; un antifongique (ex. kétoconazole) peut être donné avant l'intervention pour réduire l'infection. Prévention : diagnostic précoce (chirurgie limitée et guérison), port de chaussures, amélioration des conditions socio-économiques, désinfection de toutes les plaies accidentelles"
+      },
+      "geographicDistribution": {
+        "en": "Dry tropical zones between 15° S and 30° N with a long dry season; fungal mycetomas more frequent in more humid zones. North-tropical Africa (Senegal, Mali, Niger, Chad, Sudan), Latin America (Mexico, Brazil), Asia (India, where first described); rare cases in temperate regions (southern USA, Middle East, Europe)",
+        "fr": "Zones tropicales sèches entre 15° S et 30° N avec une longue saison sèche ; mycétomes fongiques plus fréquents dans les zones plus humides. Afrique nord-tropicale (Sénégal, Mali, Niger, Tchad, Soudan), Amérique latine (Mexique, Brésil), Asie (Inde, où la maladie a été décrite pour la première fois) ; quelques cas en régions tempérées (sud des États-Unis, Moyen-Orient, Europe)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "actinomadura-madurae",
+      "lessonId": 27,
+      "names": {
+        "en": "Actinomycetoma — Actinomadura madurae (bacterial mycetoma)",
+        "fr": "Actinomycétome — Actinomadura madurae (mycétome bactérien)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Chronic exogenous infection by filamentous bacteria (actinomycetes) producing grains. White/yellow grains: Streptomyces somaliensis (frequent; desert zones), Actinomadura madurae (frequent; tropical and temperate zones), Nocardia brasiliensis (frequent; Mexico, humid tropical zones), Nocardia asteroides (rare). Red grains (always actinomycotic): Actinomadura pelletieri (fairly frequent; West Africa, India). In Algeria (mainly north) the most frequent agent is Actinomadura madurae",
+        "fr": "Infection exogène chronique due à des bactéries filamenteuses (actinomycètes) produisant des grains. Grains blancs/jaunes : Streptomyces somaliensis (fréquent ; zones désertiques), Actinomadura madurae (fréquent ; zones tropicales et tempérées), Nocardia brasiliensis (fréquent ; Mexique, zones tropicales humides), Nocardia asteroides (rare). Grains rouges (toujours actinomycosiques) : Actinomadura pelletieri (assez fréquent ; Afrique de l'Ouest, Inde). En Algérie (surtout au nord), l'agent le plus fréquent est Actinomadura madurae"
+      },
+      "morphology": {
+        "en": "Bacterial (Gram-positive) filaments, no fungal cell wall; Nocardia grains invisible to the naked eye; Gram stain on histology; cultures on Sabouraud without antibiotics, Löwenstein-Jensen, nutrient agar",
+        "fr": "Filaments bactériens (Gram positif), pas de paroi fongique ; grains de Nocardia invisibles à l'œil nu ; coloration de Gram en histologie ; cultures sur Sabouraud sans antibiotiques, Löwenstein-Jensen, gélose nutritive"
+      },
+      "transmission": {
+        "en": "Traumatic inoculation of saprophytes living in soil and plants of endemic zones: dry thorns (Acacia, Balanites aegyptiaca in the Sahel), wounds, pricks, soiled tools, stones, fish bones, animal/insect bites or stings. Mostly men aged 20-40, poor rural populations (farmers, herders), immunocompetent hosts (no link with cellular immunity deficit); individual genetic susceptibility described (Madurella mycetomatis)",
+        "fr": "Inoculation traumatique de saprophytes du sol et des végétaux des zones d'endémie : épines sèches d'Acacia ou de Balanites aegyptiaca au Sahel, plaies, piqûres, outils souillés, pierres, arêtes de poisson, morsures ou piqûres d'animaux et d'insectes. Surtout l'homme de 20-40 ans, populations rurales défavorisées (agriculteurs, éleveurs), sujets immunocompétents (sans lien avec un déficit de l'immunité cellulaire) ; susceptibilité génétique individuelle décrite (Madurella mycetomatis)"
+      },
+      "lifecycle": {
+        "en": "Local implantation after inoculation → long incubation → chronic granulomatous inflammation with production of parasitic grains; extension to muscle, bone and joints, lymphatic spread",
+        "fr": "Implantation locale après inoculation → incubation longue → inflammation granulomateuse chronique avec production de grains parasitaires ; extension aux muscles, os et articulations, extension lymphatique"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Chronic infection: unnoticed inoculation, long incubation, then small painless nodule → adherent subcutaneous mass → after months abscesses connected by fistulised sinuses with serous/purulent discharge and local deformity (spread toes on the foot); then muscle, bone, joint involvement with destructive « honeycomb » osteolysis and lymphatic extension",
+          "Mostly podal (Madura foot); also leg, knee, thigh, hand, arm, scalp (Microsporum ferrugineum), thoracic wall in Latin America (N. brasiliensis), West Africa (Actinomadura pelletieri), abdominal wall (severe, Streptomyces somaliensis)",
+          "Grain colour and fistulas: black grains → raised fistulas (always fungal); red grains → protruding fistulas (always actinomycotic); white/yellow grains → flat fistulas (fungal or actinomycotic)"
+        ],
+        "fr": [
+          "Infection chronique : inoculation souvent inaperçue, incubation longue, puis petit nodule indolore → masse sous-cutanée adhérente → après plusieurs mois abcès reliés par des sinus fistulisés avec écoulement séreux ou purulent et déformation locale (orteils écartés au pied) ; puis atteinte des muscles, os et articulations avec ostéolyse destructrice en « nid d'abeilles » et extension lymphatique",
+          "Localisation surtout podale (pied de Madura) ; aussi jambe, genou, cuisse, main, bras, cuir chevelu (Microsporum ferrugineum), paroi thoracique en Amérique latine (N. brasiliensis), Afrique de l'Ouest (Actinomadura pelletieri), paroi abdominale (forme grave, Streptomyces somaliensis)",
+          "Couleur des grains et fistules : grains noirs → fistules en relief (toujours fongiques) ; grains rouges → fistules saillantes (toujours actinomycosiques) ; grains blancs/jaunes → fistules plates (fongiques ou actinomycosiques)"
+        ]
+      },
+      "diagnosis": {
+        "en": "Clinical: easy in endemic zone, late consultation, typical Madura foot. Imaging: radiography (always look for bone involvement), ultrasound (grains, inflammation, extension), CT/MRI (deep tissues). Samples: pus, serosity, biopsy → grains (0.5-5 mm, macroscopic; Nocardia grains invisible to the naked eye). Direct exam indispensable: crush grains between slide and coverslip with 10% KOH, morphology of grains. Culture — wash grains in saline: eumycetoma = saline + antibiotics, grain-by-grain seeding on Sabouraud glucose 2% + antibiotics, avoid actidione, 27-30 °C and 37 °C, slow growth (8-10 days minimum, typical morphology ~1 month, wait 1-1.5 months before negative); actinomycetoma = saline without antibiotics, Sabouraud without antibiotics, Löwenstein-Jensen, ordinary nutrient agar. Identification: macroscopic aspect (colour, size, pigment), microscopy, biochemical tests (sugar assimilation, gelatin, nitrates). Histopathology (atypical forms/no grains): inflammatory granulomatous reaction containing the grain; fungal stains (PAS, Gomori) for eumycetomas, bacterial stains (Gram) for actinomycetomas. Serology (no grain emission, negative/imprecise culture; follow-up: disappearance of antibodies = cure, rise = relapse); molecular biology for species identification",
+        "fr": "Clinique : facile en zone d'endémie, consultation tardive, tableau typique du pied de Madura. Imagerie : radiographie (toujours rechercher une atteinte osseuse), échographie (grains, inflammation, extension), TDM/IRM (tissus profonds). Prélèvements : pus, sérosités, biopsies → grains (0,5 à 5 mm, macroscopiques ; grains de Nocardia invisibles à l'œil nu). Examen direct indispensable : écrasement des grains entre lame et lamelle avec KOH à 10 %, étude morphologique. Culture — laver les grains au sérum physiologique : eumycétomes = sérum + antibiotiques, ensemencement grain par grain sur Sabouraud glucosé 2 % + antibiotiques, éviter l'actidione, 27-30 °C et 37 °C, croissance lente (8-10 jours minimum, morphologie typique vers 1 mois, attendre 1 à 1,5 mois avant de conclure à une culture négative) ; actinomycétomes = sérum sans antibiotiques, Sabouraud sans antibiotiques, Löwenstein-Jensen, gélose nutritive ordinaire. Identification : aspect macroscopique (couleur, taille, pigment), microscopie, tests biochimiques (assimilation des sucres, gélatine, nitrates). Histopathologie (formes atypiques/absence de grains) : granulome inflammatoire contenant le grain ; colorations fongiques (PAS, Gomori) pour les eumycétomes, bactériennes (Gram) pour les actinomycétomes. Sérologie (pas d'émission de grains, culture négative/imprécise ; suivi : disparition des anticorps = guérison, réapparition = rechute) ; biologie moléculaire pour l'identification d'espèce"
+      },
+      "treatment": {
+        "en": "Actinomycetoma: cotrimoxazole = treatment of choice (long course, months to years; 60-70% cure); severe forms: amikacin in cycles, often with cotrimoxazole; alternatives: tetracyclines (e.g. minocycline), streptomycin then dapsone. Continue even after clinical improvement to avoid relapse. Prevention: early diagnosis (limited surgery, cure), wearing shoes, improved socio-economic conditions, disinfection of all accidental wounds",
+        "fr": "Actinomycétome : cotrimoxazole = traitement de choix (traitement long, plusieurs mois à années ; 60-70 % de guérison) ; formes sévères : amikacine en cycles, souvent associée au cotrimoxazole ; alternatives : tétracyclines (ex. minocycline), streptomycine puis dapsone. À poursuivre même après amélioration clinique pour éviter les rechutes. Prévention : diagnostic précoce (chirurgie limitée et guérison), port de chaussures, amélioration des conditions socio-économiques, désinfection de toutes les plaies accidentelles"
+      },
+      "geographicDistribution": {
+        "en": "Dry tropical zones (15° S-30° N); actinomycetomas more frequent in semi-arid regions; Africa, Latin America, India; in Algeria A. madurae (bacterial form) predominates, mainly in the north",
+        "fr": "Zones tropicales sèches (15° S-30° N) ; actinomycétomes plus fréquents dans les régions semi-arides ; Afrique, Amérique latine, Inde ; en Algérie A. madurae (forme bactérienne) prédomine, surtout au nord"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "sporothrix-schenckii",
+      "lessonId": 27,
+      "names": {
+        "en": "Sporothrix schenckii (sporotrichosis)",
+        "fr": "Sporothrix schenckii (sporotrichose)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Dimorphic fungus, agent of subacute/chronic cutaneo-lymphatic mycosis (« rose gardener's disease ») — Hyphomycete, Deuteromycete, Moniliaceae, now Ascomycetes, Microascales, Ophiostomataceae; species: S. albicans, S. inflata, S. schenckii, S. luriei, S. brasiliensis, S. globosa, S. mexicana",
+        "fr": "Champignon dimorphique, agent d'une mycose cutanéo-lymphatique subaiguë ou chronique (« maladie des éleveurs de roses ») — Hyphomycète, Deutéromycète, Moniliacées, aujourd'hui Ascomycètes, Microascales, Ophiostomatacées ; espèces : S. albicans, S. inflata, S. schenckii, S. luriei, S. brasiliensis, S. globosa, S. mexicana"
+      },
+      "morphology": {
+        "en": "Dimorphism: mycelial (filaments) saprophytic form at 25 °C (environment, Sabouraud); yeast form at 37 °C (parasitic state, blood agar/BHI). At 27 °C: thin septate hyphae, small conidia grouped in rosettes (bouquets), later larger pigmented conidia; colonies creamy, wavy, white to brown or black, with radiating folds, yellow-beige reverse. At 37 °C: oval « cigar-shaped » yeasts, sometimes budding (multilateral on BHI); small whitish creamy moist colonies. In tissue: round (2-3 µm) or navette/cigar-shaped (4-5 µm long) yeasts with polar broad-based budding (PAS, Gomori); direct exam: navette yeasts intra- and extra-macrophagic, few → negative direct exam does not exclude",
+        "fr": "Dimorphisme : forme mycélienne saprophyte à 25 °C (environnement, Sabouraud) ; forme levure à 37 °C (état parasitaire, gélose au sang/BHI). À 27 °C : hyphes fins septés, petites conidies groupées en rosette (bouquet), plus tard conidies plus grosses pigmentées ; colonies crémeuses à surface ondulée, blanches à brunes voire noires, replis en rayons, revers jaune beige. À 37 °C : levures ovales « en cigare », parfois bourgeonnantes (bourgeonnement multilatéral sur BHI) ; petites colonies blanchâtres crémeuses et humides. Dans les tissus : formes rondes (2-3 µm) ou en navette/cigare (4-5 µm de long) à bourgeonnement polaire à base large (PAS, Gomori) ; examen direct : levures en navette intra et extra-macrophagiques, peu abondantes → un direct négatif n'élimine pas le diagnostic"
+      },
+      "transmission": {
+        "en": "Skin or mucosal breach (traumatic inoculation of spores into the dermis; thorns); frequently exposed areas, mainly upper limbs; more rarely inhalation of contaminated dust. Occupational disease: farmers, gardeners, horticulturists; more frequent in men; sporadic cases",
+        "fr": "Effraction cutanée ou muqueuse (inoculation traumatique de spores dans le derme ; épines) ; atteinte fréquente des zones découvertes, surtout les membres supérieurs ; plus rarement inhalation de poussières contaminées. Maladie professionnelle : fermiers, jardiniers, horticulteurs ; plus fréquente chez l'homme ; cas sporadiques"
+      },
+      "lifecycle": {
+        "en": "Saprophyte in soil and plants (mycelial form); in the host, converts to yeast form at 37 °C; spreads along lymphatics; disseminated forms in immunocompromised",
+        "fr": "Saprophyte du sol et des végétaux (forme mycélienne) ; dans l'hôte, passage à la forme levure à 37 °C ; extension le long des lymphatiques ; formes disséminées chez l'immunodéprimé"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Mainly limbs (80-90%), sometimes face and neck. Initial lesion ~15 days after inoculation: hard painless nodule that may ulcerate (sporotrichotic chancre)",
+          "Most frequent (≈80%): cutaneo-lymphatic form — nodules aligned along lymphatic vessels (« chaplet/rosary » aspect), slow evolution over months",
+          "Immunocompromised: more extensive ulcerated lesions, rare disseminated forms",
+          "Other forms: fixed cutaneous form (isolated plaque, no lymphatic involvement), pulmonary (often asymptomatic, may mimic tuberculosis), rare secondary bone and joint forms (osteomyelitis, arthritis)",
+          "Differential diagnosis: cutaneous tuberculosis, leishmaniasis, leprosy, syphilis, mycetoma, chromomycosis"
+        ],
+        "fr": [
+          "Surtout les membres (80-90 %), parfois visage et cou. Lésion initiale ~15 jours après l'inoculation : nodule dur, indolore, pouvant s'ulcérer (chancre sporotrichosique)",
+          "Forme la plus fréquente (≈80 %) : cutanéo-lymphatique — nodules alignés le long des vaisseaux lymphatiques (aspect en « chapelet »), évolution lente sur plusieurs mois",
+          "Immunodéprimé : lésions plus étendues et ulcérées, formes disséminées rares",
+          "Autres formes : cutanée fixe (plaque isolée sans atteinte lymphatique), pulmonaire (souvent asymptomatique, peut mimer une tuberculose), formes secondaires rares osseuses et articulaires (ostéomyélite, arthrite)",
+          "Diagnostic différentiel : tuberculose cutanée, leishmaniose, lèpre, syphilis, mycétome, chromomycose"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples: skin biopsy, pus, lymph node, sputum, CSF. Direct exam: cigar-shaped yeasts (Gram +); few. Culture = diagnosis of certainty: 27 °C → filamentous form, 37 °C → yeast form; 4-7 days (up to 4 weeks). Histology: epithelioid and giant-cell granulomatous reaction, often suppurative; asteroid body / Splendore-Hoeppli phenomenon around the fungal element (HES). Experimental inoculation in rodents (rat, mouse, guinea pig intraperitoneal; hamster intratesticular): peritonitis. Serology little used except IF; intradermal reaction to sporotrichin (epidemiological interest)",
+        "fr": "Prélèvements : biopsie cutanée, pus, adénopathie, expectoration, LCR. Examen direct : levures en « corps en cigare » (Gram +) ; peu abondantes. Culture = diagnostic de certitude : 27 °C → forme filamenteuse, 37 °C → forme levure ; 4-7 jours (parfois jusqu'à 4 semaines). Histologie : réaction granulomateuse épithélioïde et gigantocellulaire volontiers suppurée ; corps astéroïde / phénomène de Splendore-Hoeppli autour de l'élément fongique (HES). Inoculation expérimentale aux rongeurs (rat, souris, cobaye en intrapéritonéal ; hamster en intratesticulaire) : péritonite. Sérologie peu usitée sauf IF ; intradermoréaction à la sporotrichine (intérêt épidémiologique)"
+      },
+      "treatment": {
+        "en": "Classic: potassium iodide (oral) — effective mainly in cutaneous forms, poorly in disseminated forms (e.g. HIV). Alternatives: terbinafine (cutaneous and lymphocutaneous forms), fluconazole (fixed cutaneous forms; less effective if disseminated), itraconazole (lymphocutaneous and osteo-articular forms). Disseminated forms (more severe, difficult): itraconazole or IV amphotericin B",
+        "fr": "Classique : iodure de potassium (per os) — efficace surtout dans les formes cutanées, peu dans les formes disséminées (ex. VIH). Alternatives : terbinafine (formes cutanées et lymphocutanées), fluconazole (formes cutanées fixes ; moins efficace si disséminée), itraconazole (formes lymphocutanées et ostéo-articulaires). Formes disséminées (plus graves, difficiles à traiter) : itraconazole ou amphotéricine B IV"
+      },
+      "geographicDistribution": {
+        "en": "Rare in semi-arid regions, almost disappeared from Europe, sporadic in Algeria; still frequent in tropical and subtropical zones: Central America (Mexico, Costa Rica, Guatemala), South America (Brazil, Venezuela, Peru), South Africa, Japan, New Caledonia, USA",
+        "fr": "Peu observée dans les régions semi-arides, presque disparue d'Europe, sporadique en Algérie ; encore fréquente en zones tropicales et subtropicales : Amérique centrale (Mexique, Costa Rica, Guatemala), Amérique du Sud (Brésil, Venezuela, Pérou), Afrique du Sud, Japon, Nouvelle-Calédonie, États-Unis"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "histoplasma-capsulatum-capsulatum",
+      "lessonId": 28,
+      "names": {
+        "en": "Histoplasma capsulatum var. capsulatum (American histoplasmosis, Darling's disease)",
+        "fr": "Histoplasma capsulatum var. capsulatum (histoplasmose américaine à petites formes, maladie de Darling)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Thermally dimorphic fungus (exotic mycosis) — agent of American histoplasmosis with small forms; most frequent and most formidable histoplasmosis; opportunistic mycosis of AIDS",
+        "fr": "Champignon thermodimorphe (mycose exotique) — agent de l'histoplasmose américaine à petites formes ; histoplasmose la plus fréquente et la plus redoutable ; mycose opportuniste du SIDA"
+      },
+      "morphology": {
+        "en": "Tissue form: oval small yeasts 2-5 µm, generally intracellular in macrophages; MGG: thick unstained wall, pink nucleus, blue cytoplasm. Culture (27 °C): fine septate mycelial filaments and round macroconidia with echinulate (spiny) wall",
+        "fr": "Forme tissulaire : levures ovoïdes de petite taille (2 à 5 µm), généralement intracellulaires dans les macrophages ; MGG : paroi épaisse non colorée, noyau rose, cytoplasme bleu. Culture (27 °C) : filaments mycéliens fins septés et macroconidies rondes à paroi échinulée"
+      },
+      "transmission": {
+        "en": "Inhalation of airborne spores abundant in confined places (caves, attics, chicken houses); NO interhuman transmission. Soils rich in bird and bat droppings",
+        "fr": "Inhalation de spores aéroportées abondantes dans les endroits confinés (grottes, greniers, poulaillers…) ; PAS de contamination interhumaine. Sols riches en excréments d'oiseaux et de chauves-souris"
+      },
+      "lifecycle": {
+        "en": "Dimorphic fungi: yeast form in tissues (or in culture at 37 °C) and filamentous form in the environment (or culture at 27 °C); infections mostly acquired by inhalation of environmental spores; rare and little known in our latitudes (seen on return from travel), potentially severe in cellular immunity deficiency, often disseminated in immunocompromised; itraconazole = treatment of choice. Culture is VERY DANGEROUS for laboratory staff (inform the laboratory of the suspicion). Inhaled spores reach alveoli, are phagocytosed by pulmonary macrophages where they turn into yeasts and multiply, then spread by blood. Incubation 1-3 weeks. At-risk for invasive form: HIV/AIDS, organ transplant, immunosuppressive therapy, children, elderly",
+        "fr": "Champignons dimorphiques : levures dans les tissus (ou en culture à 37 °C) et forme filamenteuse dans l'environnement (ou en culture à 27 °C) ; infections pour la plupart acquises par inhalation de spores environnementales ; rares et peu connues sous nos latitudes (retour de voyage), potentiellement graves en cas de déficit de l'immunité cellulaire, souvent disséminées chez l'immunodéprimé ; itraconazole = traitement de choix. La culture est TRÈS DANGEREUSE pour le personnel de laboratoire (informer le laboratoire de la suspicion). Les spores inhalées arrivent dans les alvéoles, sont phagocytées par les macrophages pulmonaires où elles se transforment en levures et se multiplient, puis se disséminent par voie sanguine. Incubation 1 à 3 semaines. Sujets à risque de forme invasive : VIH/SIDA, transplantés d'organes, traitements immunosuppresseurs, enfants, personnes âgées"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Asymptomatic primo-infection in 90% of immunocompetent patients",
+          "Acute primary pulmonary form (immunocompetent, large inoculum): viral-like pneumonia with fever, cough, dyspnoea, nodular images",
+          "Disseminated form (immunocompromised, especially AIDS with CD4+ ≤ 150/mL; weeks to years after primo-infection): fever and multivisceral involvement — major alteration of general state, lymphadenopathy, hepatosplenomegaly, oropharyngeal lesions, disseminated skin lesions (umbilicated papules), meningitis, diarrhoea; mortality up to 50%. Differential: tuberculosis, visceral leishmaniasis, talaromycosis (T. marneffei), haemopathy, Hodgkin",
+          "Chronic pulmonary form (<10%): mimics tuberculosis — cough, haemoptysis, dyspnoea, weight loss, cavitary lesions on chest X-ray"
+        ],
+        "fr": [
+          "Primo-infection asymptomatique dans 90 % des cas chez l'immunocompétent",
+          "Forme pulmonaire aiguë primitive (immunocompétent, inoculum important) : pneumopathie d'allure virale avec fièvre, toux, dyspnée, images nodulaires",
+          "Forme disséminée (immunodéprimé, notamment SIDA avec CD4+ ≤ 150 elts/ml ; plusieurs semaines voire années après la primo-infection) : fièvre et atteintes multi-viscérales — altération majeure de l'état général, adénopathies, hépato-splénomégalie, lésions oropharyngées, lésions cutanées disséminées (papules ombiliquées), méningites, diarrhées ; mortalité jusqu'à 50 %. Diagnostics différentiels : tuberculose, leishmaniose viscérale, talaromycose (T. marneffei), hémopathie, maladie de Hodgkin",
+          "Forme pulmonaire chronique (<10 %) : évoque une tuberculose — toux, hémoptysie, dyspnée, perte de poids, lésions cavitaires sur le cliché radiologique"
+        ]
+      },
+      "diagnosis": {
+        "en": "Sample of choice: bone marrow puncture; also BAL, skin-mucosal smears, lymph node puncture, CSF, biopsies. Direct exam on apposition/smear stained with MGG: small intracellular yeasts 2-5 µm. Culture (very dangerous): Sabouraud-chloramphenicol at 27 °C for 6 weeks. PCR improves diagnosis and avoids culture",
+        "fr": "Prélèvement de choix : ponction de moelle osseuse ; aussi LBA, frottis cutanéo-muqueux, ponction ganglionnaire, LCR, biopsies. Examen direct sur appositions/frottis colorés au MGG : petites levures intracellulaires de 2-5 µm. Culture (très dangereuse) : Sabouraud-chloramphénicol à 27 °C pendant 6 semaines. La PCR améliore le diagnostic et évite le recours à la culture"
+      },
+      "treatment": {
+        "en": "Mild asymptomatic acute pulmonary forms: no treatment; mild-moderate acute pulmonary: itraconazole; chronic pulmonary: itraconazole; severe or disseminated: amphotericin B then itraconazole step-down. Primary prophylaxis (endemic zone, HIV+, CD4 ≤ 150/mL): itraconazole; secondary prophylaxis: itraconazole as long as immunodepression persists",
+        "fr": "Formes pulmonaires aiguës peu symptomatiques : pas de traitement ; aiguës légères à modérées : itraconazole ; chroniques : itraconazole ; sévères ou disséminées : amphotéricine B relayée par itraconazole. Prophylaxie I : en zone d'endémie chez le sujet VIH+, CD4 ≤ 150 elts/ml : itraconazole ; prophylaxie II : itraconazole tant que l'immunodépression persiste"
+      },
+      "geographicDistribution": {
+        "en": "All continents except Antarctica; endemic in eastern USA, south-east Mexico, Central and South America",
+        "fr": "Tous les continents sauf l'Antarctique ; endémique dans l'Est des États-Unis, le sud-est du Mexique, l'Amérique centrale et du Sud"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "histoplasma-capsulatum-duboisii",
+      "lessonId": 28,
+      "names": {
+        "en": "Histoplasma capsulatum var. duboisii (African histoplasmosis)",
+        "fr": "Histoplasma capsulatum var. duboisii (histoplasmose africaine à grandes formes)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Thermally dimorphic fungus (exotic mycosis) — agent of African histoplasmosis with large forms; less frequent than the American form, rarely associated with AIDS",
+        "fr": "Champignon thermodimorphe (mycose exotique) — agent de l'histoplasmose africaine à grandes formes ; moins fréquente que l'américaine, rarement associée au SIDA"
+      },
+      "morphology": {
+        "en": "Yeasts very abundant in tissues: oval with double contour, LARGE (8-15 µm), budding on a narrow base giving a « figure-of-8 » shape, intra- or extracellular. Culture characters identical to var. capsulatum",
+        "fr": "Levures très abondantes dans les tissus : ovoïdes à double contour, de GRANDE taille (8-15 µm), bourgeonnantes en forme de 8 (bourgeonnement sur une base étroite), en position intra- ou extracellulaire. Caractères culturaux identiques à ceux de la variété capsulatum"
+      },
+      "transmission": {
+        "en": "Presumed airborne contamination, possibly transcutaneous (inoculation). Fungus exceptionally isolated from soil; biotope unknown",
+        "fr": "Contamination présumée d'origine aérienne, pourrait aussi se faire par voie transcutanée (inoculation). Champignon exceptionnellement isolé du sol ; biotope inconnu"
+      },
+      "lifecycle": {
+        "en": "After inhalation the pulmonary involvement often goes unnoticed; the fungus mainly invades skin, lymph nodes and bone",
+        "fr": "Après inhalation, l'atteinte pulmonaire passe souvent inaperçue ; le champignon envahit principalement la peau, les ganglions et les os"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Cutaneous (most frequent): umbilicated papules or ulcers",
+          "Subcutaneous: subcutaneous masses and voluminous lymphadenopathy that may simulate an abscess",
+          "Bone: lytic lesions",
+          "Disseminated forms: rarer"
+        ],
+        "fr": [
+          "Cutanées (les plus fréquentes) : papules ombiliquées ou ulcères",
+          "Sous-cutanées : masses sous-cutanées et adénopathies volumineuses pouvant simuler un abcès",
+          "Osseuses : atteintes lytiques",
+          "Formes disséminées : plus rares"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples: pus, serosities, biopsies, rarely pulmonary samples. Direct exam: large 8-15 µm figure-of-8 budding yeasts. Culture identical to var. capsulatum (27 °C, dangerous)",
+        "fr": "Prélèvements : pus, sérosités, biopsies, rarement prélèvements pulmonaires. Examen direct : grandes levures de 8-15 µm bourgeonnantes en forme de 8. Culture identique à celle de la variété capsulatum (27 °C, dangereuse)"
+      },
+      "treatment": {
+        "en": "Medico-surgical: amphotericin B (reference molecule) then itraconazole step-down, and surgical treatment of abscesses to reduce the parasitic load",
+        "fr": "Médico-chirurgical : amphotéricine B (molécule de référence) relayée par l'itraconazole, et traitement chirurgical des abcès pour diminuer la charge parasitaire"
+      },
+      "geographicDistribution": {
+        "en": "Limited to the African continent and Madagascar",
+        "fr": "Limitée au continent africain et à Madagascar"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "blastomyces-dermatitidis",
+      "lessonId": 28,
+      "names": {
+        "en": "Blastomyces dermatitidis (North American blastomycosis, Gilchrist's disease)",
+        "fr": "Blastomyces dermatitidis (blastomycose nord-américaine, maladie de Gilchrist)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Thermally dimorphic fungus (exotic mycosis) — granulomatous and suppurative chronic mycosis with systemic tendency, NOT associated with AIDS",
+        "fr": "Champignon thermodimorphe (mycose exotique) — mycose granulomateuse et suppurative chronique à tendance systémique, NON associée au SIDA"
+      },
+      "morphology": {
+        "en": "Yeasts 8-15 µm long with a BROAD base of budding on direct exam; culture dangerous",
+        "fr": "Levures de 8 à 15 µm de long avec une BASE LARGE de bourgeonnement à l'examen direct ; culture dangereuse"
+      },
+      "transmission": {
+        "en": "Inhalation of spores when soil is disturbed (humid soil and decaying matter in forests, near lakes and rivers); rarely transcutaneous inoculation; NO interhuman transmission",
+        "fr": "Inhalation de spores lorsque le sol est remué (sol humide et matières en décomposition dans les forêts et près des lacs et rivières) ; rarement inoculation transcutanée ; PAS de contamination interhumaine"
+      },
+      "lifecycle": {
+        "en": "Incubation 3-6 weeks; usually develops in the lung, possible extrapulmonary infection",
+        "fr": "Incubation de 3 à 6 semaines ; se développe généralement dans le poumon, infection extrapulmonaire possible"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Asymptomatic forms: 50% of cases",
+          "Pulmonary form (most frequent, 90%): flu-like syndrome with cough, asthenia, fever; may resolve spontaneously within 1 month (acute) or become persistent cough for months (chronic)",
+          "Extrapulmonary: cutaneous (most frequent; verrucous lesion on exposed areas), bone (2nd most frequent; osteolytic lesions), genito-urinary, cerebral, systemic (multivisceral in immunocompromised, high mortality)"
+        ],
+        "fr": [
+          "Formes asymptomatiques : 50 % des cas",
+          "Forme pulmonaire (la plus fréquente, 90 %) : syndrome pseudo-grippal avec toux, asthénie et fièvre ; peut disparaître spontanément en 1 mois (aiguë) ou évoluer en toux persistante pendant plusieurs mois (chronique)",
+          "Extrapulmonaires : cutanée (la plus fréquente ; lésion verruqueuse siégeant sur les zones découvertes), osseuse (2ème localisation ; lésions ostéolytiques), génito-urinaire, cérébrale, systémique (atteinte multiviscérale chez les immunodéprimés, mortalité importante)"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples: sputum, BAL, serosities, scales, pus, biopsies. Direct exam: yeasts 8-15 µm with broad-based budding. Culture dangerous",
+        "fr": "Prélèvements : crachats, LBA, sérosités, squames, pus, biopsies. Examen direct : levures de 8 à 15 µm à bourgeonnement à base large. Culture dangereuse"
+      },
+      "treatment": {
+        "en": "Treatment recommended whatever the severity: itraconazole for moderate pulmonary and extrapulmonary forms; amphotericin B for severe, cerebral and disseminated forms",
+        "fr": "Traitement recommandé quel que soit le degré de sévérité : itraconazole pour les atteintes modérées pulmonaires et extrapulmonaires ; amphotéricine B pour les atteintes sévères, cérébrales et disséminées"
+      },
+      "geographicDistribution": {
+        "en": "Endemic in North America",
+        "fr": "Endémique sur le continent nord-américain"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "coccidioides-spp",
+      "lessonId": 28,
+      "names": {
+        "en": "Coccidioides immitis / C. posadasii (coccidioidomycosis, valley fever, Posadas-Wernicke disease)",
+        "fr": "Coccidioides immitis / C. posadasii (coccidioïdomycose, maladie de Posadas et Wernicke)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Thermally dimorphic fungus (exotic mycosis) — exotic opportunistic mycosis; also called « valley fever », « California disease », « desert fever », « desert rheumatism »",
+        "fr": "Champignon thermodimorphe (mycose exotique) — mycose exotique opportuniste ; aussi appelée « fièvre de la vallée », « maladie de Californie », « fièvre du désert », « rhumatisme du désert »"
+      },
+      "morphology": {
+        "en": "Direct exam: « spherules » 10-80 µm containing endospores = pathognomonic form. Culture at 27 °C very dangerous (+++)",
+        "fr": "Examen direct : « sphérules » de 10 à 80 µm contenant des endospores = forme pathognomonique. Culture à 27 °C très dangereuse (+++)"
+      },
+      "transmission": {
+        "en": "Inhalation of virulent, highly volatile arthrospores in dust spread by wind after a sandstorm or earthquake; exceptionally by soiling of a wound with spores or spherules; NO interhuman transmission",
+        "fr": "Inhalation d'arthrospores virulentes et très volatiles présentes dans les poussières disséminées par le vent après une tempête de sable ou un tremblement de terre ; exceptionnellement par souillure d'une plaie par des spores ou des sphérules ; PAS de transmission interhumaine"
+      },
+      "lifecycle": {
+        "en": "Present in arid soils of desert regions of the American continent; slowly evolving disease, symptoms sometimes seen years after contamination",
+        "fr": "Présent dans les sols arides des régions désertiques du continent américain ; pathologie d'évolution lente, symptômes parfois observés quelques années après la contamination"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Asymptomatic forms: the most frequent (60%)",
+          "Acute pulmonary form: flu-like syndrome, skin rash and joint pain (« desert rheumatism »); regress spontaneously in 2-3 weeks in immunocompetent",
+          "Chronic pulmonary form (5-10%): persistent cough, progressive weight loss, pulmonary cavities",
+          "Disseminated form (immunocompromised, especially HIV with CD4 ≤ 200/mL; long after exposure = reactivation): cutaneous (verrucous granulomas and ulcerations), osteo-articular, cerebral (most severe, lifelong treatment — chronic meningitis)"
+        ],
+        "fr": [
+          "Formes asymptomatiques : les plus fréquentes (60 %)",
+          "Forme pulmonaire aiguë : syndrome pseudo-grippal, rash cutané et douleurs articulaires (« rhumatisme du désert ») ; régression spontanée en 2 à 3 semaines chez l'immunocompétent",
+          "Forme pulmonaire chronique (5 à 10 %) : toux persistante, amaigrissement progressif, cavités pulmonaires",
+          "Forme disséminée (immunodéprimés, notamment VIH avec CD4 ≤ 200/ml ; longtemps après l'exposition = réactivation) : cutanée (granulomes verruqueux et ulcérations), ostéo-articulaire, cérébrale (la plus grave, traitement à vie — méningite chronique)"
+        ]
+      },
+      "diagnosis": {
+        "en": "Must be done in a high-security laboratory (level 3 containment) because spores are very volatile. Samples: respiratory samples, pleural fluid, tissue biopsies, joint fluid, CSF. Direct exam: spherules 10-80 µm with endospores (pathognomonic). Culture at 27 °C: very dangerous",
+        "fr": "Doit se faire dans un laboratoire de haute sécurité (confinement de niveau 3) car les spores sont très volatiles. Prélèvements : prélèvements respiratoires, liquides pleuraux, biopsies tissulaires, liquides articulaires, LCR. Examen direct : sphérules de 10 à 80 µm contenant des endospores (pathognomoniques). Culture à 27 °C : très dangereuse"
+      },
+      "treatment": {
+        "en": "Cure is difficult to obtain. Mild/asymptomatic: no antifungal; symptomatic: oral fluconazole for 6-12 months; severe: amphotericin B then azole step-down (fluconazole/itraconazole); localised: surgical excision; immunodepression: lifelong secondary prophylaxis",
+        "fr": "La guérison est difficile à obtenir. Formes légères et asymptomatiques : pas de traitement antifongique ; symptomatiques : fluconazole par voie orale pendant 6 à 12 mois ; sévères : amphotéricine B puis relais par azolé (fluconazole/itraconazole) ; localisées : exérèse chirurgicale ; en cas d'immunodépression : prophylaxie secondaire à vie"
+      },
+      "geographicDistribution": {
+        "en": "Endemic in America (North, Central, South) — real public health problem (Arizona, California)",
+        "fr": "Endémique en Amérique (Nord, centrale et du Sud) — réel problème de santé publique (Arizona, Californie)"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "paracoccidioides-brasiliensis",
+      "lessonId": 28,
+      "names": {
+        "en": "Paracoccidioides brasiliensis (paracoccidioidomycosis, South American blastomycosis, Lutz-Splendore-Almeida disease)",
+        "fr": "Paracoccidioides brasiliensis (paracoccidioïdomycose, blastomycose sud-américaine, maladie de Lutz-Splendore-Almeida)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Thermally dimorphic fungus (exotic mycosis) — tropical mycosis confined to the South American continent",
+        "fr": "Champignon thermodimorphe (mycose exotique) — mycose tropicale ne sévissant que sur le continent sud-américain"
+      },
+      "morphology": {
+        "en": "Direct exam fresh or MGG: yeasts 10-60 µm with multiple budding in « pilot's wheel / ship's wheel (roue de gouvernail) ». Culture at 27 °C (dangerous): white velvety colonies",
+        "fr": "Examen direct à l'état frais ou après coloration MGG : levures de 10 à 60 µm à bourgeonnement multiple en « roue de gouvernail ». Culture à 27 °C (dangereuse) : colonies duveteuses blanches"
+      },
+      "transmission": {
+        "en": "Inhalation of spores or following trauma; reservoir probably telluric; agricultural occupations more exposed",
+        "fr": "Inhalation de spores ou suite à un traumatisme ; réservoir probablement tellurique ; la profession agricole est plus exposée"
+      },
+      "lifecycle": {
+        "en": "Soil reservoir; clinical forms acute and chronic",
+        "fr": "Réservoir tellurique ; formes cliniques aiguë et chronique"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "Chronic form (most frequent, 80%): adult >30 years — lungs (cough, dyspnoea), skin around mouth and nose, buccal mucosae",
+          "Acute form: severe, in children and young adults — skin lesions and ENT sphere with intra-abdominal lymph nodes and hepatosplenomegaly",
+          "Disseminated form: in HIV+ — pulmonary, cutaneous, lymph node, bone, cerebral involvement…"
+        ],
+        "fr": [
+          "Forme chronique (la plus fréquente, 80 %) : adulte de plus de 30 ans — poumons (toux, dyspnée), peau autour de la bouche et du nez, muqueuses buccales",
+          "Forme aiguë : grave, chez l'enfant et l'adulte jeune — lésions cutanées et de la sphère ORL avec ganglions intra-abdominaux et hépatosplénomégalie",
+          "Forme disséminée : chez le sujet VIH+ — atteintes pulmonaires, cutanées, ganglionnaires, osseuses, cérébrales…"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples: pus, serosities, bronchial expectorations, biopsies. Direct exam: 10-60 µm yeasts with multiple budding (pilot's wheel). Culture 27 °C dangerous",
+        "fr": "Prélèvements : pus, sérosités, expectorations bronchiques, biopsies. Examen direct : levures de 10-60 µm à bourgeonnement multiple (roue de gouvernail). Culture à 27 °C dangereuse"
+      },
+      "treatment": {
+        "en": "Mild to moderate: itraconazole for 9-18 months or cotrimoxazole for 18-24 months. Severe or disseminated: amphotericin B then azole step-down",
+        "fr": "Atteintes légères à modérées : itraconazole pendant 9 à 18 mois ou cotrimoxazole pendant 18 à 24 mois ; atteintes sévères ou disséminées : amphotéricine B relais azolés"
+      },
+      "geographicDistribution": {
+        "en": "South American continent only; Brazil records 80% of reported cases",
+        "fr": "Uniquement sur le continent sud-américain ; le Brésil enregistre 80 % des cas répertoriés"
+      },
+      "eosinophilia": false
+    },
+    {
+      "id": "talaromyces-marneffei",
+      "lessonId": 28,
+      "names": {
+        "en": "Talaromyces marneffei (talaromycosis; formerly Penicillium marneffei)",
+        "fr": "Talaromyces marneffei (talaromycose ; anciennement Penicillium marneffei)"
+      },
+      "category": "fungal",
+      "class": {
+        "en": "Thermally dimorphic fungus (exotic mycosis) — exotic opportunistic mycosis of AIDS (formerly Penicillium marneffei); major risk factor: HIV with CD4+ ≤ 100/mL",
+        "fr": "Champignon thermodimorphe (mycose exotique) — mycose exotique opportuniste du SIDA (anciennement Penicillium marneffei) ; facteur de risque majeur : VIH avec CD4+ ≤ 100 elts/ml"
+      },
+      "morphology": {
+        "en": "Direct exam: round or elongated cells 3-6 µm, « sausage-shaped », with a central septum (cross-wall), intra- or extracellular. Culture on agar at +25 °C: red pigment diffusing into the agar",
+        "fr": "Examen direct : cellules rondes ou allongées (3 à 6 µm) en saucisse, cloisonnées au centre, en position intra ou extracellulaire. Culture sur gélose à +25 °C : apparition d'un pigment rouge diffusant dans la gélose"
+      },
+      "transmission": {
+        "en": "Inhalation of environmental spores from plants and soil; risk increases in rainy periods; bamboo rat = only reservoir; NO interhuman transmission",
+        "fr": "Inhalation de spores environnementales à partir des végétaux et du sol ; le risque augmente en périodes pluvieuses ; le rat des bambous est le seul réservoir du champignon ; PAS de contamination interhumaine"
+      },
+      "lifecycle": {
+        "en": "Clinical signs appear years after exposure; in AIDS-stage patients disseminated infection with multivisceral involvement; co-infection with other opportunistic diseases is frequent",
+        "fr": "Les signes cliniques apparaissent des années après l'exposition ; chez le patient au stade SIDA, infection disséminée avec atteintes multiviscérales ; co-infection avec d'autres maladies opportunistes fréquente"
+      },
+      "clinicalManifestations": {
+        "en": [
+          "General: fever, altered general state, weight loss",
+          "Pulmonary: cough; cutaneous: necrotic papules",
+          "Lymphadenopathy, hepatomegaly, splenomegaly; osteoarticular involvement",
+          "Meningoencephalitis: mortality 80%; bone marrow involvement: pancytopenia",
+          "Spontaneous evolution is fatal"
+        ],
+        "fr": [
+          "Généraux : fièvre, altération de l'état général, perte de poids",
+          "Pulmonaires : toux ; cutanés : papules nécrotiques",
+          "Adénopathies, hépatomégalie, splénomégalie ; atteintes ostéoarticulaires",
+          "Méningoencéphalite : mortalité 80 % ; atteinte médullaire : pancytopénie",
+          "L'évolution spontanée est mortelle"
+        ]
+      },
+      "diagnosis": {
+        "en": "Samples: bone marrow, pus, apposition, BAL. Direct exam: 3-6 µm sausage-shaped cells with central septum. Culture at +25 °C: diffusible red pigment",
+        "fr": "Prélèvements : moelle osseuse, pus, apposition, LBA. Examen direct : cellules de 3 à 6 µm en saucisse, cloisonnées au centre. Culture à +25 °C : pigment rouge diffusant"
+      },
+      "treatment": {
+        "en": "Amphotericin B for 2 weeks, then itraconazole for 10 weeks; if immunodepression: secondary prophylaxis with itraconazole",
+        "fr": "Amphotéricine B pendant 2 semaines, puis relais par itraconazole pendant 10 semaines ; si immunodépression : prophylaxie secondaire par itraconazole"
+      },
+      "geographicDistribution": {
+        "en": "Endemic in Southeast Asia: Thailand, Vietnam, Myanmar, Taiwan…",
+        "fr": "Endémique en Asie du Sud-Est : Thaïlande, Vietnam, Myanmar, Taïwan…"
+      },
+      "eosinophilia": false
+    }
+  ]
+}

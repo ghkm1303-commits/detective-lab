@@ -17,7 +17,7 @@ const YEAR_LABELS = {
   4: { en: '4th Year', fr: '4ème Année' },
 };
 
-// Seule Parasitologie est jouable pour l'instant ; les autres sont "Bientôt Disponible"
+// Parasitologie et Chimie Thérapeutique sont jouables ; les autres sont "Bientôt Disponible"
 const MODULES = [
   { id: 'parasitology', year: 4, icon: '🦠', available: true,
     en: 'Parasitology', fr: 'Parasitologie',
@@ -31,10 +31,10 @@ const MODULES = [
     en: 'Pharmacology', fr: 'Pharmacologie',
     enFull: 'Pharmacology', frFull: 'Pharmacologie',
     enDesc: 'Coming soon', frDesc: 'Bientôt disponible' },
-  { id: 'chimie_therapeutique', year: 3, icon: '💊', available: false,
+  { id: 'chimie_therapeutique', year: 3, icon: '💊', available: true,
     en: 'Therapeutic Chem', fr: 'Chimie Thérapeutique',
     enFull: 'Therapeutic Chemistry', frFull: 'Chimie Thérapeutique',
-    enDesc: 'Coming soon', frDesc: 'Bientôt disponible' },
+    enDesc: 'Drug structures, mechanisms and SAR', frDesc: 'Structures, mécanismes et RSA des médicaments' },
   { id: 'pharmacognosy', year: 3, icon: '🌾', available: false,
     en: 'Pharmacognosy', fr: 'Pharmacognosie',
     enFull: 'Pharmacognosy', frFull: 'Pharmacognosie',

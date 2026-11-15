@@ -1,0 +1,313 @@
+{
+  "paracetamol": {
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "scaffoldSmiles": "CC(=O)NC1=CC=CC=C1",
+    "scaffoldName": { "fr": "Acétanilide", "en": "Acetanilide" },
+    "sarAnnotations": [
+      { "label": { "fr": "OH phénolique libre", "en": "Free phenolic OH" }, "type": "essential",
+        "text": { "fr": "L'estérification par un méthyle ou un éthyle donne des dérivés à effets indésirables importants.", "en": "Methyl or ethyl esterification gives derivatives with significant adverse effects." } }
+    ]
+  },
+  "nefopam": {
+    "smiles": "CN1CCOC(C2=CC=CC=C2C1)C3=CC=CC=C3",
+    "scaffoldSmiles": "N1CCOCC2=CC=CC=C2C1",
+    "scaffoldName": { "fr": "Benzoxazocine", "en": "Benzoxazocine" }
+  },
+  "acide-acetylsalicylique": {
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "scaffoldSmiles": "OC(=O)C1=CC=CC=C1O",
+    "scaffoldName": { "fr": "Acide salicylique", "en": "Salicylic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "Acétyle sur l'OH ortho", "en": "Acetylated ortho OH" }, "type": "prodrug-site",
+        "text": { "fr": "Phénol bloqué par estérification : supprime la liaison hydrogène intramoléculaire ; l'hydroxyle doit être en ortho.", "en": "Phenol blocked by esterification: removes the intramolecular H-bond; the hydroxyl must be ortho." } },
+      { "label": { "fr": "COOH", "en": "COOH" }, "type": "toxicophore",
+        "text": { "fr": "Responsable des effets gastro-intestinaux.", "en": "Responsible for the gastrointestinal effects." } }
+    ]
+  },
+  "diflunisal": {
+    "smiles": "OC(=O)C1=CC(=CC=C1O)C2=CC=C(F)C=C2F",
+    "scaffoldSmiles": "OC(=O)C1=CC=CC=C1O",
+    "scaffoldName": { "fr": "Acide salicylique", "en": "Salicylic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "Aryle en position 5", "en": "5-aryl group" }, "type": "modulable",
+        "text": { "fr": "La substitution par un cycle aromatique augmente l'activité anti-inflammatoire.", "en": "Aromatic substitution increases anti-inflammatory activity." } }
+    ]
+  },
+  "acide-mefenamique": {
+    "smiles": "CC1=C(C(=CC=C1)NC2=CC=CC=C2C(=O)O)C",
+    "scaffoldSmiles": "NC1=CC=CC=C1C(=O)O",
+    "scaffoldName": { "fr": "Acide anthranilique", "en": "Anthranilic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "NH de liaison", "en": "Bridging NH" }, "type": "essential",
+        "text": { "fr": "La fonction NH est importante pour l'activité.", "en": "The NH function is important for activity." } },
+      { "label": { "fr": "Méthyles en 2,3 du N-aryle", "en": "2,3-methyls on the N-aryl ring" }, "type": "modulable",
+        "text": { "fr": "La disubstitution 2,3 est la plus efficace.", "en": "2,3-disubstitution is the most effective." } }
+    ]
+  },
+  "acide-meclofenamique": {
+    "smiles": "CC1=C(C(=C(C=C1)Cl)NC2=CC=CC=C2C(=O)O)Cl",
+    "scaffoldSmiles": "NC1=CC=CC=C1C(=O)O",
+    "scaffoldName": { "fr": "Acide anthranilique", "en": "Anthranilic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "Deux substituants en ortho (2,6)", "en": "Two ortho substituents (2,6)" }, "type": "essential",
+        "text": { "fr": "Empêchent la coplanarité des deux cycles : plus actif que l'acide méfénamique.", "en": "Prevent coplanarity of the two rings: more active than mefenamic acid." } }
+    ]
+  },
+  "indometacine": {
+    "smiles": "CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O",
+    "scaffoldSmiles": "OC(=O)CC1=CNC2=CC=CC=C21",
+    "scaffoldName": { "fr": "Acide indole-3-acétique", "en": "Indole-3-acetic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "CH2 entre COOH et indole", "en": "CH2 between COOH and indole" }, "type": "essential",
+        "text": { "fr": "Caractérise les dérivés arylacétiques indoliques.", "en": "Defines the indole arylacetic derivatives." } }
+    ]
+  },
+  "diclofenac": {
+    "smiles": "C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl",
+    "scaffoldSmiles": "OC(=O)CC1=CC=CC=C1NC2=CC=CC=C2",
+    "scaffoldName": { "fr": "Acide 2-anilinophénylacétique", "en": "2-anilinophenylacetic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "Deux chlores en ortho", "en": "Two ortho chlorines" }, "type": "essential",
+        "text": { "fr": "Sur le cycle de l'aniline : orientent les deux cycles ; bonne activité anti-COX-2.", "en": "On the aniline ring: orient the two rings; good anti-COX-2 activity." } }
+    ]
+  },
+  "ibuprofene": {
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "scaffoldSmiles": "CC(C1=CC=CC=C1)C(=O)O",
+    "scaffoldName": { "fr": "Acide 2-arylpropionique", "en": "2-arylpropionic acid" },
+    "sarAnnotations": [
+      { "label": { "fr": "Méthyle en α", "en": "α-methyl" }, "type": "essential",
+        "text": { "fr": "Centre chiral : seul l'énantiomère S est actif (inversion R→S in vivo).", "en": "Chiral centre: only the S-enantiomer is active (R→S inversion in vivo)." } }
+    ]
+  },
+  "piroxicam": {
+    "smiles": "CN1C(=C(C2=CC=CC=C2S1(=O)=O)O)C(=O)NC3=CC=CC=N3",
+    "scaffoldSmiles": "CN1C(C(N)=O)=C(O)C2=CC=CC=C2S1(=O)=O",
+    "scaffoldName": { "fr": "Oxicam (benzothiazine-dioxyde)", "en": "Oxicam (benzothiazine dioxide)" },
+    "sarAnnotations": [
+      { "label": { "fr": "Énol en 3-4, sans COOH", "en": "3,4-enol, no COOH" }, "type": "essential",
+        "text": { "fr": "Acidité portée par l'énol (pKa voisin de 4,5).", "en": "Acidity carried by the enol (pKa about 4.5)." } },
+      { "label": { "fr": "Noyau 2-pyridine", "en": "2-pyridine ring" }, "type": "modulable",
+        "text": { "fr": "Longue durée d'action, environ 50 heures.", "en": "Long duration of action, about 50 hours." } }
+    ]
+  },
+  "meloxicam": {
+    "smiles": "CC1=CN=C(S1)NC(=O)C2=C(C3=CC=CC=C3S(=O)(=O)N2C)O",
+    "scaffoldSmiles": "CN1C(C(N)=O)=C(O)C2=CC=CC=C2S1(=O)=O",
+    "scaffoldName": { "fr": "Oxicam (benzothiazine-dioxyde)", "en": "Oxicam (benzothiazine dioxide)" },
+    "sarAnnotations": [
+      { "label": { "fr": "Thiazole méthylé en 5", "en": "5-methylthiazole" }, "type": "essential",
+        "text": { "fr": "Confère une inhibition préférentielle de la COX-2.", "en": "Gives preferential COX-2 inhibition." } }
+    ]
+  },
+  "tenoxicam": {
+    "smiles": "CN1C(=C(C2=C(S1(=O)=O)C=CS2)O)C(=O)NC3=CC=CC=N3",
+    "scaffoldSmiles": "CN1C(C(N)=O)=C(O)C2=C(S1(=O)=O)C=CS2",
+    "scaffoldName": { "fr": "Oxicam (thiéno-thiazine-dioxyde)", "en": "Oxicam (thieno-thiazine dioxide)" },
+    "sarAnnotations": [
+      { "label": { "fr": "Noyau 2-pyridine", "en": "2-pyridine ring" }, "type": "modulable",
+        "text": { "fr": "Longue durée d'action, comme le piroxicam.", "en": "Long duration of action, like piroxicam." } }
+    ]
+  },
+  "celecoxib": {
+    "smiles": "CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F",
+    "scaffoldSmiles": "C1=CC=C(C=C1)C2=CC=NN2C3=CC=CC=C3",
+    "scaffoldName": { "fr": "1,5-diarylpyrazole", "en": "1,5-diarylpyrazole" },
+    "sarAnnotations": [
+      { "label": { "fr": "Deux noyaux benzéniques vicinaux", "en": "Two vicinal benzene rings" }, "type": "essential",
+        "text": { "fr": "Perpendiculaires : volume adapté au grand site actif de la COX-2.", "en": "Perpendicular: volume fits the large COX-2 active site." } },
+      { "label": { "fr": "Sulfonamide", "en": "Sulfonamide" }, "type": "essential",
+        "text": { "fr": "Assure l'ancrage dans la poche latérale de la COX-2.", "en": "Anchors in the COX-2 side pocket." } }
+    ]
+  },
+  "codeine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](C=C4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "Méthoxy en C3", "en": "C3 methoxy" }, "type": "prodrug-site",
+        "text": { "fr": "Remplace l'OH phénolique de la morphine : prodrogue, O-déméthylée en morphine par la CYP2D6.", "en": "Replaces the phenolic OH of morphine: prodrug, O-demethylated to morphine by CYP2D6." } }
+    ]
+  },
+  "dihydrocodeine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](CC4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "C7-C8 saturée", "en": "Saturated C7-C8" }, "type": "modulable",
+        "text": { "fr": "Dérivé obtenu par réduction de la double liaison de la codéine.", "en": "Obtained by reducing the double bond of codeine." } }
+    ]
+  },
+  "tramadol": {
+    "smiles": "COC1=CC=CC(=C1)C2(CCCCC2CN(C)C)O",
+    "scaffoldSmiles": "OC1(CCCCC1CN)C2=CC=CC=C2",
+    "scaffoldName": { "fr": "2-aminométhyl-1-arylcyclohexanol", "en": "2-aminomethyl-1-arylcyclohexanol" },
+    "sarAnnotations": [
+      { "label": { "fr": "Énantiomères (+) et (−)", "en": "(+) and (−) enantiomers" }, "type": "essential",
+        "text": { "fr": "(+) : récepteur µ et recapture de la sérotonine ; (−) : recapture de la noradrénaline.", "en": "(+): µ receptor and serotonin reuptake; (−): noradrenaline reuptake." } }
+    ]
+  },
+  "dextropropoxyphene": {
+    "smiles": "CCC(=O)OC(CC1=CC=CC=C1)(C2=CC=CC=C2)C(C)CN(C)C"
+  },
+  "morphine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "OH phénolique C3", "en": "C3 phenolic OH" }, "type": "essential",
+        "text": { "fr": "Masqué (méthoxy) = prodrogue : codéine ; diacétylé = héroïne.", "en": "Masked (methoxy) = prodrug: codeine; diacetylated = heroin." } },
+      { "label": { "fr": "N-méthyle", "en": "N-methyl" }, "type": "modulable",
+        "text": { "fr": "Allyle ou cyclopropylméthyle : apparition d'un antagonisme.", "en": "Allyl or cyclopropylmethyl: antagonism appears." } }
+    ]
+  },
+  "heroine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC(C)=O)O[C@H]3[C@H](C=C4)OC(C)=O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "Deux acétyles (C3 et C6)", "en": "Two acetyls (C3 and C6)" }, "type": "prodrug-site",
+        "text": { "fr": "Masquent deux groupes polaires : passage rapide de la barrière hémato-encéphalique ; les estérases retirent les acétyles.", "en": "Mask two polar groups: rapid blood-brain barrier crossing; esterases remove the acetyls." } }
+    ]
+  },
+  "hydromorphone": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3C(=O)CC4",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "Cétone en C6 et C7-C8 saturée", "en": "C6 ketone and saturated C7-C8" }, "type": "modulable",
+        "text": { "fr": "Double modification : activité supérieure à celle de la morphine.", "en": "Double modification: activity higher than morphine." } }
+    ]
+  },
+  "hydrocodone": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3C(=O)CC4",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "Cétone en C6 et C7-C8 saturée", "en": "C6 ketone and saturated C7-C8" }, "type": "modulable",
+        "text": { "fr": "Activité supérieure à celle de la codéine ; l'hydroxylation en 14 donne l'oxycodone.", "en": "Activity higher than codeine; 14-hydroxylation gives oxycodone." } }
+    ]
+  },
+  "oxycodone": {
+    "smiles": "CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)OC)O4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "OH en C14", "en": "C14 hydroxyl" }, "type": "modulable",
+        "text": { "fr": "L'hydroxylation en 14 de l'hydrocodone augmente l'activité : plus actif que la morphine.", "en": "14-hydroxylation of hydrocodone increases activity: more active than morphine." } }
+    ]
+  },
+  "oxymorphone": {
+    "smiles": "CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)O)O4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "OH en C14", "en": "C14 hydroxyl" }, "type": "modulable",
+        "text": { "fr": "Plus active que la morphine.", "en": "More active than morphine." } },
+      { "label": { "fr": "N-méthyle", "en": "N-methyl" }, "type": "modulable",
+        "text": { "fr": "Remplacé par un cyclopropylméthyle : antagoniste pur (naltrexone).", "en": "Replaced by cyclopropylmethyl: pure antagonist (naltrexone)." } }
+    ]
+  },
+  "naltrexone": {
+    "smiles": "C1CC1CN2CC[C@]34[C@@H]5C(=O)CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O",
+    "scaffoldSmiles": "N1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane (N-substitué)", "en": "Morphinan (N-substituted)" },
+    "sarAnnotations": [
+      { "label": { "fr": "N-cyclopropylméthyle", "en": "N-cyclopropylmethyl" }, "type": "essential",
+        "text": { "fr": "Substituant de 4 carbones sur l'azote : supprime l'agonisme, antagonisme pur.", "en": "4-carbon substituent on nitrogen: removes agonism, pure antagonism." } }
+    ]
+  },
+  "naloxone": {
+    "smiles": "C=CCN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)O)O4)O",
+    "scaffoldSmiles": "N1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane (N-substitué)", "en": "Morphinan (N-substituted)" },
+    "sarAnnotations": [
+      { "label": { "fr": "N-allyle", "en": "N-allyl" }, "type": "essential",
+        "text": { "fr": "Fait apparaître l'antagonisme ; les petits alkyles gardent un agonisme décroissant.", "en": "Makes antagonism appear; small alkyls keep decreasing agonism." } }
+    ]
+  },
+  "nalorphine": {
+    "smiles": "C=CCN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+    "scaffoldSmiles": "N1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane (N-substitué)", "en": "Morphinan (N-substituted)" },
+    "sarAnnotations": [
+      { "label": { "fr": "N-allyle", "en": "N-allyl" }, "type": "essential",
+        "text": { "fr": "Seule modification par rapport à la morphine : agoniste-antagoniste.", "en": "Only change versus morphine: agonist-antagonist." } }
+    ]
+  },
+  "levorphanol": {
+    "smiles": "CN1CC[C@]23CCCC[C@H]2[C@@H]1CC4=C3C=C(C=C4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": { "fr": "Morphinane", "en": "Morphinan" },
+    "sarAnnotations": [
+      { "label": { "fr": "Pas de pont éther (cycle E)", "en": "No ether bridge (ring E)" }, "type": "modulable",
+        "text": { "fr": "Les morphinanes sont plus puissants, d'action plus longue et plus toxiques que la morphine.", "en": "Morphinans are more potent, longer-acting and more toxic than morphine." } }
+    ]
+  },
+  "phenazocine": {
+    "smiles": "CC1C2CC3=C(C=C(C=C3)O)C1(CCN2CCC4=CC=CC=C4)C",
+    "scaffoldSmiles": "C1C2CC3=CC=CC=C3C1CCN2",
+    "scaffoldName": { "fr": "Benzomorphane", "en": "Benzomorphan" },
+    "sarAnnotations": [
+      { "label": { "fr": "Pont éther et cycle C supprimés", "en": "Ether bridge and ring C removed" }, "type": "modulable",
+        "text": { "fr": "Ils ne sont pas indispensables à l'activité antalgique : agoniste puissant.", "en": "Not essential for analgesic activity: potent agonist." } }
+    ]
+  },
+  "pethidine": {
+    "smiles": "CCOC(=O)C1(CCN(CC1)C)C2=CC=CC=C2",
+    "scaffoldSmiles": "C1CNCCC1C2=CC=CC=C2",
+    "scaffoldName": { "fr": "4-phénylpipéridine", "en": "4-phenylpiperidine" },
+    "sarAnnotations": [
+      { "label": { "fr": "Analogie morphine / atropine", "en": "Morphine / atropine analogy" }, "type": "essential",
+        "text": { "fr": "Explique l'effet antalgique (agoniste pur) et l'effet spasmolytique.", "en": "Explains the analgesic (pure agonist) and spasmolytic effects." } }
+    ]
+  },
+  "fentanyl": {
+    "smiles": "CCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+    "scaffoldSmiles": "C1CNCCC1NC2=CC=CC=C2",
+    "scaffoldName": { "fr": "4-anilinopipéridine", "en": "4-anilinopiperidine" },
+    "sarAnnotations": [
+      { "label": { "fr": "Cycle aromatique et azote basique", "en": "Aromatic ring and basic nitrogen" }, "type": "essential",
+        "text": { "fr": "Indispensables ; les cycles B, C et E de la morphine ne le sont pas, ni l'OH phénolique.", "en": "Essential; rings B, C and E of morphine are not, nor is the phenolic OH." } }
+    ]
+  },
+  "methadone": {
+    "smiles": "CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2",
+    "sarAnnotations": [
+      { "label": { "fr": "Carbone asymétrique", "en": "Asymmetric carbon" }, "type": "essential",
+        "text": { "fr": "L'énantiomère R est deux fois plus actif que la morphine ; l'énantiomère S est inactif.", "en": "The R-enantiomer is twice as active as morphine; the S-enantiomer is inactive." } }
+    ]
+  },
+  "buprenorphine": {
+    "smiles": "COC12CCC3(CC1C(C)(O)C(C)(C)C)C4Cc5ccc(O)c6OC2C3(CCN4CC7CC7)c56",
+    "sarAnnotations": [
+      { "label": { "fr": "Structure rigidifiée", "en": "Rigidified structure" }, "type": "essential",
+        "text": { "fr": "Limiter les conformations vise à réduire la dépendance et la dépression respiratoire et à améliorer l'activité.", "en": "Limiting conformations aims to reduce dependence and respiratory depression and improve activity." } },
+      { "label": { "fr": "N-cyclopropylméthyle", "en": "N-cyclopropylmethyl" }, "type": "modulable",
+        "text": { "fr": "Contribue au profil agoniste-antagoniste.", "en": "Contributes to the agonist-antagonist profile." } }
+    ]
+  },
+  "lidocaine": {
+    "smiles": "CCN(CC)CC(=O)NC1=C(C=CC=C1C)C",
+    "scaffoldSmiles": "CC1=C(C(=CC=C1)C)NC(=O)C",
+    "scaffoldName": { "fr": "2,6-xylidide (amino-amide)", "en": "2,6-xylidide (amino-amide)" },
+    "pharmacophore": {
+      "name": { "fr": "Aryle lipophile – amide – amine tertiaire", "en": "Lipophilic aryl – amide – tertiary amine" }
+    },
+    "sarAnnotations": [
+      { "label": { "fr": "Méthyles en 2,6", "en": "2,6-methyls" }, "type": "essential", "atomIndices": [15, 16],
+        "text": { "fr": "Encombrement stérique : protège l'amide de l'hydrolyse.", "en": "Steric hindrance: protects the amide from hydrolysis." } },
+      { "label": { "fr": "Amide", "en": "Amide" }, "type": "modulable", "atomIndices": [6, 7, 8],
+        "text": { "fr": "Plus stable qu'un ester ; métabolisme hépatique.", "en": "More stable than an ester; hepatic metabolism." } },
+      { "label": { "fr": "Amine tertiaire", "en": "Tertiary amine" }, "type": "essential", "atomIndices": [2],
+        "text": { "fr": "Pôle hydrophile ionisable, interaction avec le canal Na+.", "en": "Ionisable hydrophilic pole, interacts with the Na+ channel." } }
+    ]
+  },
+  "propofol": {
+    "smiles": "CC(C)C1=C(C(=CC=C1)C(C)C)O",
+    "sarAnnotations": [
+      { "label": { "fr": "OH libre", "en": "Free OH" }, "type": "essential",
+        "text": { "fr": "Indispensable : liaison hydrogène, activation allostérique de GABA-A.", "en": "Essential: H-bond, allosteric activation of GABA-A." } }
+    ]
+  }
+}

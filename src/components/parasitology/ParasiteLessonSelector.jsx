@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import '../../tailwind.css';
 import '../../detective.css';
+import { buildLessonMap } from '../../utils/parasiteLessons';
 
 // --- Outil : nom de la classe d'un organisme (objet {en, fr} ou simple texte) ---
 const getClassLabel = (organism, lang = 'en') => {
@@ -10,9 +11,8 @@ const getClassLabel = (organism, lang = 'en') => {
   return c[lang] || c.en || '';
 };
 
-// Noms connus des leçons (confirmés par Ghada). Les leçons absentes de cette liste
-// (actuellement 16 à 26, Mycologie) auront un nom déduit automatiquement des données
-// en attendant un détail par leçon comme pour les autres modules.
+// Noms des leçons (numérotation : le Paludisme est la leçon 8). Les leçons absentes de cette liste
+// (Mycologie, à partir de 17) auront un nom déduit automatiquement des données.
 const LESSON_NAMES = {
   2: { en: 'Amoebae', fr: 'Amibes' },
   3: { en: 'Flagellates & Ciliates', fr: 'Flagellés et Ciliés' },
@@ -20,14 +20,15 @@ const LESSON_NAMES = {
   5: { en: 'Trypanosomiases', fr: 'Trypanosomoses' },
   6: { en: 'Leishmaniases', fr: 'Leishmanioses' },
   7: { en: 'Toxoplasmosis', fr: 'Toxoplasmose' },
-  8: { en: 'Adult Cestodes', fr: 'Cestodes Adultes' },
-  9: { en: 'Larval Cestodes', fr: 'Cestodes Larvaires' },
-  10: { en: 'Blood Trematodes', fr: 'Trématodes Sanguins' },
-  11: { en: 'Liver & Lung Trematodes', fr: 'Trématodes Hépato-Pulmonaires' },
-  12: { en: 'Peroral Nematodes', fr: 'Nématodes Péroraux' },
-  13: { en: 'Transcutaneous Nematodes', fr: 'Nématodes Transcutanés' },
-  14: { en: 'Filariae', fr: 'Filaires' },
-  15: { en: 'Medical Entomology', fr: 'Entomologie Médicale' }
+  8: { en: 'Malaria', fr: 'Paludisme' },
+  9: { en: 'Adult Cestodes', fr: 'Cestodes Adultes' },
+  10: { en: 'Larval Cestodes', fr: 'Cestodes Larvaires' },
+  11: { en: 'Blood Trematodes', fr: 'Trématodes Sanguins' },
+  12: { en: 'Liver & Lung Trematodes', fr: 'Trématodes Hépato-Pulmonaires' },
+  13: { en: 'Peroral Nematodes', fr: 'Nématodes Péroraux' },
+  14: { en: 'Transcutaneous Nematodes', fr: 'Nématodes Transcutanés' },
+  15: { en: 'Filariae', fr: 'Filaires' },
+  16: { en: 'Medical Entomology', fr: 'Entomologie Médicale' }
 };
 
 const CATEGORY_LABELS = {
@@ -43,10 +44,13 @@ const ParasiteLessonSelector = ({ organisms, onStart, onBack, currentLang }) => 
   const t = (en, fr) => (currentLang === 'en' ? en : fr);
 
   const lessons = useMemo(() => {
+    const lessonMap = buildLessonMap(organisms);
     const byLesson = {};
     organisms.forEach((o) => {
-      if (!byLesson[o.lessonId]) byLesson[o.lessonId] = [];
-      byLesson[o.lessonId].push(o);
+      const lessonNumber = lessonMap.get(o.id);
+      if (lessonNumber === undefined) return;
+      if (!byLesson[lessonNumber]) byLesson[lessonNumber] = [];
+      byLesson[lessonNumber].push(o);
     });
 
     const getFallbackName = (lessonOrganisms) => {

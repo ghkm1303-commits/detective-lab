@@ -1,0 +1,2183 @@
+{
+  "paracetamol": {
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "scaffoldSmiles": "CC(=O)NC1=CC=CC=C1",
+    "scaffoldName": {
+      "fr": "Acétanilide",
+      "en": "Acetanilide"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "OH phénolique libre",
+          "en": "Free phenolic OH"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "L'estérification par un méthyle ou un éthyle donne des dérivés à effets indésirables importants.",
+          "en": "Methyl or ethyl esterification gives derivatives with significant adverse effects."
+        }
+      }
+    ]
+  },
+  "nefopam": {
+    "smiles": "CN1CCOC(C2=CC=CC=C2C1)C3=CC=CC=C3",
+    "scaffoldSmiles": "N1CCOCC2=CC=CC=C2C1",
+    "scaffoldName": {
+      "fr": "Benzoxazocine",
+      "en": "Benzoxazocine"
+    }
+  },
+  "acide-acetylsalicylique": {
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "scaffoldSmiles": "OC(=O)C1=CC=CC=C1O",
+    "scaffoldName": {
+      "fr": "Acide salicylique",
+      "en": "Salicylic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Acétyle sur l'OH ortho",
+          "en": "Acetylated ortho OH"
+        },
+        "type": "prodrug-site",
+        "text": {
+          "fr": "Phénol bloqué par estérification : supprime la liaison hydrogène intramoléculaire ; l'hydroxyle doit être en ortho.",
+          "en": "Phenol blocked by esterification: removes the intramolecular H-bond; the hydroxyl must be ortho."
+        }
+      },
+      {
+        "label": {
+          "fr": "COOH",
+          "en": "COOH"
+        },
+        "type": "toxicophore",
+        "text": {
+          "fr": "Responsable des effets gastro-intestinaux.",
+          "en": "Responsible for the gastrointestinal effects."
+        }
+      }
+    ]
+  },
+  "diflunisal": {
+    "smiles": "OC(=O)C1=CC(=CC=C1O)C2=CC=C(F)C=C2F",
+    "scaffoldSmiles": "OC(=O)C1=CC=CC=C1O",
+    "scaffoldName": {
+      "fr": "Acide salicylique",
+      "en": "Salicylic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Aryle en position 5",
+          "en": "5-aryl group"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "La substitution par un cycle aromatique augmente l'activité anti-inflammatoire.",
+          "en": "Aromatic substitution increases anti-inflammatory activity."
+        }
+      }
+    ]
+  },
+  "acide-mefenamique": {
+    "smiles": "CC1=C(C(=CC=C1)NC2=CC=CC=C2C(=O)O)C",
+    "scaffoldSmiles": "NC1=CC=CC=C1C(=O)O",
+    "scaffoldName": {
+      "fr": "Acide anthranilique",
+      "en": "Anthranilic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "NH de liaison",
+          "en": "Bridging NH"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "La fonction NH est importante pour l'activité.",
+          "en": "The NH function is important for activity."
+        }
+      },
+      {
+        "label": {
+          "fr": "Méthyles en 2,3 du N-aryle",
+          "en": "2,3-methyls on the N-aryl ring"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "La disubstitution 2,3 est la plus efficace.",
+          "en": "2,3-disubstitution is the most effective."
+        }
+      }
+    ]
+  },
+  "acide-meclofenamique": {
+    "smiles": "CC1=C(C(=C(C=C1)Cl)NC2=CC=CC=C2C(=O)O)Cl",
+    "scaffoldSmiles": "NC1=CC=CC=C1C(=O)O",
+    "scaffoldName": {
+      "fr": "Acide anthranilique",
+      "en": "Anthranilic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Deux substituants en ortho (2,6)",
+          "en": "Two ortho substituents (2,6)"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Empêchent la coplanarité des deux cycles : plus actif que l'acide méfénamique.",
+          "en": "Prevent coplanarity of the two rings: more active than mefenamic acid."
+        }
+      }
+    ]
+  },
+  "indometacine": {
+    "smiles": "CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O",
+    "scaffoldSmiles": "OC(=O)CC1=CNC2=CC=CC=C21",
+    "scaffoldName": {
+      "fr": "Acide indole-3-acétique",
+      "en": "Indole-3-acetic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "CH2 entre COOH et indole",
+          "en": "CH2 between COOH and indole"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Caractérise les dérivés arylacétiques indoliques.",
+          "en": "Defines the indole arylacetic derivatives."
+        }
+      }
+    ]
+  },
+  "diclofenac": {
+    "smiles": "C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl",
+    "scaffoldSmiles": "OC(=O)CC1=CC=CC=C1NC2=CC=CC=C2",
+    "scaffoldName": {
+      "fr": "Acide 2-anilinophénylacétique",
+      "en": "2-anilinophenylacetic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Deux chlores en ortho",
+          "en": "Two ortho chlorines"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Sur le cycle de l'aniline : orientent les deux cycles ; bonne activité anti-COX-2.",
+          "en": "On the aniline ring: orient the two rings; good anti-COX-2 activity."
+        }
+      }
+    ]
+  },
+  "ibuprofene": {
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "scaffoldSmiles": "CC(C1=CC=CC=C1)C(=O)O",
+    "scaffoldName": {
+      "fr": "Acide 2-arylpropionique",
+      "en": "2-arylpropionic acid"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Méthyle en α",
+          "en": "α-methyl"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Centre chiral : seul l'énantiomère S est actif (inversion R→S in vivo).",
+          "en": "Chiral centre: only the S-enantiomer is active (R→S inversion in vivo)."
+        }
+      }
+    ]
+  },
+  "piroxicam": {
+    "smiles": "CN1C(=C(C2=CC=CC=C2S1(=O)=O)O)C(=O)NC3=CC=CC=N3",
+    "scaffoldSmiles": "CN1C(C(N)=O)=C(O)C2=CC=CC=C2S1(=O)=O",
+    "scaffoldName": {
+      "fr": "Oxicam (benzothiazine-dioxyde)",
+      "en": "Oxicam (benzothiazine dioxide)"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Énol en 3-4, sans COOH",
+          "en": "3,4-enol, no COOH"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Acidité portée par l'énol (pKa voisin de 4,5).",
+          "en": "Acidity carried by the enol (pKa about 4.5)."
+        }
+      },
+      {
+        "label": {
+          "fr": "Noyau 2-pyridine",
+          "en": "2-pyridine ring"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Longue durée d'action, environ 50 heures.",
+          "en": "Long duration of action, about 50 hours."
+        }
+      }
+    ]
+  },
+  "meloxicam": {
+    "smiles": "CC1=CN=C(S1)NC(=O)C2=C(C3=CC=CC=C3S(=O)(=O)N2C)O",
+    "scaffoldSmiles": "CN1C(C(N)=O)=C(O)C2=CC=CC=C2S1(=O)=O",
+    "scaffoldName": {
+      "fr": "Oxicam (benzothiazine-dioxyde)",
+      "en": "Oxicam (benzothiazine dioxide)"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Thiazole méthylé en 5",
+          "en": "5-methylthiazole"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Confère une inhibition préférentielle de la COX-2.",
+          "en": "Gives preferential COX-2 inhibition."
+        }
+      }
+    ]
+  },
+  "tenoxicam": {
+    "smiles": "CN1C(=C(C2=C(S1(=O)=O)C=CS2)O)C(=O)NC3=CC=CC=N3",
+    "scaffoldSmiles": "CN1C(C(N)=O)=C(O)C2=C(S1(=O)=O)C=CS2",
+    "scaffoldName": {
+      "fr": "Oxicam (thiéno-thiazine-dioxyde)",
+      "en": "Oxicam (thieno-thiazine dioxide)"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Noyau 2-pyridine",
+          "en": "2-pyridine ring"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Longue durée d'action, comme le piroxicam.",
+          "en": "Long duration of action, like piroxicam."
+        }
+      }
+    ]
+  },
+  "celecoxib": {
+    "smiles": "CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F",
+    "scaffoldSmiles": "C1=CC=C(C=C1)C2=CC=NN2C3=CC=CC=C3",
+    "scaffoldName": {
+      "fr": "1,5-diarylpyrazole",
+      "en": "1,5-diarylpyrazole"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Deux noyaux benzéniques vicinaux",
+          "en": "Two vicinal benzene rings"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Perpendiculaires : volume adapté au grand site actif de la COX-2.",
+          "en": "Perpendicular: volume fits the large COX-2 active site."
+        }
+      },
+      {
+        "label": {
+          "fr": "Sulfonamide",
+          "en": "Sulfonamide"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Assure l'ancrage dans la poche latérale de la COX-2.",
+          "en": "Anchors in the COX-2 side pocket."
+        }
+      }
+    ]
+  },
+  "codeine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](C=C4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Méthoxy en C3",
+          "en": "C3 methoxy"
+        },
+        "type": "prodrug-site",
+        "text": {
+          "fr": "Remplace l'OH phénolique de la morphine : prodrogue, O-déméthylée en morphine par la CYP2D6.",
+          "en": "Replaces the phenolic OH of morphine: prodrug, O-demethylated to morphine by CYP2D6."
+        }
+      }
+    ]
+  },
+  "dihydrocodeine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](CC4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "C7-C8 saturée",
+          "en": "Saturated C7-C8"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Dérivé obtenu par réduction de la double liaison de la codéine.",
+          "en": "Obtained by reducing the double bond of codeine."
+        }
+      }
+    ]
+  },
+  "tramadol": {
+    "smiles": "COC1=CC=CC(=C1)C2(CCCCC2CN(C)C)O",
+    "scaffoldSmiles": "OC1(CCCCC1CN)C2=CC=CC=C2",
+    "scaffoldName": {
+      "fr": "2-aminométhyl-1-arylcyclohexanol",
+      "en": "2-aminomethyl-1-arylcyclohexanol"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Énantiomères (+) et (−)",
+          "en": "(+) and (−) enantiomers"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "(+) : récepteur µ et recapture de la sérotonine ; (−) : recapture de la noradrénaline.",
+          "en": "(+): µ receptor and serotonin reuptake; (−): noradrenaline reuptake."
+        }
+      }
+    ]
+  },
+  "dextropropoxyphene": {
+    "smiles": "CCC(=O)OC(CC1=CC=CC=C1)(C2=CC=CC=C2)C(C)CN(C)C"
+  },
+  "morphine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "OH phénolique C3",
+          "en": "C3 phenolic OH"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Masqué (méthoxy) = prodrogue : codéine ; diacétylé = héroïne.",
+          "en": "Masked (methoxy) = prodrug: codeine; diacetylated = heroin."
+        }
+      },
+      {
+        "label": {
+          "fr": "N-méthyle",
+          "en": "N-methyl"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Allyle ou cyclopropylméthyle : apparition d'un antagonisme.",
+          "en": "Allyl or cyclopropylmethyl: antagonism appears."
+        }
+      }
+    ]
+  },
+  "heroine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC(C)=O)O[C@H]3[C@H](C=C4)OC(C)=O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Deux acétyles (C3 et C6)",
+          "en": "Two acetyls (C3 and C6)"
+        },
+        "type": "prodrug-site",
+        "text": {
+          "fr": "Masquent deux groupes polaires : passage rapide de la barrière hémato-encéphalique ; les estérases retirent les acétyles.",
+          "en": "Mask two polar groups: rapid blood-brain barrier crossing; esterases remove the acetyls."
+        }
+      }
+    ]
+  },
+  "hydromorphone": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3C(=O)CC4",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Cétone en C6 et C7-C8 saturée",
+          "en": "C6 ketone and saturated C7-C8"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Double modification : activité supérieure à celle de la morphine.",
+          "en": "Double modification: activity higher than morphine."
+        }
+      }
+    ]
+  },
+  "hydrocodone": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3C(=O)CC4",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Cétone en C6 et C7-C8 saturée",
+          "en": "C6 ketone and saturated C7-C8"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Activité supérieure à celle de la codéine ; l'hydroxylation en 14 donne l'oxycodone.",
+          "en": "Activity higher than codeine; 14-hydroxylation gives oxycodone."
+        }
+      }
+    ]
+  },
+  "oxycodone": {
+    "smiles": "CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)OC)O4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "OH en C14",
+          "en": "C14 hydroxyl"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "L'hydroxylation en 14 de l'hydrocodone augmente l'activité : plus actif que la morphine.",
+          "en": "14-hydroxylation of hydrocodone increases activity: more active than morphine."
+        }
+      }
+    ]
+  },
+  "oxymorphone": {
+    "smiles": "CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)O)O4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "OH en C14",
+          "en": "C14 hydroxyl"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Plus active que la morphine.",
+          "en": "More active than morphine."
+        }
+      },
+      {
+        "label": {
+          "fr": "N-méthyle",
+          "en": "N-methyl"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Remplacé par un cyclopropylméthyle : antagoniste pur (naltrexone).",
+          "en": "Replaced by cyclopropylmethyl: pure antagonist (naltrexone)."
+        }
+      }
+    ]
+  },
+  "naltrexone": {
+    "smiles": "C1CC1CN2CC[C@]34[C@@H]5C(=O)CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O",
+    "scaffoldSmiles": "N1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane (N-substitué)",
+      "en": "Morphinan (N-substituted)"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "N-cyclopropylméthyle",
+          "en": "N-cyclopropylmethyl"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Substituant de 4 carbones sur l'azote : supprime l'agonisme, antagonisme pur.",
+          "en": "4-carbon substituent on nitrogen: removes agonism, pure antagonism."
+        }
+      }
+    ]
+  },
+  "naloxone": {
+    "smiles": "C=CCN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)O)O4)O",
+    "scaffoldSmiles": "N1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane (N-substitué)",
+      "en": "Morphinan (N-substituted)"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "N-allyle",
+          "en": "N-allyl"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Fait apparaître l'antagonisme ; les petits alkyles gardent un agonisme décroissant.",
+          "en": "Makes antagonism appear; small alkyls keep decreasing agonism."
+        }
+      }
+    ]
+  },
+  "nalorphine": {
+    "smiles": "C=CCN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+    "scaffoldSmiles": "N1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane (N-substitué)",
+      "en": "Morphinan (N-substituted)"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "N-allyle",
+          "en": "N-allyl"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Seule modification par rapport à la morphine : agoniste-antagoniste.",
+          "en": "Only change versus morphine: agonist-antagonist."
+        }
+      }
+    ]
+  },
+  "levorphanol": {
+    "smiles": "CN1CC[C@]23CCCC[C@H]2[C@@H]1CC4=C3C=C(C=C4)O",
+    "scaffoldSmiles": "CN1CCC23CCCCC2C1CC4=CC=CC=C34",
+    "scaffoldName": {
+      "fr": "Morphinane",
+      "en": "Morphinan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Pas de pont éther (cycle E)",
+          "en": "No ether bridge (ring E)"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Les morphinanes sont plus puissants, d'action plus longue et plus toxiques que la morphine.",
+          "en": "Morphinans are more potent, longer-acting and more toxic than morphine."
+        }
+      }
+    ]
+  },
+  "phenazocine": {
+    "smiles": "CC1C2CC3=C(C=C(C=C3)O)C1(CCN2CCC4=CC=CC=C4)C",
+    "scaffoldSmiles": "C1C2CC3=CC=CC=C3C1CCN2",
+    "scaffoldName": {
+      "fr": "Benzomorphane",
+      "en": "Benzomorphan"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Pont éther et cycle C supprimés",
+          "en": "Ether bridge and ring C removed"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Ils ne sont pas indispensables à l'activité antalgique : agoniste puissant.",
+          "en": "Not essential for analgesic activity: potent agonist."
+        }
+      }
+    ]
+  },
+  "pethidine": {
+    "smiles": "CCOC(=O)C1(CCN(CC1)C)C2=CC=CC=C2",
+    "scaffoldSmiles": "C1CNCCC1C2=CC=CC=C2",
+    "scaffoldName": {
+      "fr": "4-phénylpipéridine",
+      "en": "4-phenylpiperidine"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Analogie morphine / atropine",
+          "en": "Morphine / atropine analogy"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Explique l'effet antalgique (agoniste pur) et l'effet spasmolytique.",
+          "en": "Explains the analgesic (pure agonist) and spasmolytic effects."
+        }
+      }
+    ]
+  },
+  "fentanyl": {
+    "smiles": "CCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+    "scaffoldSmiles": "C1CNCCC1NC2=CC=CC=C2",
+    "scaffoldName": {
+      "fr": "4-anilinopipéridine",
+      "en": "4-anilinopiperidine"
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Cycle aromatique et azote basique",
+          "en": "Aromatic ring and basic nitrogen"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Indispensables ; les cycles B, C et E de la morphine ne le sont pas, ni l'OH phénolique.",
+          "en": "Essential; rings B, C and E of morphine are not, nor is the phenolic OH."
+        }
+      }
+    ]
+  },
+  "methadone": {
+    "smiles": "CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2",
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Carbone asymétrique",
+          "en": "Asymmetric carbon"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "L'énantiomère R est deux fois plus actif que la morphine ; l'énantiomère S est inactif.",
+          "en": "The R-enantiomer is twice as active as morphine; the S-enantiomer is inactive."
+        }
+      }
+    ]
+  },
+  "buprenorphine": {
+    "smiles": "COC12CCC3(CC1C(C)(O)C(C)(C)C)C4Cc5ccc(O)c6OC2C3(CCN4CC7CC7)c56",
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Structure rigidifiée",
+          "en": "Rigidified structure"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Limiter les conformations vise à réduire la dépendance et la dépression respiratoire et à améliorer l'activité.",
+          "en": "Limiting conformations aims to reduce dependence and respiratory depression and improve activity."
+        }
+      },
+      {
+        "label": {
+          "fr": "N-cyclopropylméthyle",
+          "en": "N-cyclopropylmethyl"
+        },
+        "type": "modulable",
+        "text": {
+          "fr": "Contribue au profil agoniste-antagoniste.",
+          "en": "Contributes to the agonist-antagonist profile."
+        }
+      }
+    ]
+  },
+  "lidocaine": {
+    "smiles": "CCN(CC)CC(=O)NC1=C(C=CC=C1C)C",
+    "scaffoldSmiles": "CC1=C(C(=CC=C1)C)NC(=O)C",
+    "scaffoldName": {
+      "fr": "2,6-xylidide (amino-amide)",
+      "en": "2,6-xylidide (amino-amide)"
+    },
+    "pharmacophore": {
+      "name": {
+        "fr": "Aryle lipophile – amide – amine tertiaire",
+        "en": "Lipophilic aryl – amide – tertiary amine"
+      }
+    },
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "Méthyles en 2,6",
+          "en": "2,6-methyls"
+        },
+        "type": "essential",
+        "atomIndices": [
+          15,
+          16
+        ],
+        "text": {
+          "fr": "Encombrement stérique : protège l'amide de l'hydrolyse.",
+          "en": "Steric hindrance: protects the amide from hydrolysis."
+        }
+      },
+      {
+        "label": {
+          "fr": "Amide",
+          "en": "Amide"
+        },
+        "type": "modulable",
+        "atomIndices": [
+          6,
+          7,
+          8
+        ],
+        "text": {
+          "fr": "Plus stable qu'un ester ; métabolisme hépatique.",
+          "en": "More stable than an ester; hepatic metabolism."
+        }
+      },
+      {
+        "label": {
+          "fr": "Amine tertiaire",
+          "en": "Tertiary amine"
+        },
+        "type": "essential",
+        "atomIndices": [
+          2
+        ],
+        "text": {
+          "fr": "Pôle hydrophile ionisable, interaction avec le canal Na+.",
+          "en": "Ionisable hydrophilic pole, interacts with the Na+ channel."
+        }
+      }
+    ]
+  },
+  "propofol": {
+    "smiles": "CC(C)C1=C(C(=CC=C1)C(C)C)O",
+    "sarAnnotations": [
+      {
+        "label": {
+          "fr": "OH libre",
+          "en": "Free OH"
+        },
+        "type": "essential",
+        "text": {
+          "fr": "Indispensable : liaison hydrogène, activation allostérique de GABA-A.",
+          "en": "Essential: H-bond, allosteric activation of GABA-A."
+        }
+      }
+    ]
+  },
+  "fospropofol": {
+    "smiles": "CC(C)c1cccc(C(C)C)c1OCOP(=O)(O)O"
+  },
+  "thiopental": {
+    "smiles": "CCCC(C)C1(CC)C(=O)NC(=S)NC1=O",
+    "scaffoldSmiles": "O=C1CC(=O)NC(=O)N1",
+    "scaffoldName": {
+      "fr": "Acide barbiturique",
+      "en": "Barbituric acid"
+    }
+  },
+  "ketamine": {
+    "smiles": "CNC1(CCCCC1=O)c1ccccc1Cl"
+  },
+  "etomidate": {
+    "smiles": "CCOC(=O)c1cncn1C(C)c1ccccc1"
+  },
+  "halothane": {
+    "smiles": "FC(F)(F)C(Cl)Br"
+  },
+  "sevoflurane": {
+    "smiles": "FCOC(C(F)(F)F)C(F)(F)F"
+  },
+  "isoflurane": {
+    "smiles": "FC(F)OC(Cl)C(F)(F)F"
+  },
+  "desflurane": {
+    "smiles": "FC(F)OC(F)C(F)(F)F"
+  },
+  "protoxyde-azote": {
+    "smiles": "N#[N+][O-]"
+  },
+  "cocaine": {
+    "smiles": "COC(=O)C1C2CCC(CC1OC(=O)c1ccccc1)N2C",
+    "scaffoldSmiles": "CN1C2CCC1CCC2",
+    "scaffoldName": {
+      "fr": "Tropane",
+      "en": "Tropane"
+    }
+  },
+  "benzocaine": {
+    "smiles": "CCOC(=O)c1ccc(N)cc1"
+  },
+  "procaine": {
+    "smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1",
+    "scaffoldSmiles": "Nc1ccc(cc1)C(=O)OCCN",
+    "scaffoldName": {
+      "fr": "Ester PABA d’amino-alcool",
+      "en": "PABA amino-alcohol ester"
+    }
+  },
+  "tetracaine": {
+    "smiles": "CCCCNc1ccc(cc1)C(=O)OCCN(C)C",
+    "scaffoldSmiles": "Nc1ccc(cc1)C(=O)OCCN",
+    "scaffoldName": {
+      "fr": "Ester PABA d’amino-alcool",
+      "en": "PABA amino-alcohol ester"
+    }
+  },
+  "chloroprocaine": {
+    "smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1Cl",
+    "scaffoldSmiles": "Nc1ccc(cc1)C(=O)OCCN",
+    "scaffoldName": {
+      "fr": "Ester PABA d’amino-alcool",
+      "en": "PABA amino-alcohol ester"
+    }
+  },
+  "amylocaine": {
+    "smiles": "CCC(C)(CN(C)C)OC(=O)c1ccccc1"
+  },
+  "butacaine": {
+    "smiles": "CCCCN(CCCC)CCCOC(=O)c1ccc(N)cc1",
+    "scaffoldSmiles": "Nc1ccc(cc1)C(=O)OCCN",
+    "scaffoldName": {
+      "fr": "Ester PABA d’amino-alcool",
+      "en": "PABA amino-alcohol ester"
+    }
+  },
+  "dimethocaine": {
+    "smiles": "CCN(CC)CC(C)(C)COC(=O)c1ccc(N)cc1",
+    "scaffoldSmiles": "Nc1ccc(cc1)C(=O)OCCN",
+    "scaffoldName": {
+      "fr": "Ester PABA d’amino-alcool",
+      "en": "PABA amino-alcohol ester"
+    }
+  },
+  "parethoxycaine": {
+    "smiles": "CCN(CC)CCOC(=O)c1ccc(OCC)cc1"
+  },
+  "betoxycaine": {
+    "smiles": "CCCCOc1ccc(cc1N)C(=O)OCCOCCN(CC)CC"
+  },
+  "burimamide": {
+    "smiles": "CNC(=S)NCCCCc1c[nH]cn1",
+    "scaffoldSmiles": "c1c[nH]cn1",
+    "scaffoldName": {
+      "fr": "Imidazole",
+      "en": "Imidazole"
+    }
+  },
+  "metiamide": {
+    "smiles": "CNC(=S)NCCSCc1[nH]cnc1C",
+    "scaffoldSmiles": "c1c[nH]cn1",
+    "scaffoldName": {
+      "fr": "Imidazole",
+      "en": "Imidazole"
+    }
+  },
+  "cimetidine": {
+    "smiles": "CN=C(NC#N)NCCSCc1[nH]cnc1C",
+    "scaffoldSmiles": "c1c[nH]cn1",
+    "scaffoldName": {
+      "fr": "Imidazole",
+      "en": "Imidazole"
+    }
+  },
+  "ranitidine": {
+    "smiles": "CNC(=C[N+](=O)[O-])NCCSCc1ccc(o1)CN(C)C"
+  },
+  "nizatidine": {
+    "smiles": "CNC(=C[N+](=O)[O-])NCCSCc1csc(n1)CN(C)C"
+  },
+  "famotidine": {
+    "smiles": "NC(N)=Nc1nc(CSCCC(N)=NS(N)(=O)=O)cs1"
+  },
+  "phenbenzamine": {
+    "smiles": "CN(C)CCN(Cc1ccccc1)c1ccccc1"
+  },
+  "mepyramine": {
+    "smiles": "COc1ccc(CN(CCN(C)C)c2ccccn2)cc1"
+  },
+  "diphenhydramine": {
+    "smiles": "CN(C)CCOC(c1ccccc1)c1ccccc1"
+  },
+  "doxylamine": {
+    "smiles": "CN(C)CCOC(C)(c1ccccc1)c1ccccn1"
+  },
+  "pheniramine": {
+    "smiles": "CN(C)CCC(c1ccccc1)c1ccccn1"
+  },
+  "dexchlorpheniramine": {
+    "smiles": "CN(C)CCC(c1ccc(Cl)cc1)c1ccccn1"
+  },
+  "cyclizine": {
+    "smiles": "CN1CCN(CC1)C(c1ccccc1)c1ccccc1"
+  },
+  "hydroxyzine": {
+    "smiles": "OCCOCCN1CCN(CC1)C(c1ccccc1)c1ccc(Cl)cc1"
+  },
+  "promethazine": {
+    "smiles": "CC(CN(C)C)N1c2ccccc2Sc2ccccc12",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "oxomemazine": {
+    "smiles": "CC(CN(C)C)CN1c2ccccc2S(=O)(=O)c2ccccc12",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "cyproheptadine": {
+    "smiles": "CN1CCC(CC1)=C1c2ccccc2C=Cc2ccccc12"
+  },
+  "pizotifene": {
+    "smiles": "CN1CCC(CC1)=C1c2ccccc2CCc2sccc12"
+  },
+  "ketotifene": {
+    "smiles": "CN1CCC(CC1)=C1c2ccsc2CC(=O)c2ccccc12"
+  },
+  "terfenadine": {
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCCN1CCC(CC1)C(O)(c1ccccc1)c1ccccc1"
+  },
+  "fexofenadine": {
+    "smiles": "CC(C)(C(O)=O)c1ccc(cc1)C(O)CCCN1CCC(CC1)C(O)(c1ccccc1)c1ccccc1"
+  },
+  "cetirizine": {
+    "smiles": "OC(=O)COCCN1CCN(CC1)C(c1ccccc1)c1ccc(Cl)cc1"
+  },
+  "levocetirizine": {
+    "smiles": "OC(=O)COCCN1CCN(CC1)C(c1ccccc1)c1ccc(Cl)cc1"
+  },
+  "loratadine": {
+    "smiles": "CCOC(=O)N1CCC(CC1)=C1c2ccc(Cl)cc2CCc2cccnc12"
+  },
+  "desloratadine": {
+    "smiles": "Clc1ccc2CCc3cccnc3C(=C3CCNCC3)c2c1"
+  },
+  "chlordiazepoxide": {
+    "smiles": "CNC1=NC2=C(C=C(C=C2)Cl)C(=[N+](C1)[O-])C3=CC=CC=C3",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "diazepam": {
+    "smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc12",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "prazepam": {
+    "smiles": "O=C1CN=C(c2ccccc2)c2cc(Cl)ccc2N1CC1CC1",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "midazolam": {
+    "smiles": "Cc1ncc2CN=C(c3ccccc3F)c3cc(Cl)ccc3-n12"
+  },
+  "clobazam": {
+    "smiles": "CN1C(=O)CC(=O)N(c2ccccc2)c2cc(Cl)ccc12",
+    "scaffoldSmiles": "O=C1CC(=O)Nc2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,5-Benzodiazépine",
+      "en": "1,5-Benzodiazepine"
+    }
+  },
+  "tofisopam": {
+    "smiles": "CCC1C(C)=NN=C(c2ccc(OC)c(OC)c2)c2cc(OC)c(OC)cc12"
+  },
+  "triazolam": {
+    "smiles": "Cc1nnc2CN=C(c3ccccc3Cl)c3cc(Cl)ccc3-n12"
+  },
+  "tetrazepam": {
+    "smiles": "CN1C(=O)CN=C(C2=CCCCC2)c2cc(Cl)ccc12",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "bromazepam": {
+    "smiles": "O=C1CN=C(c2ccccn2)c2cc(Br)ccc2N1",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "flurazepam": {
+    "smiles": "CCN(CC)CCN1C(=O)CN=C(c2ccccc2F)c2cc(Cl)ccc12",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "meprobamate": {
+    "smiles": "CCCC(C)(COC(N)=O)COC(N)=O"
+  },
+  "buspirone": {
+    "smiles": "O=C1CC2(CCCC2)CC(=O)N1CCCCN1CCN(CC1)c1ncccn1"
+  },
+  "captodiame": {
+    "smiles": "CCCCSc1ccc(cc1)C(c1ccccc1)SCCN(C)C"
+  },
+  "etifoxine": {
+    "smiles": "CCNC1=Nc2ccc(Cl)cc2C(C)(O1)c1ccccc1"
+  },
+  "chlorpromazine": {
+    "smiles": "CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc12",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "cyamemazine": {
+    "smiles": "CC(CN(C)C)CN1c2ccccc2Sc2ccc(cc12)C#N",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "levomepromazine": {
+    "smiles": "COc1ccc2Sc3ccccc3N(CC(C)CN(C)C)c2c1",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "metopimazine": {
+    "smiles": "CS(=O)(=O)c1ccc2Sc3ccccc3N(CCCN3CCC(CC3)C(N)=O)c2c1",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "periciazine": {
+    "smiles": "N#Cc1ccc2Sc3ccccc3N(CCCN3CCC(O)CC3)c2c1",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "pipotiazine": {
+    "smiles": "CN(C)S(=O)(=O)c1ccc2Sc3ccccc3N(CCCN3CCC(CCO)CC3)c2c1",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "perphenazine": {
+    "smiles": "OCCN1CCN(CCCN2c3ccccc3Sc3ccc(Cl)cc23)CC1",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "fluphenazine": {
+    "smiles": "OCCN1CCN(CCCN2c3ccccc3Sc3ccc(cc23)C(F)(F)F)CC1",
+    "scaffoldSmiles": "c1ccc2c(c1)Sc1ccccc1N2",
+    "scaffoldName": {
+      "fr": "Phénothiazine",
+      "en": "Phenothiazine"
+    }
+  },
+  "zuclopenthixol": {
+    "smiles": "OCCN1CCN(CCC=C2c3ccccc3Sc3ccc(Cl)cc23)CC1",
+    "scaffoldSmiles": "c1ccc2c(c1)Cc1ccccc1S2",
+    "scaffoldName": {
+      "fr": "Thioxanthène",
+      "en": "Thioxanthene"
+    }
+  },
+  "flupentixol": {
+    "smiles": "OCCN1CCN(CCC=C2c3ccccc3Sc3ccc(cc23)C(F)(F)F)CC1",
+    "scaffoldSmiles": "c1ccc2c(c1)Cc1ccccc1S2",
+    "scaffoldName": {
+      "fr": "Thioxanthène",
+      "en": "Thioxanthene"
+    }
+  },
+  "clozapine": {
+    "smiles": "CN1CCN(CC1)C1=Nc2cc(Cl)ccc2Nc2ccccc12"
+  },
+  "olanzapine": {
+    "smiles": "Cc1cc2C(=Nc3ccccc3Nc2s1)N1CCN(C)CC1"
+  },
+  "loxapine": {
+    "smiles": "CN1CCN(CC1)C1=Nc2ccccc2Oc2ccc(Cl)cc12"
+  },
+  "haloperidol": {
+    "smiles": "OC1(CCN(CCCC(=O)c2ccc(F)cc2)CC1)c1ccc(Cl)cc1",
+    "scaffoldSmiles": "O=C(CCCN1CCCCC1)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Butyrophénone",
+      "en": "Butyrophenone"
+    }
+  },
+  "droperidol": {
+    "smiles": "O=C(CCCN1CC=C(CC1)n1c(=O)[nH]c2ccccc12)c1ccc(F)cc1",
+    "scaffoldSmiles": "O=C(CCCN1CCCCC1)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Butyrophénone",
+      "en": "Butyrophenone"
+    }
+  },
+  "pimozide": {
+    "smiles": "O=c1[nH]c2ccccc2n1C1CCN(CCCC(c2ccc(F)cc2)c2ccc(F)cc2)CC1"
+  },
+  "domperidone": {
+    "smiles": "O=c1[nH]c2ccccc2n1CCCN1CCC(CC1)n1c(=O)[nH]c2cc(Cl)ccc12"
+  },
+  "risperidone": {
+    "smiles": "Cc1nc2CCCCn2c(=O)c1CCN1CCC(CC1)c1noc2cc(F)ccc12"
+  },
+  "aripiprazole": {
+    "smiles": "Clc1cccc(N2CCN(CCCCOc3ccc4CCC(=O)Nc4c3)CC2)c1Cl"
+  },
+  "procainamide": {
+    "smiles": "CCN(CC)CCNC(=O)c1ccc(N)cc1",
+    "scaffoldSmiles": "NC(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Benzamide",
+      "en": "Benzamide"
+    }
+  },
+  "metoclopramide": {
+    "smiles": "CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC",
+    "scaffoldSmiles": "NC(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Benzamide",
+      "en": "Benzamide"
+    }
+  },
+  "sulpiride": {
+    "smiles": "CCN1CCCC1CNC(=O)c1cc(ccc1OC)S(N)(=O)=O",
+    "scaffoldSmiles": "NC(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Benzamide",
+      "en": "Benzamide"
+    }
+  },
+  "amisulpride": {
+    "smiles": "CCN1CCCC1CNC(=O)c1cc(c(N)cc1OC)S(=O)(=O)CC",
+    "scaffoldSmiles": "NC(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Benzamide",
+      "en": "Benzamide"
+    }
+  },
+  "tiapride": {
+    "smiles": "CCN(CC)CCNC(=O)c1cc(ccc1OC)S(C)(=O)=O",
+    "scaffoldSmiles": "NC(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Benzamide",
+      "en": "Benzamide"
+    }
+  },
+  "sultopride": {
+    "smiles": "CCN1CCCC1CNC(=O)c1cc(ccc1OC)S(=O)(=O)CC",
+    "scaffoldSmiles": "NC(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Benzamide",
+      "en": "Benzamide"
+    }
+  },
+  "imipramine": {
+    "smiles": "CN(C)CCCN1c2ccccc2CCc2ccccc12",
+    "scaffoldSmiles": "C1Cc2ccccc2Nc2ccccc12",
+    "scaffoldName": {
+      "fr": "Dibenzazépine (iminodibenzyle)",
+      "en": "Dibenzazepine (iminodibenzyl)"
+    }
+  },
+  "clomipramine": {
+    "smiles": "CN(C)CCCN1c2ccccc2CCc2ccc(Cl)cc12",
+    "scaffoldSmiles": "C1Cc2ccccc2Nc2ccccc12",
+    "scaffoldName": {
+      "fr": "Dibenzazépine (iminodibenzyle)",
+      "en": "Dibenzazepine (iminodibenzyl)"
+    }
+  },
+  "desipramine": {
+    "smiles": "CNCCCN1c2ccccc2CCc2ccccc12",
+    "scaffoldSmiles": "C1Cc2ccccc2Nc2ccccc12",
+    "scaffoldName": {
+      "fr": "Dibenzazépine (iminodibenzyle)",
+      "en": "Dibenzazepine (iminodibenzyl)"
+    }
+  },
+  "trimipramine": {
+    "smiles": "CC(CN(C)C)CN1c2ccccc2CCc2ccccc12",
+    "scaffoldSmiles": "C1Cc2ccccc2Nc2ccccc12",
+    "scaffoldName": {
+      "fr": "Dibenzazépine (iminodibenzyle)",
+      "en": "Dibenzazepine (iminodibenzyl)"
+    }
+  },
+  "amitriptyline": {
+    "smiles": "CN(C)CCC=C1c2ccccc2CCc2ccccc12",
+    "scaffoldSmiles": "C1Cc2ccccc2Cc2ccccc12",
+    "scaffoldName": {
+      "fr": "Dibenzocycloheptène",
+      "en": "Dibenzocycloheptene"
+    }
+  },
+  "nortriptyline": {
+    "smiles": "CNCCC=C1c2ccccc2CCc2ccccc12",
+    "scaffoldSmiles": "C1Cc2ccccc2Cc2ccccc12",
+    "scaffoldName": {
+      "fr": "Dibenzocycloheptène",
+      "en": "Dibenzocycloheptene"
+    }
+  },
+  "iproniazide": {
+    "smiles": "CC(C)NNC(=O)c1ccncc1"
+  },
+  "moclobemide": {
+    "smiles": "Clc1ccc(cc1)C(=O)NCCN1CCOCC1"
+  },
+  "fluoxetine": {
+    "smiles": "CNCCC(Oc1ccc(cc1)C(F)(F)F)c1ccccc1"
+  },
+  "citalopram": {
+    "smiles": "CN(C)CCCC1(OCc2cc(ccc12)C#N)c1ccc(F)cc1"
+  },
+  "escitalopram": {
+    "smiles": "CN(C)CCCC1(OCc2cc(ccc12)C#N)c1ccc(F)cc1"
+  },
+  "paroxetine": {
+    "smiles": "Fc1ccc(cc1)C1CCNCC1COc1ccc2OCOc2c1"
+  },
+  "sertraline": {
+    "smiles": "CNC1CCC(c2ccc(Cl)c(Cl)c2)c2ccccc12"
+  },
+  "venlafaxine": {
+    "smiles": "COc1ccc(cc1)C(CN(C)C)C1(O)CCCCC1"
+  },
+  "miansérine": {
+    "smiles": "CN1CCN2C(C1)c1ccccc1Cc1ccccc21"
+  },
+  "mirtazapine": {
+    "smiles": "CN1CCN2C(C1)c1ccccc1Cc1cccnc21"
+  },
+  "phenobarbital": {
+    "smiles": "CCC1(C(=O)NC(=O)NC1=O)c1ccccc1",
+    "scaffoldSmiles": "O=C1CC(=O)NC(=O)N1",
+    "scaffoldName": {
+      "fr": "Acide barbiturique",
+      "en": "Barbituric acid"
+    }
+  },
+  "primidone": {
+    "smiles": "CCC1(C(=O)NCNC1=O)c1ccccc1"
+  },
+  "phenytoine": {
+    "smiles": "O=C1NC(=O)C(N1)(c1ccccc1)c1ccccc1",
+    "scaffoldSmiles": "O=C1CNC(=O)N1",
+    "scaffoldName": {
+      "fr": "Hydantoïne",
+      "en": "Hydantoin"
+    }
+  },
+  "fosphenytoine": {
+    "smiles": "O=C1N(COP(O)(O)=O)C(=O)C(N1)(c1ccccc1)c1ccccc1",
+    "scaffoldSmiles": "O=C1CNC(=O)N1",
+    "scaffoldName": {
+      "fr": "Hydantoïne",
+      "en": "Hydantoin"
+    }
+  },
+  "trimethadione": {
+    "smiles": "CN1C(=O)OC(C)(C)C1=O"
+  },
+  "ethosuximide": {
+    "smiles": "CCC1(C)CC(=O)NC1=O"
+  },
+  "carbamazepine": {
+    "smiles": "NC(=O)N1c2ccccc2C=Cc2ccccc12"
+  },
+  "clonazepam": {
+    "smiles": "O=C1CN=C(c2ccccc2Cl)c2cc(ccc2N1)[N+]([O-])=O",
+    "scaffoldSmiles": "O=C1CN=C(c2ccccc2)c2ccccc2N1",
+    "scaffoldName": {
+      "fr": "1,4-Benzodiazépine",
+      "en": "1,4-Benzodiazepine"
+    }
+  },
+  "acide-valproique": {
+    "smiles": "CCCC(CCC)C(O)=O"
+  },
+  "felbamate": {
+    "smiles": "NC(=O)OCC(COC(N)=O)c1ccccc1"
+  },
+  "gabapentine": {
+    "smiles": "NCC1(CC(O)=O)CCCCC1"
+  },
+  "pregabaline": {
+    "smiles": "CC(C)CC(CN)CC(O)=O"
+  },
+  "vigabatrine": {
+    "smiles": "C=CC(N)CCC(O)=O"
+  },
+  "lamotrigine": {
+    "smiles": "Nc1nnc(c(N)n1)-c1cccc(Cl)c1Cl"
+  },
+  "chlormethine": {
+    "smiles": "CN(CCCl)CCCl",
+    "scaffoldSmiles": "ClCCNCCCl",
+    "scaffoldName": {
+      "fr": "Moutarde azotée",
+      "en": "Nitrogen mustard"
+    }
+  },
+  "chlorambucil": {
+    "smiles": "OC(=O)CCCc1ccc(cc1)N(CCCl)CCCl",
+    "scaffoldSmiles": "ClCCNCCCl",
+    "scaffoldName": {
+      "fr": "Moutarde azotée",
+      "en": "Nitrogen mustard"
+    }
+  },
+  "melphalan": {
+    "smiles": "NC(Cc1ccc(cc1)N(CCCl)CCCl)C(=O)O",
+    "scaffoldSmiles": "ClCCNCCCl",
+    "scaffoldName": {
+      "fr": "Moutarde azotée",
+      "en": "Nitrogen mustard"
+    }
+  },
+  "estramustine": {
+    "smiles": "CC12CCC3c4ccc(OC(=O)N(CCCl)CCCl)cc4CCC3C1CCC2O",
+    "scaffoldSmiles": "ClCCNCCCl",
+    "scaffoldName": {
+      "fr": "Moutarde azotée",
+      "en": "Nitrogen mustard"
+    }
+  },
+  "thiotepa": {
+    "smiles": "S=P(N1CC1)(N1CC1)N1CC1"
+  },
+  "diaziquone": {
+    "smiles": "CCOC(=O)NC1=C(N2CC2)C(=O)C(NC(=O)OCC)=C(N2CC2)C1=O"
+  },
+  "altretamine": {
+    "smiles": "CN(C)c1nc(nc(n1)N(C)C)N(C)C"
+  },
+  "cyclophosphamide": {
+    "smiles": "ClCCN(CCCl)P1(=O)NCCCO1"
+  },
+  "ifosfamide": {
+    "smiles": "ClCCNP1(=O)OCCCN1CCCl"
+  },
+  "cisplatine": {
+    "smiles": "N[Pt](N)(Cl)Cl"
+  },
+  "carboplatine": {
+    "smiles": "N[Pt]1(N)OC(=O)C2(CCC2)C(=O)O1"
+  },
+  "oxaliplatine": {
+    "smiles": "C1CCC2C(C1)N[Pt]3(N2)OC(=O)C(=O)O3"
+  },
+  "mitomycine-c": {
+    "smiles": "CC1=C(C(=O)C2=C(C1=O)N3CC4C(C3(C2COC(=O)N)OC)N4)N"
+  },
+  "busulfan": {
+    "smiles": "CS(=O)(=O)OCCCCOS(C)(=O)=O"
+  },
+  "treosulfan": {
+    "smiles": "CS(=O)(=O)OCC(O)C(O)COS(C)(=O)=O"
+  },
+  "carmustine": {
+    "smiles": "ClCCNC(=O)N(CCCl)N=O"
+  },
+  "streptozocine": {
+    "smiles": "CN(N=O)C(=O)NC1C(O)OC(CO)C(O)C1O"
+  },
+  "dacarbazine": {
+    "smiles": "CN(C)N=Nc1[nH]cnc1C(N)=O"
+  },
+  "temozolomide": {
+    "smiles": "CN1C(=O)N2C=NC(=C2N=N1)C(=O)N"
+  },
+  "procarbazine": {
+    "smiles": "CNNCc1ccc(cc1)C(=O)NC(C)C"
+  },
+  "fluorouracile": {
+    "smiles": "Fc1c[nH]c(=O)[nH]c1=O"
+  },
+  "capecitabine": {
+    "smiles": "CCCCCOC(=O)Nc1nc(=O)n(cc1F)C1OC(C)C(O)C1O",
+    "scaffoldSmiles": "Nc1ccn(C2OCCC2)c(=O)n1",
+    "scaffoldName": {
+      "fr": "Nucléoside de la cytosine",
+      "en": "Cytosine nucleoside"
+    }
+  },
+  "cytarabine": {
+    "smiles": "Nc1ccn(C2OC(CO)C(O)C2O)c(=O)n1",
+    "scaffoldSmiles": "Nc1ccn(C2OCCC2)c(=O)n1",
+    "scaffoldName": {
+      "fr": "Nucléoside de la cytosine",
+      "en": "Cytosine nucleoside"
+    }
+  },
+  "gemcitabine": {
+    "smiles": "Nc1ccn(C2OC(CO)C(O)C2(F)F)c(=O)n1",
+    "scaffoldSmiles": "Nc1ccn(C2OCCC2)c(=O)n1",
+    "scaffoldName": {
+      "fr": "Nucléoside de la cytosine",
+      "en": "Cytosine nucleoside"
+    }
+  },
+  "mercaptopurine": {
+    "smiles": "Sc1ncnc2[nH]cnc12",
+    "scaffoldSmiles": "c1ncc2nc[nH]c2n1",
+    "scaffoldName": {
+      "fr": "Purine",
+      "en": "Purine"
+    }
+  },
+  "thioguanine": {
+    "smiles": "Nc1nc(S)c2[nH]cnc2n1",
+    "scaffoldSmiles": "c1ncc2nc[nH]c2n1",
+    "scaffoldName": {
+      "fr": "Purine",
+      "en": "Purine"
+    }
+  },
+  "fludarabine": {
+    "smiles": "Nc1nc(F)nc2n(cnc12)C1OC(CO)C(O)C1O",
+    "scaffoldSmiles": "c1ncc2nc[nH]c2n1",
+    "scaffoldName": {
+      "fr": "Purine",
+      "en": "Purine"
+    }
+  },
+  "cladribine": {
+    "smiles": "Nc1nc(Cl)nc2n(cnc12)C1CC(O)C(CO)O1",
+    "scaffoldSmiles": "c1ncc2nc[nH]c2n1",
+    "scaffoldName": {
+      "fr": "Purine",
+      "en": "Purine"
+    }
+  },
+  "pentostatine": {
+    "smiles": "C1C(C(OC1N2C=NC3=C2N=CNCC3O)CO)O"
+  },
+  "vidarabine": {
+    "smiles": "Nc1ncnc2n(cnc12)C1OC(CO)C(O)C1O",
+    "scaffoldSmiles": "c1ncc2nc[nH]c2n1",
+    "scaffoldName": {
+      "fr": "Purine",
+      "en": "Purine"
+    }
+  },
+  "hydroxycarbamide": {
+    "smiles": "NC(=O)NO"
+  },
+  "methotrexate": {
+    "smiles": "CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(cc1)C(=O)NC(CCC(O)=O)C(O)=O"
+  },
+  "raltitrexed": {
+    "smiles": "Cc1nc2ccc(CN(C)c3ccc(s3)C(=O)NC(CCC(O)=O)C(O)=O)cc2c(=O)[nH]1"
+  },
+  "daunorubicine": {
+    "smiles": "CC1OC(CC(N)C1O)OC1CC(O)(CC2=C1C(O)=C1C(=O)c3c(OC)cccc3C(=O)C1=C2O)C(C)=O",
+    "scaffoldSmiles": "O=C1c2ccccc2C(=O)c2cc3CCCCc3cc21",
+    "scaffoldName": {
+      "fr": "Génine tétracyclique (anthracycline)",
+      "en": "Tetracyclic aglycone (anthracycline)"
+    }
+  },
+  "doxorubicine": {
+    "smiles": "CC1OC(CC(N)C1O)OC1CC(O)(CC2=C1C(O)=C1C(=O)c3c(OC)cccc3C(=O)C1=C2O)C(=O)CO",
+    "scaffoldSmiles": "O=C1c2ccccc2C(=O)c2cc3CCCCc3cc21",
+    "scaffoldName": {
+      "fr": "Génine tétracyclique (anthracycline)",
+      "en": "Tetracyclic aglycone (anthracycline)"
+    }
+  },
+  "epirubicine": {
+    "smiles": "CC1OC(CC(N)C1O)OC1CC(O)(CC2=C1C(O)=C1C(=O)c3c(OC)cccc3C(=O)C1=C2O)C(=O)CO",
+    "scaffoldSmiles": "O=C1c2ccccc2C(=O)c2cc3CCCCc3cc21",
+    "scaffoldName": {
+      "fr": "Génine tétracyclique (anthracycline)",
+      "en": "Tetracyclic aglycone (anthracycline)"
+    }
+  },
+  "idarubicine": {
+    "smiles": "CC1OC(CC(N)C1O)OC1CC(O)(CC2=C1C(O)=C1C(=O)c3ccccc3C(=O)C1=C2O)C(C)=O",
+    "scaffoldSmiles": "O=C1c2ccccc2C(=O)c2cc3CCCCc3cc21",
+    "scaffoldName": {
+      "fr": "Génine tétracyclique (anthracycline)",
+      "en": "Tetracyclic aglycone (anthracycline)"
+    }
+  },
+  "aclarubicine": {
+    "smiles": "CCC1(O)CC(OC2CC(C(C(C)O2)OC2CC(O)C(C(C)O2)OC2CCC(=O)C(C)O2)N(C)C)c2c(C1C(=O)OC)cc1C(=O)c3c(O)cccc3C(=O)c1c2O",
+    "scaffoldSmiles": "O=C1c2ccccc2C(=O)c2cc3CCCCc3cc21",
+    "scaffoldName": {
+      "fr": "Génine tétracyclique (anthracycline)",
+      "en": "Tetracyclic aglycone (anthracycline)"
+    }
+  },
+  "mitoxantrone": {
+    "smiles": "OCCNCCNc1ccc(NCCNCCO)c2C(=O)c3c(O)ccc(O)c3C(=O)c12",
+    "scaffoldSmiles": "O=C1c2ccccc2C(=O)c2ccccc12",
+    "scaffoldName": {
+      "fr": "Anthraquinone",
+      "en": "Anthraquinone"
+    }
+  },
+  "bisantrene": {
+    "smiles": "C1CN=C(N1)NN=Cc1c2ccccc2c(C=NNC2=NCCN2)c2ccccc12"
+  },
+  "propylthiouracile": {
+    "smiles": "CCCc1cc(=O)[nH]c(=S)[nH]1"
+  },
+  "methimazole": {
+    "smiles": "CN1C=CNC1=S"
+  },
+  "carbimazole": {
+    "smiles": "CCOC(=O)N1C=CN(C)C1=S"
+  },
+  "perchlorate": {
+    "smiles": "[O-]Cl(=O)(=O)=O"
+  },
+  "losartan": {
+    "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldSmiles": "c1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldName": {
+      "fr": "Biphényl-tétrazole",
+      "en": "Biphenyl-tetrazole"
+    }
+  },
+  "valsartan": {
+    "smiles": "CCCCC(=O)N(Cc1ccc(cc1)-c1ccccc1-c1nnn[nH]1)C(C(C)C)C(=O)O",
+    "scaffoldSmiles": "c1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldName": {
+      "fr": "Biphényl-tétrazole",
+      "en": "Biphenyl-tetrazole"
+    }
+  },
+  "irbesartan": {
+    "smiles": "CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldSmiles": "c1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldName": {
+      "fr": "Biphényl-tétrazole",
+      "en": "Biphenyl-tetrazole"
+    }
+  },
+  "telmisartan": {
+    "smiles": "CCCc1nc2c(C)cc(cc2n1Cc1ccc(cc1)-c1ccccc1C(O)=O)-c1nc2ccccc2n1C"
+  },
+  "candesartan": {
+    "smiles": "CCOc1nc2cccc(C(O)=O)c2n1Cc1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldSmiles": "c1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldName": {
+      "fr": "Biphényl-tétrazole",
+      "en": "Biphenyl-tetrazole"
+    }
+  },
+  "olmesartan": {
+    "smiles": "CCCc1nc(c(n1Cc1ccc(cc1)-c1ccccc1-c1nnn[nH]1)C(O)=O)C(C)(C)O",
+    "scaffoldSmiles": "c1ccc(cc1)-c1ccccc1-c1nnn[nH]1",
+    "scaffoldName": {
+      "fr": "Biphényl-tétrazole",
+      "en": "Biphenyl-tetrazole"
+    }
+  },
+  "trinitrine": {
+    "smiles": "[O-][N+](=O)OCC(CO[N+]([O-])=O)O[N+]([O-])=O"
+  },
+  "dinitrate-isosorbide": {
+    "smiles": "[O-][N+](=O)OC1COC2C1OCC2O[N+]([O-])=O"
+  },
+  "mononitrate-isosorbide": {
+    "smiles": "OC1COC2C1OCC2O[N+]([O-])=O"
+  },
+  "tetranitrate-pentaerythrityle": {
+    "smiles": "[O-][N+](=O)OCC(CO[N+]([O-])=O)(CO[N+]([O-])=O)CO[N+]([O-])=O"
+  },
+  "nicorandil": {
+    "smiles": "[O-][N+](=O)OCCNC(=O)c1cccnc1"
+  },
+  "molsidomine": {
+    "smiles": "CCOC(=O)[N-]C1=C[N+](=NO1)N1CCOCC1"
+  },
+  "linsidomine": {
+    "smiles": "[NH-]C1=C[N+](=NO1)N1CCOCC1"
+  },
+  "trimetazidine": {
+    "smiles": "COc1ccc(CN2CCNCC2)c(OC)c1OC"
+  },
+  "acetazolamide": {
+    "smiles": "CC(=O)Nc1nnc(s1)S(N)(=O)=O"
+  },
+  "methazolamide": {
+    "smiles": "CC(=O)N=C1N(N=C(S1)S(=O)(=O)N)C"
+  },
+  "chloraminophenamide": {
+    "smiles": "NS(=O)(=O)c1cc(S(N)(=O)=O)c(N)cc1Cl"
+  },
+  "chlorothiazide": {
+    "smiles": "NS(=O)(=O)c1cc2c(cc1Cl)N=CNS2(=O)=O",
+    "scaffoldSmiles": "O=S1(=O)NCNc2ccccc12",
+    "scaffoldName": {
+      "fr": "Benzothiadiazine-dioxyde (thiazide)",
+      "en": "Benzothiadiazine dioxide (thiazide)"
+    }
+  },
+  "hydrochlorothiazide": {
+    "smiles": "NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O",
+    "scaffoldSmiles": "O=S1(=O)NCNc2ccccc12",
+    "scaffoldName": {
+      "fr": "Benzothiadiazine-dioxyde (thiazide)",
+      "en": "Benzothiadiazine dioxide (thiazide)"
+    }
+  },
+  "hydroflumethiazide": {
+    "smiles": "NS(=O)(=O)c1cc2c(cc1C(F)(F)F)NCNS2(=O)=O",
+    "scaffoldSmiles": "O=S1(=O)NCNc2ccccc12",
+    "scaffoldName": {
+      "fr": "Benzothiadiazine-dioxyde (thiazide)",
+      "en": "Benzothiadiazine dioxide (thiazide)"
+    }
+  },
+  "metolazone": {
+    "smiles": "Cc1ccccc1N1C(C)Nc2cc(Cl)c(cc2C1=O)S(N)(=O)=O"
+  },
+  "furosemide": {
+    "smiles": "NS(=O)(=O)c1cc(C(O)=O)c(NCc2ccco2)cc1Cl"
+  },
+  "azosemide": {
+    "smiles": "NS(=O)(=O)c1cc(-c2nnn[nH]2)c(NCc2cccs2)cc1Cl"
+  },
+  "acide-etacrynique": {
+    "smiles": "CCC(=C)C(=O)c1ccc(OCC(O)=O)c(Cl)c1Cl"
+  },
+  "spironolactone": {
+    "smiles": "CC12CCC(=O)C=C1CC(SC(C)=O)C1C2CCC2(C)C1CCC21CCC(=O)O1",
+    "scaffoldSmiles": "C1CCC2C(C1)CCC1C2CCC2CCCC12",
+    "scaffoldName": {
+      "fr": "Stéroïde (noyau gonane)",
+      "en": "Steroid (gonane core)"
+    }
+  },
+  "triamterene": {
+    "smiles": "Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1"
+  },
+  "nifedipine": {
+    "smiles": "COC(=O)C1=C(C)NC(C)=C(C1c1ccccc1[N+]([O-])=O)C(=O)OC",
+    "scaffoldSmiles": "C1(c2ccccc2)C=CNC=C1",
+    "scaffoldName": {
+      "fr": "1,4-Dihydropyridine",
+      "en": "1,4-Dihydropyridine"
+    }
+  },
+  "amlodipine": {
+    "smiles": "CCOC(=O)C1=C(COCCN)NC(C)=C(C1c1ccccc1Cl)C(=O)OC",
+    "scaffoldSmiles": "C1(c2ccccc2)C=CNC=C1",
+    "scaffoldName": {
+      "fr": "1,4-Dihydropyridine",
+      "en": "1,4-Dihydropyridine"
+    }
+  },
+  "felodipine": {
+    "smiles": "CCOC(=O)C1=C(C)NC(C)=C(C1c1cccc(Cl)c1Cl)C(=O)OC",
+    "scaffoldSmiles": "C1(c2ccccc2)C=CNC=C1",
+    "scaffoldName": {
+      "fr": "1,4-Dihydropyridine",
+      "en": "1,4-Dihydropyridine"
+    }
+  },
+  "isradipine": {
+    "smiles": "COC(=O)C1=C(C)NC(C)=C(C1c1cccc2nonc12)C(=O)OC(C)C",
+    "scaffoldSmiles": "C1(c2ccccc2)C=CNC=C1",
+    "scaffoldName": {
+      "fr": "1,4-Dihydropyridine",
+      "en": "1,4-Dihydropyridine"
+    }
+  },
+  "verapamil": {
+    "smiles": "COc1ccc(CCN(C)CCCC(C#N)(C(C)C)c2ccc(OC)c(OC)c2)cc1OC"
+  },
+  "diltiazem": {
+    "smiles": "COc1ccc(cc1)C1Sc2ccccc2N(CCN(C)C)C(=O)C1OC(C)=O"
+  },
+  "captopril": {
+    "smiles": "CC(CS)C(=O)N1CCCC1C(O)=O",
+    "scaffoldSmiles": "OC(=O)C1CCCN1",
+    "scaffoldName": {
+      "fr": "Proline",
+      "en": "Proline"
+    }
+  },
+  "enalapril": {
+    "smiles": "CCOC(=O)C(CCc1ccccc1)NC(C)C(=O)N1CCCC1C(O)=O",
+    "scaffoldSmiles": "OC(=O)C1CCCN1",
+    "scaffoldName": {
+      "fr": "Proline",
+      "en": "Proline"
+    }
+  },
+  "enalaprilate": {
+    "smiles": "OC(=O)C(CCc1ccccc1)NC(C)C(=O)N1CCCC1C(O)=O",
+    "scaffoldSmiles": "OC(=O)C1CCCN1",
+    "scaffoldName": {
+      "fr": "Proline",
+      "en": "Proline"
+    }
+  },
+  "lisinopril": {
+    "smiles": "NCCCCC(NC(CCc1ccccc1)C(O)=O)C(=O)N1CCCC1C(O)=O",
+    "scaffoldSmiles": "OC(=O)C1CCCN1",
+    "scaffoldName": {
+      "fr": "Proline",
+      "en": "Proline"
+    }
+  },
+  "cilazapril": {
+    "smiles": "CCOC(=O)C(CCc1ccccc1)NC1CCCN2CCCC(N2C1=O)C(O)=O"
+  },
+  "propranolol": {
+    "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "atenolol": {
+    "smiles": "CC(C)NCC(O)COc1ccc(CC(N)=O)cc1",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "metoprolol": {
+    "smiles": "COCCc1ccc(OCC(O)CNC(C)C)cc1",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "acebutolol": {
+    "smiles": "CCCC(=O)Nc1ccc(OCC(O)CNC(C)C)c(c1)C(C)=O",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "betaxolol": {
+    "smiles": "CC(C)NCC(O)COc1ccc(CCOCC2CC2)cc1",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "esmolol": {
+    "smiles": "COC(=O)CCc1ccc(OCC(O)CNC(C)C)cc1",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "practolol": {
+    "smiles": "CC(C)NCC(O)COc1ccc(NC(C)=O)cc1",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "pronethalol": {
+    "smiles": "CC(C)NCC(O)c1ccc2ccccc2c1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "labetalol": {
+    "smiles": "CC(CCc1ccccc1)NCC(O)c1ccc(O)c(c1)C(N)=O",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "sotalol": {
+    "smiles": "CC(C)NCC(O)c1ccc(NS(C)(=O)=O)cc1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "carvedilol": {
+    "smiles": "COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "nadolol": {
+    "smiles": "CC(C)(C)NCC(O)COc1cccc2CC(O)C(O)Cc12",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "isoprenaline": {
+    "smiles": "CC(C)NCC(O)c1ccc(O)c(O)c1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "dichloroisoprenaline": {
+    "smiles": "CC(C)NCC(O)c1ccc(Cl)c(Cl)c1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "xamoterol": {
+    "smiles": "OC(COc1ccc(O)cc1)CNCCNC(=O)N1CCOCC1",
+    "scaffoldSmiles": "CNCC(O)COc1ccccc1",
+    "scaffoldName": {
+      "fr": "Aryloxypropanolamine",
+      "en": "Aryloxypropanolamine"
+    }
+  },
+  "methyldopa": {
+    "smiles": "CC(N)(Cc1ccc(O)c(O)c1)C(O)=O"
+  },
+  "clonidine": {
+    "smiles": "Clc1cccc(Cl)c1N=C1NCCN1",
+    "scaffoldSmiles": "C1CN=CN1",
+    "scaffoldName": {
+      "fr": "Imidazoline",
+      "en": "Imidazoline"
+    }
+  },
+  "rilmenidine": {
+    "smiles": "C1COC(=N1)NC(C1CC1)C1CC1"
+  },
+  "guanabenz": {
+    "smiles": "NC(N)=NN=Cc1c(Cl)cccc1Cl"
+  },
+  "guanfacine": {
+    "smiles": "NC(N)=NC(=O)Cc1c(Cl)cccc1Cl"
+  },
+  "naphazoline": {
+    "smiles": "C1CN=C(N1)Cc1cccc2ccccc12",
+    "scaffoldSmiles": "C1CN=CN1",
+    "scaffoldName": {
+      "fr": "Imidazoline",
+      "en": "Imidazoline"
+    }
+  },
+  "tolazoline": {
+    "smiles": "C1CN=C(N1)Cc1ccccc1",
+    "scaffoldSmiles": "C1CN=CN1",
+    "scaffoldName": {
+      "fr": "Imidazoline",
+      "en": "Imidazoline"
+    }
+  },
+  "apraclonidine": {
+    "smiles": "Nc1cc(Cl)cc(Cl)c1N=C1NCCN1",
+    "scaffoldSmiles": "C1CN=CN1",
+    "scaffoldName": {
+      "fr": "Imidazoline",
+      "en": "Imidazoline"
+    }
+  },
+  "reserpine": {
+    "smiles": "COC1C(CC2CN3CCC4=C(C3CC2C1C(=O)OC)NC5=C4C=CC(=C5)OC)OC(=O)C6=CC(=C(C(=C6)OC)OC)OC"
+  },
+  "phentolamine": {
+    "smiles": "Cc1ccc(cc1)N(CC1=NCCN1)c1cccc(O)c1",
+    "scaffoldSmiles": "C1CN=CN1",
+    "scaffoldName": {
+      "fr": "Imidazoline",
+      "en": "Imidazoline"
+    }
+  },
+  "carbutamide": {
+    "smiles": "CCCCNC(=O)NS(=O)(=O)c1ccc(N)cc1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "tolbutamide": {
+    "smiles": "CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "chlorpropamide": {
+    "smiles": "CCCNC(=O)NS(=O)(=O)c1ccc(Cl)cc1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "acetohexamide": {
+    "smiles": "CC(=O)c1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "glibenclamide": {
+    "smiles": "COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "gliclazide": {
+    "smiles": "Cc1ccc(cc1)S(=O)(=O)NC(=O)NN1CC2CCCC2C1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "glimepiride": {
+    "smiles": "CCC1=C(C)CN(C1=O)C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCC(C)CC1",
+    "scaffoldSmiles": "NC(=O)NS(=O)(=O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Sulfonylurée",
+      "en": "Sulfonylurea"
+    }
+  },
+  "meglitinide": {
+    "smiles": "COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)C(O)=O"
+  },
+  "repaglinide": {
+    "smiles": "CCOc1cc(CC(=O)NC(CC(C)C)c2ccccc2N2CCCCC2)ccc1C(O)=O"
+  },
+  "nateglinide": {
+    "smiles": "CC(C)C1CCC(CC1)C(=O)NC(Cc1ccccc1)C(O)=O"
+  },
+  "metformine": {
+    "smiles": "CN(C)C(=N)NC(N)=N",
+    "scaffoldSmiles": "NC(=N)NC(N)=N",
+    "scaffoldName": {
+      "fr": "Biguanide",
+      "en": "Biguanide"
+    }
+  },
+  "phenformine": {
+    "smiles": "NC(=N)NC(=N)NCCc1ccccc1",
+    "scaffoldSmiles": "NC(=N)NC(N)=N",
+    "scaffoldName": {
+      "fr": "Biguanide",
+      "en": "Biguanide"
+    }
+  },
+  "buformine": {
+    "smiles": "CCCCNC(=N)NC(N)=N",
+    "scaffoldSmiles": "NC(=N)NC(N)=N",
+    "scaffoldName": {
+      "fr": "Biguanide",
+      "en": "Biguanide"
+    }
+  },
+  "galegine": {
+    "smiles": "CC(C)=CCNC(N)=N"
+  },
+  "acarbose": {
+    "smiles": "CC1C(C(C(C(O1)OC2C(OC(C(C2O)O)OC3C(OC(C(C3O)O)O)CO)CO)O)O)NC4C=C(C(C(C4O)O)O)CO"
+  },
+  "miglitol": {
+    "smiles": "OCCN1CC(O)C(O)C(O)C1CO"
+  },
+  "sitagliptine": {
+    "smiles": "NC(CC(=O)N1CCn2c(C1)nnc2C(F)(F)F)Cc1cc(F)c(F)cc1F"
+  },
+  "vildagliptine": {
+    "smiles": "N#CC1CCCN1C(=O)CNC12CC3CC(C1)CC(O)(C3)C2"
+  },
+  "saxagliptine": {
+    "smiles": "NC(C(=O)N1C2CC2CC1C#N)C12CC3CC(C1)CC(O)(C3)C2"
+  },
+  "alogliptine": {
+    "smiles": "CN1C(=O)C=C(N2CCCC(N)C2)N(Cc2ccccc2C#N)C1=O"
+  },
+  "phlorizine": {
+    "smiles": "O=C(CCc1ccc(O)cc1)c1c(O)cc(O)cc1OC1OC(CO)C(O)C(O)C1O"
+  },
+  "canagliflozine": {
+    "smiles": "Cc1ccc(cc1Cc1ccc(s1)-c1ccc(F)cc1)C1OC(CO)C(O)C(O)C1O",
+    "scaffoldSmiles": "OCC1OC(c2ccccc2)C(O)C(O)C1O",
+    "scaffoldName": {
+      "fr": "Aryl-C-glucoside",
+      "en": "Aryl C-glucoside"
+    }
+  },
+  "dapagliflozine": {
+    "smiles": "CCOc1ccc(Cc2cc(ccc2Cl)C2OC(CO)C(O)C(O)C2O)cc1",
+    "scaffoldSmiles": "OCC1OC(c2ccccc2)C(O)C(O)C1O",
+    "scaffoldName": {
+      "fr": "Aryl-C-glucoside",
+      "en": "Aryl C-glucoside"
+    }
+  },
+  "empagliflozine": {
+    "smiles": "OCC1OC(C(O)C(O)C1O)c1ccc(Cl)c(Cc2ccc(OC3CCOC3)cc2)c1",
+    "scaffoldSmiles": "OCC1OC(c2ccccc2)C(O)C(O)C1O",
+    "scaffoldName": {
+      "fr": "Aryl-C-glucoside",
+      "en": "Aryl C-glucoside"
+    }
+  },
+  "ertugliflozine": {
+    "smiles": "CCOC1=CC=C(C=C1)CC2=C(C=CC(=C2)C34C(C(C(C(O3)(CO4)CO)O)O)O)Cl"
+  },
+  "pioglitazone": {
+    "smiles": "CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1",
+    "scaffoldSmiles": "O=C1NC(=O)SC1",
+    "scaffoldName": {
+      "fr": "Thiazolidinedione",
+      "en": "Thiazolidinedione"
+    }
+  },
+  "troglitazone": {
+    "smiles": "Cc1c(C)c2OC(C)(COc3ccc(CC4SC(=O)NC4=O)cc3)CCc2c(C)c1O",
+    "scaffoldSmiles": "O=C1NC(=O)SC1",
+    "scaffoldName": {
+      "fr": "Thiazolidinedione",
+      "en": "Thiazolidinedione"
+    }
+  },
+  "bromocriptine": {
+    "smiles": "CC(C)CC1C(=O)N2CCCC2C3(N1C(=O)C(O3)(C(C)C)NC(=O)C4CN(C5CC6=C(NC7=CC=CC(=C67)C5=C4)Br)C)O"
+  },
+  "salbutamol": {
+    "smiles": "CC(C)(C)NCC(O)c1ccc(O)c(CO)c1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "formoterol": {
+    "smiles": "COc1ccc(CC(C)NCC(O)c2ccc(O)c(NC=O)c2)cc1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "salmeterol": {
+    "smiles": "OCc1cc(ccc1O)C(O)CNCCCCCCOCCCCc1ccccc1",
+    "scaffoldSmiles": "CNCC(O)c1ccccc1",
+    "scaffoldName": {
+      "fr": "Phényléthanolamine",
+      "en": "Phenylethanolamine"
+    }
+  },
+  "tiotropium": {
+    "smiles": "C[N+]1(C2CC(CC1C3C2O3)OC(=O)C(C4=CC=CS4)(C5=CC=CS5)O)C",
+    "scaffoldSmiles": "CN1C2CCC1CCC2",
+    "scaffoldName": {
+      "fr": "Tropane",
+      "en": "Tropane"
+    }
+  },
+  "ipratropium": {
+    "smiles": "CC(C)[N+]1(C)C2CCC1CC(C2)OC(=O)C(CO)c1ccccc1",
+    "scaffoldSmiles": "CN1C2CCC1CCC2",
+    "scaffoldName": {
+      "fr": "Tropane",
+      "en": "Tropane"
+    }
+  },
+  "theophylline": {
+    "smiles": "Cn1c(=O)c2[nH]cnc2n(C)c1=O"
+  },
+  "montelukast": {
+    "smiles": "CC(C)(O)c1ccccc1CCC(SCC1(CC(O)=O)CC1)c1cccc(C=Cc2ccc3ccc(Cl)cc3n2)c1"
+  },
+  "fluticasone": {
+    "smiles": "CCC(=O)OC1(C(C)CC2C1(C)CC(O)C1(F)C2CC(F)C2=CC(=O)C=CC21C)C(=O)SCF",
+    "scaffoldSmiles": "C1CCC2C(C1)CCC1C2CCC2CCCC12",
+    "scaffoldName": {
+      "fr": "Stéroïde (noyau gonane)",
+      "en": "Steroid (gonane core)"
+    }
+  },
+  "budesonide": {
+    "smiles": "CCCC1OC2CC3C4CCC5=CC(=O)C=CC5(C)C4C(O)CC3(C)C2(O1)C(=O)CO",
+    "scaffoldSmiles": "C1CCC2C(C1)CCC1C2CCC2CCCC12",
+    "scaffoldName": {
+      "fr": "Stéroïde (noyau gonane)",
+      "en": "Steroid (gonane core)"
+    }
+  },
+  "beclometasone": {
+    "smiles": "CCC(=O)OCC(=O)C1(OC(=O)CC)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(Cl)C(O)CC21C",
+    "scaffoldSmiles": "C1CCC2C(C1)CCC1C2CCC2CCCC12",
+    "scaffoldName": {
+      "fr": "Stéroïde (noyau gonane)",
+      "en": "Steroid (gonane core)"
+    }
+  }
+}

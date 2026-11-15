@@ -48,7 +48,7 @@ const SUBJECTS = [
   { icon: '🦠', name: 'Parasitology - Mycology', year: '4th Year', active: true },
   { icon: '🧫', name: 'Medical Microbiology', year: '4th Year', active: false },
   { icon: '🧪', name: 'Pharmacology', year: '3rd Year', active: false },
-  { icon: '💊', name: 'Therapeutic Chemistry', year: '3rd Year', active: false },
+  { icon: '💊', name: 'Therapeutic Chemistry', year: '3rd Year', active: true },
   { icon: '🌾', name: 'Pharmacognosy', year: '3rd Year', active: false },
   { icon: '🌿', name: 'Pharmaceutical Botany', year: '2nd Year', active: false },
 ];
@@ -83,7 +83,7 @@ const FAQS = [
   },
   {
     q: 'Which subjects are available right now?',
-    a: 'Parasitology and Mycology (4th year) is playable now. Medical Microbiology, Pharmacology, Therapeutic Chemistry, Pharmacognosy and Pharmaceutical Botany are coming soon.',
+    a: 'Parasitology and Mycology (4th year) and Therapeutic Chemistry (3rd year) are playable now. Medical Microbiology, Pharmacology, Pharmacognosy and Pharmaceutical Botany are coming soon.',
   },
   {
     q: 'How does the scoring work?',
@@ -871,7 +871,7 @@ const LandingPage = ({ currentLang, theme, onLogin, onSignup, onViewPricing }) =
             <Reveal className="max-w-2xl">
               <h2 className="dl-display text-[1.75rem] font-bold leading-tight text-[#F2EFE6] sm:text-4xl">Built around your curriculum</h2>
               <p className="mt-4 text-[#F2EFE6]/75">
-                Parasitology and Mycology is open now. The other modules are being prepared, year by year.
+                Parasitology, Mycology and Therapeutic Chemistry are open now. The other modules are being prepared, year by year.
               </p>
             </Reveal>
             <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-5 lg:grid-cols-3">

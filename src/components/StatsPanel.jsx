@@ -32,7 +32,29 @@ const EMPTY_STATS = { totalGamesPlayed: 0, totalXP: 0, gameHistory: [], modeStat
 // Numéro de jour (calendrier local) pour comparer les dates sans souci d'heure d'été
 const dayIndex = (date) => Math.round(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / DAY_MS);
 
-const analyze = (stats, organisms) => {
+// Noms possibles d'une molécule (EN + FR), en minuscules, pour la retrouver dans l'historique
+const moleculeNames = (m) => {
+  const out = [];
+  const push = (v) => {
+    if (typeof v === 'string' && v.trim()) out.push(v.trim().toLowerCase());
+  };
+  if (m && typeof m === 'object') {
+    if (m.names && typeof m.names === 'object') {
+      push(m.names.en);
+      push(m.names.fr);
+    }
+    if (m.name && typeof m.name === 'object') {
+      push(m.name.en);
+      push(m.name.fr);
+    } else {
+      push(m.name);
+    }
+    push(m.drugName);
+  }
+  return out;
+};
+
+const analyze = (stats, organisms, molecules) => {
   const history = Array.isArray(stats.gameHistory) ? stats.gameHistory : [];
   // Une partie gagnée a toujours un score >= 100 ; perdue ou abandonnée = 0
   const solved = history.filter((g) => (g.score || 0) > 0);
@@ -59,6 +81,22 @@ const analyze = (stats, organisms) => {
   // Maîtrise du module : organismes différents identifiés / organismes jouables
   const solvedNames = new Set(Object.values(perOrganism).filter((p) => p.solved > 0).map((p) => p.name));
   const masteredCount = pool.filter((o) => solvedNames.has(o.names.en)).length;
+
+  // Maîtrise Chimie Thérapeutique : molécules différentes identifiées / molécules jouables
+  const solvedNamesLower = new Set([...solvedNames].map((n) => String(n).trim().toLowerCase()));
+  const chemPoolSize = molecules.length;
+  const chemMasteredCount = molecules.filter((m) => moleculeNames(m).some((n) => solvedNamesLower.has(n))).length;
+  const chemNameSet = new Set();
+  molecules.forEach((m) => moleculeNames(m).forEach((n) => chemNameSet.add(n)));
+  const chemHistory = history.filter(
+    (g) =>
+      g.module === 'therapeutic-chemistry' ||
+      g.subject === 'therapeutic-chemistry' ||
+      chemNameSet.has(String(g.drugName || '').trim().toLowerCase())
+  );
+  const chemAttempts = chemHistory.length;
+  const chemWins = chemHistory.filter((g) => (g.score || 0) > 0).length;
+  const chemAccuracy = chemAttempts ? Math.round((chemWins / chemAttempts) * 100) : null;
 
   // Précision par catégorie
   const categories = Object.keys(CATEGORY_LABELS)
@@ -125,6 +163,11 @@ const analyze = (stats, organisms) => {
     avgClues,
     poolSize: pool.length,
     masteredCount,
+    chemPoolSize,
+    chemMasteredCount,
+    chemAttempts,
+    chemWins,
+    chemAccuracy,
     categories,
     weak,
     last14,
@@ -151,6 +194,7 @@ const StatsPanel = ({
   user,
   userName,
   organisms = [],
+  molecules = [],
   onBack,
   onLogout,
   theme,
@@ -169,7 +213,7 @@ const StatsPanel = ({
   });
   const [photoFailed, setPhotoFailed] = useState(false);
 
-  const data = useMemo(() => analyze(stats, organisms), [stats, organisms]);
+  const data = useMemo(() => analyze(stats, organisms, molecules), [stats, organisms, molecules]);
 
   const level = Math.floor((stats.totalXP || 0) / 100) + 1;
   const xpIntoLevel = (stats.totalXP || 0) % 100;
@@ -178,6 +222,7 @@ const StatsPanel = ({
   const memberSince =
     user.metadata && user.metadata.creationTime ? new Date(user.metadata.creationTime).toLocaleDateString() : '—';
   const masteryPct = data.poolSize ? Math.round((data.masteredCount / data.poolSize) * 100) : 0;
+  const chemMasteryPct = data.chemPoolSize ? Math.round((data.chemMasteredCount / data.chemPoolSize) * 100) : 0;
   const maxDay = Math.max(1, ...data.last14.map((d) => d.count));
 
   const modeLabel = (mode) =>
@@ -350,7 +395,47 @@ const StatsPanel = ({
               </p>
             </div>
 
-            <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-[#F2EFE6]/20 p-4 text-center">
+            <div className="rounded-xl border border-[#B89A5A]/45 bg-[#0B0D0D]/35 p-4">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <p className="text-[11px] font-semibold tracking-[0.14em] text-[#B89A5A]">
+                    {t('3RD YEAR', '3ÈME ANNÉE')}
+                  </p>
+                  <h3 className="dl-display mt-1 text-lg font-bold text-[#F2EFE6]">
+                    💊 {t('Therapeutic Chemistry', 'Chimie Thérapeutique')}
+                  </h3>
+                </div>
+                <span className="dl-display text-2xl font-bold text-[#7fd1a6]">{chemMasteryPct}%</span>
+              </div>
+              <div
+                className="mt-3 h-3 overflow-hidden rounded-full bg-[#F2EFE6]/10"
+                role="progressbar"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={chemMasteryPct}
+                aria-label={t('Therapeutic Chemistry mastery', 'Maîtrise de la chimie thérapeutique')}
+              >
+                <div className="h-full rounded-full bg-[#2F7D5B] transition-all duration-700" style={{ width: `${chemMasteryPct}%` }} />
+              </div>
+              <p className="mt-2 text-sm text-[#F2EFE6]/65">
+                {molecules.length > 0
+                  ? t(
+                      `${data.chemMasteredCount} of ${data.chemPoolSize} molecules identified`,
+                      `${data.chemMasteredCount} molécules sur ${data.chemPoolSize} identifiées`
+                    )
+                  : t('Molecule list unavailable.', 'Liste de molécules indisponible.')}
+              </p>
+              {data.chemAttempts > 0 && (
+                <p className="mt-1 text-xs text-[#F2EFE6]/50">
+                  {t(
+                    `${data.chemAttempts} played · ${data.chemAccuracy}% accuracy`,
+                    `${data.chemAttempts} joués · ${data.chemAccuracy}% de réussite`
+                  )}
+                </p>
+              )}
+            </div>
+
+            <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-[#F2EFE6]/20 p-4 text-center md:col-span-2">
               <span className="text-3xl opacity-60" aria-hidden="true">
                 🧫
               </span>

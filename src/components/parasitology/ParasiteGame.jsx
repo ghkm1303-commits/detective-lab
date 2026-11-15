@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { checkGuess } from '../../utils/gameLogic';
+import { buildLessonMap } from '../../utils/parasiteLessons';
 import '../../tailwind.css';
 import '../../detective.css';
 
@@ -140,7 +141,9 @@ const ParasiteGame = ({ organisms, selectedClass, selectedFilters, selectedLesso
     let filteredPool;
 
     if (selectedLessons && selectedLessons.length > 0) {
-      filteredPool = organisms.filter(o => selectedLessons.includes(o.lessonId));
+      // Même numérotation des leçons que l'écran "Sélectionnez les Leçons" (Paludisme = leçon 8)
+      const lessonMap = buildLessonMap(organisms);
+      filteredPool = organisms.filter(o => selectedLessons.includes(lessonMap.get(o.id)));
     } else {
       filteredPool = organisms.filter(o => o.category !== 'entomology' && o.category !== 'overview');
       if (selectedClass) {
