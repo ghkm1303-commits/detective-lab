@@ -52,7 +52,27 @@
         "en": "Worldwide, especially tropics with poor sanitation",
         "fr": "Mondiale, surtout zones tropicales à assainissement précaire"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "entamoeba-coli",
@@ -98,7 +118,27 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "entamoeba-dispar",
@@ -144,7 +184,27 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "entamoeba-moshkovskii",
@@ -190,7 +250,27 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "entamoeba-hartmanni",
@@ -236,7 +316,27 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "entamoeba-polecki",
@@ -284,7 +384,27 @@
         "en": "Worldwide, more common where contact with pigs/monkeys occurs",
         "fr": "Mondiale, plus fréquente en cas de contact avec porcs/singes"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "entamoeba-gingivalis",
@@ -332,7 +452,27 @@
         "en": "Worldwide, correlates with poor oral hygiene",
         "fr": "Mondiale, corrélée à une hygiène bucco-dentaire précaire"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Entamoebidae",
+        "genus": "Entamoeba",
+        "species": [
+          "E. histolytica",
+          "E. dispar",
+          "E. moshkovskii",
+          "E. coli",
+          "E. hartmanni",
+          "E. polecki",
+          "E. gingivalis"
+        ]
+      }
     },
     {
       "id": "endolimax-nana",
@@ -378,7 +518,21 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Endamoebidae",
+        "genus": "Endolimax",
+        "species": [
+          "E. nana"
+        ]
+      }
     },
     {
       "id": "pseudolimax-butschlii",
@@ -424,7 +578,21 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Rhizopodea (Lobosea)",
+        "order": "Amoebida",
+        "family": "Endamoebidae",
+        "genus": "Pseudolimax (Iodamoeba)",
+        "species": [
+          "P. butschlii (I. bütschlii)"
+        ]
+      }
     },
     {
       "id": "naegleria-fowleri",
@@ -472,7 +640,21 @@
         "en": "Worldwide, warm freshwater bodies; most reported cases in the USA (41%), Pakistan (11%), Mexico (9%), India (7%), Australia (7%); peak in summer season",
         "fr": "Mondiale, eaux douces réchauffées ; la plupart des cas rapportés aux États-Unis (41%), au Pakistan (11%), au Mexique (9%), en Inde (7%), en Australie (7%) ; pic en saison estivale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Percolozoa",
+        "class": "Heterolobosea",
+        "order": "Schizopyrenida",
+        "family": "Vahlkampfiidae",
+        "genus": "Naegleria",
+        "species": [
+          "N. fowleri"
+        ]
+      }
     },
     {
       "id": "acanthamoeba-spp",
@@ -522,7 +704,23 @@
         "en": "Worldwide, present in virtually all environments (bottled water, Antarctic water, ice-cold Norwegian pools, sea, ocean sediments, beaches, stagnant waters, rivers, lakes, dust, soil, air, deserts)",
         "fr": "Mondiale, présente dans pratiquement tous les environnements (bouteilles d'eau, eau de l'Antarctique, piscines glacées de Norvège, mer, sédiments océaniques, plages, eaux stagnantes, rivières, lacs, poussière, terre, air, déserts)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Amoebozoa",
+        "class": "Discosea (Lobosea)",
+        "order": "Centramoebida",
+        "family": "Acanthamoebidae",
+        "genus": "Acanthamoeba",
+        "species": [
+          "A. castellanii",
+          "A. polyphaga",
+          "A. culbertsoni"
+        ]
+      }
     },
     {
       "id": "balamuthia-mandrillaris",
@@ -568,7 +766,21 @@
         "en": "Worldwide, rare",
         "fr": "Mondiale, rare"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Amoebozoa",
+        "class": "Lobosea",
+        "order": "Leptomyxida",
+        "family": "Balamuthiidae",
+        "genus": "Balamuthia",
+        "species": [
+          "B. mandrillaris"
+        ]
+      }
     },
     {
       "id": "giardia-intestinalis",
@@ -620,7 +832,21 @@
         "en": "Worldwide, common in travelers and daycare settings",
         "fr": "Mondiale, fréquente chez les voyageurs et en crèche"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Diplomonadida",
+        "family": "Hexamitidae",
+        "genus": "Giardia",
+        "species": [
+          "G. intestinalis (duodenalis, lamblia)"
+        ]
+      }
     },
     {
       "id": "trichomonas-vaginalis",
@@ -670,7 +896,23 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Trichomonadida",
+        "family": "Trichomonadidae",
+        "genus": "Trichomonas",
+        "species": [
+          "T. vaginalis",
+          "T. tenax",
+          "T. intestinalis"
+        ]
+      }
     },
     {
       "id": "balantidium-coli",
@@ -720,7 +962,21 @@
         "en": "Worldwide, associated with pig farming; prophylaxis includes avoiding raw/undercooked pork and veterinary control of meat",
         "fr": "Mondiale, associée à l'élevage porcin ; prophylaxie incluant l'évitement de la viande de porc crue/peu cuite et le contrôle vétérinaire des viandes"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Ciliophora",
+        "class": "Litostomatea",
+        "order": "Vestibuliferida",
+        "family": "Balantidiidae",
+        "genus": "Balantidium",
+        "species": [
+          "B. coli"
+        ]
+      }
     },
     {
       "id": "enteromonas-hominis",
@@ -766,7 +1022,21 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Diplomonadida",
+        "family": "Enteromonadidae",
+        "genus": "Enteromonas",
+        "species": [
+          "E. hominis"
+        ]
+      }
     },
     {
       "id": "dientamoeba-fragilis",
@@ -812,7 +1082,21 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Trichomonadida",
+        "family": "Dientamoebidae",
+        "genus": "Dientamoeba",
+        "species": [
+          "D. fragilis"
+        ]
+      }
     },
     {
       "id": "trichomonas-intestinalis",
@@ -858,7 +1142,23 @@
         "en": "Worldwide, more prevalent in hot/humid countries",
         "fr": "Mondiale, plus fréquent dans les pays chauds et humides"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Trichomonadida",
+        "family": "Trichomonadidae",
+        "genus": "Trichomonas",
+        "species": [
+          "T. vaginalis",
+          "T. tenax",
+          "T. intestinalis"
+        ]
+      }
     },
     {
       "id": "trichomonas-tenax",
@@ -904,7 +1204,23 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Trichomonadida",
+        "family": "Trichomonadidae",
+        "genus": "Trichomonas",
+        "species": [
+          "T. vaginalis",
+          "T. tenax",
+          "T. intestinalis"
+        ]
+      }
     },
     {
       "id": "chilomastix-mesnili",
@@ -950,7 +1266,21 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Retortamonadida",
+        "family": "Retortamonadidae",
+        "genus": "Chilomastix",
+        "species": [
+          "C. mesnili"
+        ]
+      }
     },
     {
       "id": "retortamonas-intestinalis",
@@ -996,7 +1326,21 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Zoomastigophora (Mastigophora = flagellés)",
+        "order": "Retortamonadida",
+        "family": "Retortamonadidae",
+        "genus": "Retortamonas",
+        "species": [
+          "R. intestinalis"
+        ]
+      }
     },
     {
       "id": "cryptosporidium-spp",
@@ -1048,7 +1392,25 @@
         "en": "Worldwide, major cause of waterborne outbreaks",
         "fr": "Mondiale, cause majeure d'épidémies hydriques"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Coccidea",
+        "order": {
+          "en": "Eucoccidiorida _(reclassified: Cryptogregarinae, closer to gregarines)_",
+          "fr": "Eucoccidiorida _(reclassé : Cryptogregarinae, plus proche des grégarines)_"
+        },
+        "family": "Cryptosporidiidae",
+        "genus": "Cryptosporidium",
+        "species": [
+          "C. parvum",
+          "C. hominis"
+        ]
+      }
     },
     {
       "id": "cystoisospora-belli",
@@ -1100,7 +1462,21 @@
         "en": "Tropics/subtropics, HIV-associated worldwide",
         "fr": "Zones tropicales/subtropicales, associée au VIH dans le monde"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Coccidea",
+        "order": "Eucoccidiorida",
+        "family": "Sarcocystidae",
+        "genus": "Cystoisospora",
+        "species": [
+          "C. belli (Isospora belli)"
+        ]
+      }
     },
     {
       "id": "cyclospora-cayetanensis",
@@ -1154,7 +1530,21 @@
         "en": "Worldwide, linked to imported fresh produce outbreaks",
         "fr": "Mondiale, liée à des épidémies sur produits frais importés"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Coccidea",
+        "order": "Eucoccidiorida",
+        "family": "Eimeriidae",
+        "genus": "Cyclospora",
+        "species": [
+          "C. cayetanensis"
+        ]
+      }
     },
     {
       "id": "sarcocystis-spp",
@@ -1204,7 +1594,22 @@
         "en": "Worldwide, higher in areas eating raw/undercooked meat",
         "fr": "Mondiale, plus fréquente là où la viande crue/peu cuite est consommée"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Coccidea",
+        "order": "Eucoccidiorida",
+        "family": "Sarcocystidae",
+        "genus": "Sarcocystis",
+        "species": [
+          "S. hominis",
+          "S. suihominis"
+        ]
+      }
     },
     {
       "id": "blastocystis-hominis",
@@ -1256,7 +1661,21 @@
         "en": "Worldwide, very common finding in stool exams",
         "fr": "Mondiale, découverte très fréquente à l'examen parasitologique des selles"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Stramenopiles (Heterokonta)",
+        "class": "Blastocystea",
+        "order": "Blastocystida",
+        "family": "Blastocystidae",
+        "genus": "Blastocystis",
+        "species": [
+          "B. hominis (sous-types ST1 à ST4)"
+        ]
+      }
     },
     {
       "id": "trypanosoma-brucei",
@@ -1308,7 +1727,23 @@
         "en": "Sub-Saharan Africa (gambiense: West/Central; rhodesiense: East Africa); distribution in limited foci overlapping tsetse fly habitats; main reservoir for T. b. gambiense is humans (animals secondary); for T. b. rhodesiense, wild/domestic herbivores are the main reservoir (humans secondary)",
         "fr": "Afrique subsaharienne (gambiense : Afrique de l'Ouest/Centrale ; rhodesiense : Afrique de l'Est) ; répartition en foyers limités superposés à l'habitat des glossines ; réservoir principal de T. b. gambiense : l'homme (animal secondaire) ; pour T. b. rhodesiense, les herbivores sauvages/domestiques sont le réservoir principal (homme secondaire)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Trypanosoma",
+        "species": [
+          "T. brucei gambiense",
+          "T. brucei rhodesiense",
+          "T. cruzi"
+        ]
+      }
     },
     {
       "id": "trypanosoma-cruzi",
@@ -1360,7 +1795,23 @@
         "en": "Latin America (Chagas disease) — southern United States, Central and South America; prevalence decreased from ~18 million to ~6-7 million infected between the early 1990s and 2010, incidence from 200,000 to 40,000 new cases/year (WHO/PAHO estimates); reservoir includes domestic animals (cats, dogs, goats, pigs, donkeys) and wild animals (opossum, armadillo, sloth, anteater, rodents, bats, primates)",
         "fr": "Amérique latine (maladie de Chagas) — sud des États-Unis, Amérique centrale et du Sud ; prévalence passée d'environ 18 millions à 6-7 millions de sujets infectés entre le début des années 1990 et 2010, incidence de 200 000 à 40 000 nouveaux cas/an (estimations OMS/OPS) ; réservoir incluant des animaux domestiques (chats, chiens, chèvres, porcs, ânes) et sauvages (opossum, tatou, paresseux, fourmilier, rongeurs, chauve-souris, primates)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Trypanosoma",
+        "species": [
+          "T. brucei gambiense",
+          "T. brucei rhodesiense",
+          "T. cruzi"
+        ]
+      }
     },
     {
       "id": "plasmodium-falciparum",
@@ -1420,7 +1871,25 @@
         "en": "Sub-Saharan Africa (90% of world's P. falciparum cases), tropical/inter-tropical zones worldwide. In Algeria: formerly autochthonous residual foci in the south, now eradicated (certified indemne of endemic malaria in 2019); current cases are imported, notably via the southern border (e.g. Tinzaouatine near Mali, In Guezzam near Niger)",
         "fr": "Afrique subsaharienne (90% des cas mondiaux de P. falciparum), zones tropicales/inter-tropicales mondiales. En Algérie : anciens foyers résiduels autochtones au sud, aujourd'hui éradiqués (certification indemne de paludisme endémique en 2019) ; les cas actuels sont importés, notamment via la frontière sud (ex. Tinzaouatine près du Mali, In Guezzam près du Niger)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Aconoidasida (Haemosporea)",
+        "order": "Haemosporida",
+        "family": "Plasmodiidae",
+        "genus": "Plasmodium",
+        "species": [
+          "P. falciparum",
+          "P. vivax",
+          "P. ovale",
+          "P. malariae",
+          "P. knowlesi"
+        ]
+      }
     },
     {
       "id": "plasmodium-vivax",
@@ -1480,7 +1949,25 @@
         "en": "More temperate-climate zones; formerly widespread across northern Algeria before the national eradication program (1968-1986)",
         "fr": "Zones à climat plus tempéré ; anciennement réparti sur tout le nord de l'Algérie avant le programme national d'éradication (1968-1986)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Aconoidasida (Haemosporea)",
+        "order": "Haemosporida",
+        "family": "Plasmodiidae",
+        "genus": "Plasmodium",
+        "species": [
+          "P. falciparum",
+          "P. vivax",
+          "P. ovale",
+          "P. malariae",
+          "P. knowlesi"
+        ]
+      }
     },
     {
       "id": "plasmodium-ovale",
@@ -1540,7 +2027,25 @@
         "en": "Mainly intertropical Africa",
         "fr": "Surtout Afrique intertropicale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Aconoidasida (Haemosporea)",
+        "order": "Haemosporida",
+        "family": "Plasmodiidae",
+        "genus": "Plasmodium",
+        "species": [
+          "P. falciparum",
+          "P. vivax",
+          "P. ovale",
+          "P. malariae",
+          "P. knowlesi"
+        ]
+      }
     },
     {
       "id": "plasmodium-malariae",
@@ -1600,7 +2105,25 @@
         "en": "Foci in all endemic zones worldwide",
         "fr": "Foyers dans toutes les zones d'endémie mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Aconoidasida (Haemosporea)",
+        "order": "Haemosporida",
+        "family": "Plasmodiidae",
+        "genus": "Plasmodium",
+        "species": [
+          "P. falciparum",
+          "P. vivax",
+          "P. ovale",
+          "P. malariae",
+          "P. knowlesi"
+        ]
+      }
     },
     {
       "id": "plasmodium-knowlesi",
@@ -1660,7 +2183,25 @@
         "en": "Southeast Asia; reservoir is the macaque monkey (only Plasmodium species with a non-human reservoir)",
         "fr": "Asie du Sud-Est ; réservoir constitué par le singe macaque (seule espèce de Plasmodium dont le réservoir n'est pas humain)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Aconoidasida (Haemosporea)",
+        "order": "Haemosporida",
+        "family": "Plasmodiidae",
+        "genus": "Plasmodium",
+        "species": [
+          "P. falciparum",
+          "P. vivax",
+          "P. ovale",
+          "P. malariae",
+          "P. knowlesi"
+        ]
+      }
     },
     {
       "id": "leishmania-donovani-infantum",
@@ -1712,7 +2253,27 @@
         "en": "Mediterranean basin, Latin America, South Asia, East Africa. In Algeria: first case in 1911 in Kabylie (Lemaire); endemic in the north (east and center, extending west), historical foci Tizi Ouzou, Bejaia, Jijel, Constantine, Blida, Cherchel, Medea, Skikda, M'Sila, Tipaza, with newer foci in Annaba, Collo, Chlef, Tlemcen, Oran — no longer described as isolated foci today",
         "fr": "Bassin méditerranéen, Amérique latine, Asie du Sud, Afrique de l'Est. En Algérie : premier cas en 1911 en Kabylie (Lemaire) ; sévit dans le nord (est et centre, avec extension vers l'ouest), foyers historiques Tizi Ouzou, Bejaia, Jijel, Constantine, Blida, Cherchel, Médéa, Skikda, M'Sila, Tipaza, avec de nouveaux foyers à Annaba, Collo, Chlef, Tlemcen, Oran — on ne parle plus de foyers particuliers aujourd'hui"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Leishmania",
+        "species": [
+          "L. donovani",
+          "L. infantum",
+          "L. major",
+          "L. tropica",
+          "L. killicki",
+          "L. aethiopica",
+          "L. braziliensis"
+        ]
+      }
     },
     {
       "id": "leishmania-major",
@@ -1758,7 +2319,27 @@
         "en": "Endemic on the northern Saharan fringe of Algeria, mainly the Biskra and Abadla foci, extending to the high plateaus; two major epidemics: M'sila 1983 (8000 cases), Ksar Chellala 1985 (7000 cases); newer foci in Batna, Medea, Tiaret, Bordj Bou Arreridj, Ghardaia",
         "fr": "Endémique sur la frange nord saharienne de l'Algérie, principalement les foyers de Biskra et Abadla, avec extension vers les hauts plateaux ; deux grandes épidémies : M'sila 1983 (8000 cas), Ksar Chellala 1985 (7000 cas) ; nouveaux foyers à Batna, Médéa, Tiaret, Bordj Bou Arreridj, Ghardaia"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Leishmania",
+        "species": [
+          "L. donovani",
+          "L. infantum",
+          "L. major",
+          "L. tropica",
+          "L. killicki",
+          "L. aethiopica",
+          "L. braziliensis"
+        ]
+      }
     },
     {
       "id": "leishmania-tropica-killicki",
@@ -1806,7 +2387,27 @@
         "en": "L. killicki: frequent in Morocco and Tunisia; emerging focus in Ghardaia, Algeria",
         "fr": "L. killicki : fréquente au Maroc et en Tunisie ; foyer émergent à Ghardaia, Algérie"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Leishmania",
+        "species": [
+          "L. donovani",
+          "L. infantum",
+          "L. major",
+          "L. tropica",
+          "L. killicki",
+          "L. aethiopica",
+          "L. braziliensis"
+        ]
+      }
     },
     {
       "id": "leishmania-aethiopica",
@@ -1852,7 +2453,27 @@
         "en": "East Africa (Ethiopia and neighboring highlands)",
         "fr": "Afrique de l'Est (Éthiopie et hauts plateaux voisins)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Leishmania",
+        "species": [
+          "L. donovani",
+          "L. infantum",
+          "L. major",
+          "L. tropica",
+          "L. killicki",
+          "L. aethiopica",
+          "L. braziliensis"
+        ]
+      }
     },
     {
       "id": "leishmania-braziliensis",
@@ -1898,7 +2519,27 @@
         "en": "Latin America (New World)",
         "fr": "Amérique latine (nouveau monde)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Sarcomastigophora",
+        "class": "Kinetoplastea (Zoomastigophora)",
+        "order": "Trypanosomatida",
+        "family": "Trypanosomatidae",
+        "genus": "Leishmania (Viannia)",
+        "species": [
+          "L. donovani",
+          "L. infantum",
+          "L. major",
+          "L. tropica",
+          "L. killicki",
+          "L. aethiopica",
+          "L. braziliensis"
+        ]
+      }
     },
     {
       "id": "toxoplasma-gondii",
@@ -1952,7 +2593,21 @@
         "en": "Worldwide (ubiquitous), affecting all homeothermic animals including humans; seroprevalence highly variable by country and even within a country, higher in warm/humid regions with abundant felids, lower in cold countries",
         "fr": "Mondiale (ubiquitaire), touchant tous les animaux homéothermes y compris l'homme ; séroprévalence très variable selon les pays et même à l'intérieur d'un même pays, plus élevée dans les régions chaudes et humides avec présence de félidés, plus faible dans les pays froids"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Protista (protozoa)",
+          "fr": "Protista (protozoaires)"
+        },
+        "phylum": "Apicomplexa",
+        "class": "Coccidea",
+        "order": "Eucoccidiorida",
+        "family": "Sarcocystidae",
+        "genus": "Toxoplasma",
+        "species": [
+          "T. gondii"
+        ]
+      }
     },
     {
       "id": "taenia-saginata",
@@ -2008,7 +2663,26 @@
         "en": "Worldwide (cosmopolitan), beef-consuming regions",
         "fr": "Mondiale (cosmopolite), régions consommatrices de bœuf"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Taenia",
+        "species": [
+          "T. saginata",
+          "T. solium"
+        ]
+      }
     },
     {
       "id": "taenia-solium",
@@ -2064,7 +2738,26 @@
         "en": "Worldwide (cosmopolitan), except in populations that do not eat pork; pork-consuming regions with poor sanitation (Latin America, Asia, Sub-Saharan Africa)",
         "fr": "Mondiale (cosmopolite), sauf chez les populations qui ne consomment pas de porc ; régions consommatrices de porc à assainissement précaire (Amérique latine, Asie, Afrique subsaharienne)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Taenia",
+        "species": [
+          "T. saginata",
+          "T. solium"
+        ]
+      }
     },
     {
       "id": "hymenolepis-nana",
@@ -2120,7 +2813,26 @@
         "en": "Worldwide (cosmopolitan), predominant in hot and humid countries with poor hygiene, especially in children in crowded settings",
         "fr": "Mondiale (cosmopolite), prédominante dans les pays chauds et humides à hygiène défectueuse, surtout chez l'enfant en milieu surpeuplé"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Hymenolepididae",
+        "genus": "Hymenolepis",
+        "species": [
+          "H. nana",
+          "H. diminuta"
+        ]
+      }
     },
     {
       "id": "diphyllobothrium-latum",
@@ -2176,7 +2888,25 @@
         "en": "Frequent in cold freshwater lake regions (United States, Northern Europe; also Scandinavia, Baltic, Great Lakes, Japan)",
         "fr": "Fréquente dans les régions de lacs d'eau froide (États-Unis, Europe du Nord ; également Scandinavie, Baltique, Grands Lacs, Japon)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Diphyllobothriidea _(anciennement Pseudophyllidea)_",
+        "family": "Diphyllobothriidae",
+        "genus": "Dibothriocephalus (Diphyllobothrium)",
+        "species": [
+          "D. latus"
+        ]
+      }
     },
     {
       "id": "dipylidium-caninum",
@@ -2230,7 +2960,25 @@
         "en": "Worldwide (cosmopolitan), wherever dogs/cats and fleas live close to humans",
         "fr": "Mondiale (cosmopolite), partout où chiens/chats et puces cohabitent avec l'homme"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Dipylidiidae",
+        "genus": "Dipylidium",
+        "species": [
+          "D. caninum"
+        ]
+      }
     },
     {
       "id": "hymenolepis-diminuta",
@@ -2284,7 +3032,26 @@
         "en": "Worldwide (cosmopolitan), wherever rodents and arthropods contaminate stored flour and cereals",
         "fr": "Mondiale (cosmopolite), partout où rongeurs et arthropodes contaminent farines et céréales stockées"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Hymenolepididae",
+        "genus": "Hymenolepis",
+        "species": [
+          "H. nana",
+          "H. diminuta"
+        ]
+      }
     },
     {
       "id": "echinococcus-granulosus",
@@ -2338,7 +3105,28 @@
         "en": "Cosmopolitan, with hyperendemic zones corresponding to sheep-raising areas (Mediterranean, Middle East, South America, Central Asia)",
         "fr": "Cosmopolite, avec des zones d'hyperendémie qui correspondent aux zones d'élevage (Méditerranée, Moyen-Orient, Amérique du Sud, Asie centrale)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Echinococcus",
+        "species": [
+          "E. granulosus",
+          "E. multilocularis",
+          "E. vogeli",
+          "E. oligarthra"
+        ]
+      }
     },
     {
       "id": "cysticercus-cellulosae",
@@ -2390,7 +3178,25 @@
         "en": "Latin America, Sub-Saharan Africa, Asia (see the adult cestodes course for the geographic distribution)",
         "fr": "Amérique latine, Afrique subsaharienne, Asie (voir le cours cestodes adultes pour la répartition géographique)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Taenia",
+        "species": [
+          "T. solium (larve : Cysticercus cellulosae)"
+        ]
+      }
     },
     {
       "id": "taenia-multiceps-coenurus",
@@ -2436,7 +3242,25 @@
         "en": "Sheep-raising regions of Africa",
         "fr": "Régions d'élevage ovin d'Afrique"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Taenia",
+        "species": [
+          "T. multiceps (larve : Coenurus cerebralis)"
+        ]
+      }
     },
     {
       "id": "sparganum",
@@ -2484,7 +3308,25 @@
         "en": "Frequent mainly in Asia (traditional poultice practices increase the risk), but exists elsewhere",
         "fr": "Fréquente principalement en Asie (les pratiques traditionnelles de cataplasme augmentent le risque), mais existe aussi ailleurs"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Diphyllobothriidea _(anciennement Pseudophyllidea)_",
+        "family": "Diphyllobothriidae",
+        "genus": "Spirometra",
+        "species": [
+          "S. mansoni (larve : sparganum)"
+        ]
+      }
     },
     {
       "id": "echinococcus-multilocularis",
@@ -2532,7 +3374,28 @@
         "en": "Northern hemisphere of the globe",
         "fr": "Hémisphère nord du globe"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Echinococcus",
+        "species": [
+          "E. granulosus",
+          "E. multilocularis",
+          "E. vogeli",
+          "E. oligarthra"
+        ]
+      }
     },
     {
       "id": "echinococcus-neotropical",
@@ -2578,7 +3441,28 @@
         "en": "Strictly limited to Latin America",
         "fr": "Strictement limitées à l'Amérique latine"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Cestoda (tapeworms)",
+          "fr": "Cestoda (vers rubanés)"
+        },
+        "subclass": "Eucestoda",
+        "order": "Cyclophyllidea",
+        "family": "Taeniidae",
+        "genus": "Echinococcus",
+        "species": [
+          "E. granulosus",
+          "E. multilocularis",
+          "E. vogeli",
+          "E. oligarthra"
+        ]
+      }
     },
     {
       "id": "schistosoma-mansoni",
@@ -2632,7 +3516,37 @@
         "en": "The most widespread schistosome in the world: tropical Africa (+++), east coast of Madagascar; the only American schistosomiasis (Antilles and South America); Arabian peninsula; (Asia)",
         "fr": "La schistosomose la plus répandue dans le monde : Afrique tropicale (+++), côte est de Madagascar ; seule schistosomose américaine (Antilles et Amérique du Sud) ; péninsule arabique ; (Asie)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": {
+          "en": "Diplostomida _(formerly Strigeidida, per molecular revisions)_",
+          "fr": "Diplostomida _(anciennement Strigeidida, selon révisions moléculaires)_"
+        },
+        "superfamily": "Schistosomatoidea",
+        "family": "Schistosomatidae",
+        "genus": "Schistosoma",
+        "species": [
+          "S. haematobium",
+          "S. mansoni",
+          "S. japonicum",
+          "S. mekongi",
+          "S. intercalatum",
+          "S. guineensis"
+        ]
+      }
     },
     {
       "id": "schistosoma-haematobium",
@@ -2686,7 +3600,37 @@
         "en": "All Africa, west coast of Madagascar, Mauritius; a few foci around the Mediterranean basin (Maghreb) and in the Near East; a focus discovered in 2011-2012 in southern Corsica, now well circumscribed (2015). Urogenital bilharziasis in Algeria (+++). Foci: Khemis El Kechna (Wadi El Hamiz, north; old active focus, studies 1987-1988); Tassili N'Ajjer (south: Djanet, Iherir, Tamadjert; active Saharan focus); El Harrach (current status unclear); Gué de Constantine (historical, probably extinct); Djidiouia, Relizane (old, extinct); Aguedal-Anefid (Béni Abbès region, old, extinct); Abadla, Biskra (mentioned, current status unclear)",
         "fr": "Toute l'Afrique, côte ouest de Madagascar, île Maurice ; quelques foyers sur le pourtour du bassin méditerranéen (Maghreb) et au Proche-Orient ; un foyer découvert en 2011-2012 dans le sud de la Corse, actuellement bien circonscrit (2015). Bilharziose urogénitale en Algérie (+++). Foyers : Khemis El Kechna (Wadi El Hamiz, nord ; foyer ancien actif, études 1987-1988) ; Tassili N'Ajjer (sud : Djanet, Iherir, Tamadjert ; foyer saharien actif) ; El Harrach (statut actuel non clairement décrit) ; Gué de Constantine (historique, probablement éteint) ; Djidiouia, Relizane (ancien, éteint) ; Aguedal-Anefid (région de Béni Abbès, ancien, éteint) ; Abadla, Biskra (mentionnés, statut actuel peu clair)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": {
+          "en": "Diplostomida _(formerly Strigeidida, per molecular revisions)_",
+          "fr": "Diplostomida _(anciennement Strigeidida, selon révisions moléculaires)_"
+        },
+        "superfamily": "Schistosomatoidea",
+        "family": "Schistosomatidae",
+        "genus": "Schistosoma",
+        "species": [
+          "S. haematobium",
+          "S. mansoni",
+          "S. japonicum",
+          "S. mekongi",
+          "S. intercalatum",
+          "S. guineensis"
+        ]
+      }
     },
     {
       "id": "schistosoma-japonicum",
@@ -2736,7 +3680,37 @@
         "en": "Strictly Asian: China, Taiwan, Philippines, Celebes (Sulawesi), Indonesia. Eradicated from Japan, it only keeps the country's name",
         "fr": "Strictement asiatique : Chine, Taïwan, Philippines, Célèbes (Sulawesi), Indonésie. Éradiquée du Japon, elle ne garde de ce pays que le nom"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": {
+          "en": "Diplostomida _(formerly Strigeidida, per molecular revisions)_",
+          "fr": "Diplostomida _(anciennement Strigeidida, selon révisions moléculaires)_"
+        },
+        "superfamily": "Schistosomatoidea",
+        "family": "Schistosomatidae",
+        "genus": "Schistosoma",
+        "species": [
+          "S. haematobium",
+          "S. mansoni",
+          "S. japonicum",
+          "S. mekongi",
+          "S. intercalatum",
+          "S. guineensis"
+        ]
+      }
     },
     {
       "id": "schistosoma-mekongi",
@@ -2786,7 +3760,37 @@
         "en": "Strictly Asian: limited foci in Thailand, at the borders of Laos and Cambodia (along the Mekong)",
         "fr": "Strictement asiatique : foyers limités en Thaïlande, aux confins du Laos et du Cambodge (le long du Mékong)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": {
+          "en": "Diplostomida _(formerly Strigeidida, per molecular revisions)_",
+          "fr": "Diplostomida _(anciennement Strigeidida, selon révisions moléculaires)_"
+        },
+        "superfamily": "Schistosomatoidea",
+        "family": "Schistosomatidae",
+        "genus": "Schistosoma",
+        "species": [
+          "S. haematobium",
+          "S. mansoni",
+          "S. japonicum",
+          "S. mekongi",
+          "S. intercalatum",
+          "S. guineensis"
+        ]
+      }
     },
     {
       "id": "schistosoma-intercalatum",
@@ -2838,7 +3842,37 @@
         "en": "Central Africa: Democratic Republic of the Congo (S. intercalatum)",
         "fr": "Afrique centrale : République démocratique du Congo (S. intercalatum)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": {
+          "en": "Diplostomida _(formerly Strigeidida, per molecular revisions)_",
+          "fr": "Diplostomida _(anciennement Strigeidida, selon révisions moléculaires)_"
+        },
+        "superfamily": "Schistosomatoidea",
+        "family": "Schistosomatidae",
+        "genus": "Schistosoma",
+        "species": [
+          "S. haematobium",
+          "S. mansoni",
+          "S. japonicum",
+          "S. mekongi",
+          "S. intercalatum",
+          "S. guineensis"
+        ]
+      }
     },
     {
       "id": "schistosoma-guineensis",
@@ -2890,7 +3924,37 @@
         "en": "West equatorial Africa: Central African Republic, Republic of the Congo, Equatorial Guinea, Cameroon, Gabon, Nigeria, Angola, Chad and São Tomé (S. guineensis)",
         "fr": "Afrique équatoriale de l'Ouest : République centrafricaine, République du Congo, Guinée équatoriale, Cameroun, Gabon, Nigeria, Angola, Tchad et Sao Tomé (S. guineensis)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": {
+          "en": "Diplostomida _(formerly Strigeidida, per molecular revisions)_",
+          "fr": "Diplostomida _(anciennement Strigeidida, selon révisions moléculaires)_"
+        },
+        "superfamily": "Schistosomatoidea",
+        "family": "Schistosomatidae",
+        "genus": "Schistosoma",
+        "species": [
+          "S. haematobium",
+          "S. mansoni",
+          "S. japonicum",
+          "S. mekongi",
+          "S. intercalatum",
+          "S. guineensis"
+        ]
+      }
     },
     {
       "id": "fasciola-hepatica",
@@ -2944,7 +4008,30 @@
         "en": "Cosmopolitan zoonosis with seasonal transmission, present in all livestock-raising regions: Europe, Asia, Pacific, North Africa; high prevalence in Egypt, Iran, Argentina and the Andean countries (Bolivia, Peru: up to 70% of school children, mean 10.5%). In Algeria: Jijel (+++), El Kala, Constantine; disease increasing with global warming. F. hepatica is adapted to temperate zones (mostly seen in Europe in sheep and cattle)",
         "fr": "Zoonose cosmopolite à transmission saisonnière, présente dans toutes les régions d'élevage : Europe, Asie, Pacifique, Afrique du Nord ; forte prévalence en Égypte, Iran, Argentine et pays andins (Bolivie, Pérou : jusqu'à 70 % des enfants d'âge scolaire, en moyenne 10,5 %). En Algérie : Jijel (+++), El Kala, Constantine ; maladie en évolution à cause du réchauffement climatique. F. hepatica est adaptée aux zones tempérées (surtout observée en Europe chez les moutons et bovins)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Echinostomida",
+        "superfamily": "Echinostomatoidea",
+        "family": "Fasciolidae",
+        "genus": "Fasciola",
+        "species": [
+          "F. hepatica",
+          "F. gigantica"
+        ]
+      }
     },
     {
       "id": "opisthorchis-spp",
@@ -2992,7 +4079,30 @@
         "en": "Southeast Asia (O. viverrini: prevalence up to 80% in some regions), Eastern Europe/Russia (O. felineus); can be met in immigrants and travelers",
         "fr": "Asie du Sud-Est (O. viverrini : prévalence pouvant atteindre 80 % dans certaines régions), Europe de l'Est/Russie (O. felineus) ; peut être rencontrée chez les immigrés et les voyageurs"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Opisthorchiida",
+        "superfamily": "Opisthorchioidea",
+        "family": "Opisthorchiidae",
+        "genus": "Opisthorchis",
+        "species": [
+          "O. viverrini",
+          "O. felineus"
+        ]
+      }
     },
     {
       "id": "paragonimus-westermani",
@@ -3040,7 +4150,31 @@
         "en": "Cosmopolitan zoonosis but 90% of cases in Asia. P. westermani: Asia (Thailand, Korea, Japan, Taiwan); P. africanus: Africa (Cameroon, Nigeria, Liberia, Côte d'Ivoire [Lauzoua island]); P. mexicanus: from Mexico to Brazil; P. kellicotti: North America",
         "fr": "Zoonose cosmopolite mais 90 % des cas en Asie. P. westermani : Asie (Thaïlande, Corée, Japon, Taïwan) ; P. africanus : Afrique (Cameroun, Nigeria, Libéria, Côte d'Ivoire [île de Lauzoua]) ; P. mexicanus : du Mexique au Brésil ; P. kellicotti : Amérique du Nord"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Plagiorchiida",
+        "family": "Troglotrematidae",
+        "genus": "Paragonimus",
+        "species": [
+          "P. westermani",
+          "P. africanus",
+          "P. mexicanus",
+          "P. kellicotti"
+        ]
+      }
     },
     {
       "id": "fasciola-gigantica",
@@ -3086,7 +4220,30 @@
         "en": "Central Africa, West Pacific and Far East; mainly tropical and subtropical zones of Africa and Asia",
         "fr": "Afrique centrale, Pacifique Ouest et Extrême-Orient ; principalement zones tropicales et subtropicales d'Afrique et d'Asie"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Echinostomida",
+        "superfamily": "Echinostomatoidea",
+        "family": "Fasciolidae",
+        "genus": "Fasciola",
+        "species": [
+          "F. hepatica",
+          "F. gigantica"
+        ]
+      }
     },
     {
       "id": "dicrocoelium-dendriticum",
@@ -3132,7 +4289,28 @@
         "en": "Cosmopolitan",
         "fr": "Cosmopolite"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Plagiorchiida",
+        "family": "Dicrocoeliidae",
+        "genus": "Dicrocoelium",
+        "species": [
+          "D. dendriticum"
+        ]
+      }
     },
     {
       "id": "clonorchis-sinensis",
@@ -3180,7 +4358,29 @@
         "en": "Southeast Asia (disease of the Far East, prevalence up to 80% in some regions); can be met in immigrants and travelers",
         "fr": "Asie du Sud-Est (maladie d'Extrême-Orient, prévalence pouvant atteindre 80 % dans certaines régions) ; peut être rencontrée chez les immigrés et les voyageurs"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Opisthorchiida",
+        "superfamily": "Opisthorchioidea",
+        "family": "Opisthorchiidae",
+        "genus": "Clonorchis",
+        "species": [
+          "C. sinensis"
+        ]
+      }
     },
     {
       "id": "fasciolopsis-buski",
@@ -3226,7 +4426,29 @@
         "en": "Asia (public health problem)",
         "fr": "Asie (problème de santé publique)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Echinostomida",
+        "superfamily": "Echinostomatoidea",
+        "family": "Fasciolidae",
+        "genus": "Fasciolopsis",
+        "species": [
+          "F. buski"
+        ]
+      }
     },
     {
       "id": "heterophyes-heterophyes",
@@ -3272,7 +4494,28 @@
         "en": "Mediterranean rim",
         "fr": "Pourtour méditerranéen"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Platyhelminthes (flatworms)",
+          "fr": "Platyhelminthes (Plathelminthes → vers plats)"
+        },
+        "class": {
+          "en": "Trematoda (related to flukes)",
+          "fr": "Trematoda (apparentés aux douves)"
+        },
+        "subclass": {
+          "en": "Digenea (**complex cycle with a mollusc as intermediate host**)",
+          "fr": "Digenea (**parasites à cycle complexe avec HI mollusque**)"
+        },
+        "order": "Opisthorchiida",
+        "family": "Heterophyidae",
+        "genus": "Heterophyes",
+        "species": [
+          "H. heterophyes"
+        ]
+      }
     },
     {
       "id": "enterobius-vermicularis",
@@ -3324,7 +4567,21 @@
         "en": "Worldwide (cosmopolitan), very frequent; the most common helminth infection in developed countries",
         "fr": "Mondiale (cosmopolite), très fréquente ; helminthiase la plus fréquente dans les pays développés"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Ascaridida",
+        "family": "Oxyuridae",
+        "genus": "Enterobius",
+        "species": [
+          "E. vermicularis"
+        ]
+      }
     },
     {
       "id": "trichuris-trichiura",
@@ -3374,7 +4631,21 @@
         "en": "Worldwide (cosmopolitan), tropics and subtropics with poor sanitation",
         "fr": "Mondiale (cosmopolite), zones tropicales et subtropicales à assainissement précaire"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Enoplea",
+        "order": "Trichocephalida",
+        "family": "Trichuridae",
+        "genus": "Trichuris",
+        "species": [
+          "T. trichiura"
+        ]
+      }
     },
     {
       "id": "ascaris-lumbricoides",
@@ -3426,7 +4697,21 @@
         "en": "Worldwide, very frequent in tropical countries (especially with poor sanitation) - the most common human helminth infection",
         "fr": "Mondiale, très fréquente dans les pays tropicaux (surtout à assainissement précaire) - helminthiase humaine la plus fréquente"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Ascaridida",
+        "family": "Ascarididae",
+        "genus": "Ascaris",
+        "species": [
+          "A. lumbricoides"
+        ]
+      }
     },
     {
       "id": "trichinella-spiralis",
@@ -3480,7 +4765,26 @@
         "en": "Worldwide (Trichinella species are found everywhere and infect all warm-blooded mammals); human trichinellosis follows eating habits and taboos - common where raw or undercooked meat is eaten; endemic in central and eastern Europe, America and Asia",
         "fr": "Mondiale (les espèces du genre Trichinella se retrouvent partout et infectent tous les mammifères à sang chaud) ; la trichinellose humaine suit les habitudes et les interdits alimentaires - répandue là où l'on consomme de la viande crue ou peu cuite ; endémique en Europe centrale et orientale, en Amérique et en Asie"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Enoplea",
+        "order": "Trichocephalida",
+        "family": "Trichinellidae",
+        "genus": "Trichinella",
+        "species": [
+          "T. spiralis",
+          "T. britovi",
+          "T. nelsoni",
+          "T. pseudospiralis",
+          "T. murrelli",
+          "T. nativa"
+        ]
+      }
     },
     {
       "id": "dracunculus-medinensis",
@@ -3534,7 +4838,21 @@
         "en": "Until the 1970s very widespread in Sahelian Africa, the Middle East and western India; the WHO 'water decade' (1980-1990) started a spectacular decrease. In 2020 only 5 African countries were still endemic (Angola, Chad, Ethiopia, Mali, South Sudan). Dracunculiasis will be the first parasitic disease to be eradicated",
         "fr": "Jusqu'aux années 1970, très répandue en Afrique sahélienne, au Moyen-Orient et atteignant l'ouest de l'Inde ; la « décennie de l'eau » de l'OMS (1980-1990) a amorcé une décroissance spectaculaire. En 2020, seuls 5 pays africains étaient encore endémiques (Angola, Tchad, Éthiopie, Mali, Soudan du Sud). La dracunculose sera la première maladie parasitaire éradiquée"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Camallanida",
+        "family": "Dracunculidae",
+        "genus": "Dracunculus",
+        "species": [
+          "D. medinensis"
+        ]
+      }
     },
     {
       "id": "toxocara-spp",
@@ -3588,7 +4906,22 @@
         "en": "Worldwide (cosmopolitan)",
         "fr": "Mondiale (cosmopolite)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Ascaridida",
+        "family": "Toxocaridae",
+        "genus": "Toxocara",
+        "species": [
+          "T. canis",
+          "T. cati"
+        ]
+      }
     },
     {
       "id": "ancylostoma-duodenale",
@@ -3642,7 +4975,23 @@
         "en": "Endemic in hot and humid regions; A. duodenale in Asia, more common in Mediterranean zones (southern Europe, North Africa, Middle East)",
         "fr": "Endémique dans les régions chaudes et humides ; A. duodenale en Asie, plus commun dans les zones méditerranéennes (Europe du Sud, Afrique du Nord, Moyen-Orient)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Strongylida",
+        "superfamily": "Ancylostomatoidea",
+        "family": "Ancylostomatidae",
+        "genus": "Ancylostoma",
+        "species": [
+          "A. duodenale",
+          "N. americanus"
+        ]
+      }
     },
     {
       "id": "necator-americanus",
@@ -3696,7 +5045,23 @@
         "en": "Endemic in hot and humid regions; N. americanus prevalent in sub-Saharan Africa and tropical America, notably Central and South America",
         "fr": "Endémique dans les régions chaudes et humides ; N. americanus prévalent en Afrique subsaharienne et en Amérique tropicale, notamment en Amérique centrale et du Sud"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Strongylida",
+        "superfamily": "Ancylostomatoidea",
+        "family": "Ancylostomatidae",
+        "genus": "Necator",
+        "species": [
+          "A. duodenale",
+          "N. americanus"
+        ]
+      }
     },
     {
       "id": "strongyloides-stercoralis",
@@ -3750,7 +5115,22 @@
         "en": "Hot and humid regions of the world (Antilles, tropical Africa, North Africa, Madagascar, Central and South America, southern Europe, Near East, Southeast Asia); in Algeria a few cases (El Hadjar / Annaba)",
         "fr": "Régions chaudes et humides du globe (Antilles, Afrique tropicale, Afrique du Nord, Madagascar, Amérique centrale et du Sud, Europe du Sud, Proche-Orient, Asie du Sud-Est) ; en Algérie quelques cas (El Hadjar / Annaba)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Rhabditida",
+        "family": "Strongyloididae",
+        "genus": "Strongyloides",
+        "species": [
+          "S. stercoralis",
+          "S. fuelleborni"
+        ]
+      }
     },
     {
       "id": "wuchereria-bancrofti",
@@ -3800,7 +5180,22 @@
         "en": "The most frequent lymphatic filariasis: the whole intertropical zone (Caribbean, Latin America, Africa, India, Southeast Asia and Pacific islands); the variety pacifica in Oceania",
         "fr": "La plus fréquente des filarioses lymphatiques : toute la zone intertropicale (Caraïbes, Amérique latine, Afrique, Inde, Asie du Sud-Est et îles du Pacifique) ; la variété pacifica en Océanie"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Spirurida",
+        "superfamily": "Filarioidea",
+        "family": "Onchocercidae",
+        "genus": "Wuchereria",
+        "species": [
+          "W. bancrofti"
+        ]
+      }
     },
     {
       "id": "brugia-malayi",
@@ -3852,7 +5247,23 @@
         "en": "Exclusively Asian (Southeast Asia, India, Sri Lanka, Korea and China); important parasite of Asia",
         "fr": "Exclusivement asiatique (Asie du Sud-Est, Inde, Sri Lanka, Corée et Chine) ; important parasite d'Asie"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Spirurida",
+        "superfamily": "Filarioidea",
+        "family": "Onchocercidae",
+        "genus": "Brugia",
+        "species": [
+          "B. malayi",
+          "B. timori"
+        ]
+      }
     },
     {
       "id": "loa-loa",
@@ -3906,7 +5317,22 @@
         "en": "Limited to the great African forest, from Guinea in the north to Uganda in the east, without reaching the Indian Ocean. Hyperendemic zones: forest areas of Cameroon, Nigeria, Gabon, Democratic Republic of the Congo, Equatorial Guinea and Republic of the Congo",
         "fr": "Limitée à la grande forêt africaine, de la Guinée au nord jusqu'en Ouganda à l'est, sans atteindre l'océan Indien. Zones d'hyperendémie : zones forestières du Cameroun, du Nigeria, du Gabon, de la République démocratique du Congo, de la Guinée équatoriale et de la République du Congo"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Spirurida",
+        "superfamily": "Filarioidea",
+        "family": "Onchocercidae",
+        "genus": "Loa",
+        "species": [
+          "L. loa"
+        ]
+      }
     },
     {
       "id": "onchocerca-volvulus",
@@ -3960,7 +5386,22 @@
         "en": "The African focus is the most important: from the pre-Saharan Sahel to Angola and Tanzania; hyperendemic regions in Burkina Faso, Ghana and Côte d'Ivoire. The American focus is less extensive: Mexico, Guatemala, Venezuela, Dutch Guiana. Yemen focus (sowda). In Burkina Faso, before control programmes, among 4 million inhabitants there were 400,000 infected people, of whom 40,000 were blind",
         "fr": "Le foyer africain est le plus important : du Sahel présaharien jusqu'en Angola et la Tanzanie ; régions hyperendémiques au Burkina Faso, au Ghana et en Côte d'Ivoire. Le foyer américain est moins étendu : Mexique, Guatemala, Venezuela, Guyane hollandaise. Foyer du Yémen (sowda). Au Burkina Faso, sur une population de 4 millions d'habitants, on comptait avant les programmes de lutte 400 000 onchocerquiens, dont 40 000 aveugles"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Spirurida",
+        "superfamily": "Filarioidea",
+        "family": "Onchocercidae",
+        "genus": "Onchocerca",
+        "species": [
+          "O. volvulus"
+        ]
+      }
     },
     {
       "id": "mansonella-spp",
@@ -4006,7 +5447,24 @@
         "en": "M. perstans: sub-Saharan Africa and America; M. ozzardi: America; M. streptocerca: central Africa",
         "fr": "M. perstans : Afrique subsaharienne et Amérique ; M. ozzardi : Amérique ; M. streptocerca : Afrique centrale"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Spirurida",
+        "superfamily": "Filarioidea",
+        "family": "Onchocercidae",
+        "genus": "Mansonella",
+        "species": [
+          "M. perstans",
+          "M. ozzardi",
+          "M. streptocerca"
+        ]
+      }
     },
     {
       "id": "brugia-timori",
@@ -4056,7 +5514,23 @@
         "en": "Islands of southeastern Indonesia, in particular Timor and neighboring islands",
         "fr": "Îles du Sud-Est de l'Indonésie, en particulier Timor et les îles voisines"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Nematoda (roundworms)",
+          "fr": "Nematoda (Némathelminthes → vers ronds)"
+        },
+        "class": "Chromadorea",
+        "order": "Spirurida",
+        "superfamily": "Filarioidea",
+        "family": "Onchocercidae",
+        "genus": "Brugia",
+        "species": [
+          "B. malayi",
+          "B. timori"
+        ]
+      }
     },
     {
       "id": "sarcoptes-scabiei",
@@ -4106,7 +5580,25 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Arachnida (mites and ticks)",
+          "fr": "Arachnida (acariens et tiques)"
+        },
+        "subclass": "Acari",
+        "order": "Astigmata",
+        "family": "Sarcoptidae",
+        "genus": "Sarcoptes",
+        "species": [
+          "S. scabiei var. hominis"
+        ]
+      }
     },
     {
       "id": "demodex-spp",
@@ -4152,7 +5644,26 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Arachnida (mites and ticks)",
+          "fr": "Arachnida (acariens et tiques)"
+        },
+        "subclass": "Acari",
+        "order": "Prostigmata",
+        "family": "Demodicidae",
+        "genus": "Demodex",
+        "species": [
+          "D. folliculorum",
+          "D. brevis"
+        ]
+      }
     },
     {
       "id": "ixodidae",
@@ -4198,7 +5709,26 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Arachnida (mites and ticks)",
+          "fr": "Arachnida (acariens et tiques)"
+        },
+        "subclass": "Acari",
+        "order": "Ixodida",
+        "family": "Ixodidae",
+        "genus": "Ixodes, Rhipicephalus",
+        "species": [
+          "I. ricinus",
+          "R. sanguineus"
+        ]
+      }
     },
     {
       "id": "argasidae",
@@ -4244,7 +5774,26 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Arachnida (mites and ticks)",
+          "fr": "Arachnida (acariens et tiques)"
+        },
+        "subclass": "Acari",
+        "order": "Ixodida",
+        "family": "Argasidae",
+        "genus": "Argas, Ornithodoros",
+        "species": [
+          "O. moubata",
+          "O. erraticus"
+        ]
+      }
     },
     {
       "id": "anopheles-spp",
@@ -4290,7 +5839,26 @@
         "en": "Worldwide, malaria-endemic and filariasis-endemic regions",
         "fr": "Mondiale, régions d'endémie palustre et filarienne"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Culicidae",
+        "genus": "Anopheles",
+        "species": [
+          "A. gambiae",
+          "A. funestus",
+          "A. labranchiae"
+        ]
+      }
     },
     {
       "id": "culex-spp",
@@ -4336,7 +5904,25 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Culicidae",
+        "genus": "Culex",
+        "species": [
+          "C. pipiens",
+          "C. quinquefasciatus"
+        ]
+      }
     },
     {
       "id": "aedes-spp",
@@ -4382,7 +5968,25 @@
         "en": "Worldwide, tropical/subtropical regions for yellow fever/dengue transmission",
         "fr": "Mondiale, régions tropicales/subtropicales pour la transmission de la fièvre jaune/dengue"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Culicidae",
+        "genus": "Aedes",
+        "species": [
+          "A. aegypti",
+          "A. albopictus"
+        ]
+      }
     },
     {
       "id": "phlebotomus-spp",
@@ -4428,7 +6032,26 @@
         "en": "Old World (Algeria and Mediterranean basin among others)",
         "fr": "Ancien monde (dont l'Algérie et le bassin méditerranéen)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Psychodidae",
+        "genus": "Phlebotomus",
+        "species": [
+          "P. papatasi",
+          "P. perniciosus",
+          "P. longicuspis"
+        ]
+      }
     },
     {
       "id": "simulium-spp",
@@ -4474,7 +6097,24 @@
         "en": "Sub-Saharan Africa (riverine areas)",
         "fr": "Afrique subsaharienne (zones riveraines)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Simuliidae",
+        "genus": "Simulium",
+        "species": [
+          "S. damnosum"
+        ]
+      }
     },
     {
       "id": "chrysops-spp",
@@ -4520,7 +6160,25 @@
         "en": "Central and West Africa rainforest belt",
         "fr": "Ceinture forestière d'Afrique centrale et de l'Ouest"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Tabanidae",
+        "genus": "Chrysops",
+        "species": [
+          "C. silacea",
+          "C. dimidiata"
+        ]
+      }
     },
     {
       "id": "glossina-spp",
@@ -4566,7 +6224,25 @@
         "en": "Sub-Saharan Africa",
         "fr": "Afrique subsaharienne"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Glossinidae",
+        "genus": "Glossina",
+        "species": [
+          "G. palpalis",
+          "G. morsitans"
+        ]
+      }
     },
     {
       "id": "lucilia-calliphora",
@@ -4612,7 +6288,25 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Calliphoridae",
+        "genus": "Lucilia, Calliphora",
+        "species": [
+          "L. sericata",
+          "C. vicina"
+        ]
+      }
     },
     {
       "id": "dermatobia-hominis",
@@ -4658,7 +6352,24 @@
         "en": "Africa",
         "fr": "Afrique"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Oestridae",
+        "genus": "Dermatobia",
+        "species": [
+          "D. hominis"
+        ]
+      }
     },
     {
       "id": "cordylobia-anthropophaga",
@@ -4704,7 +6415,24 @@
         "en": "Africa; also described in the Americas",
         "fr": "Afrique ; également décrite en Amérique"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Calliphoridae",
+        "genus": "Cordylobia",
+        "species": [
+          "C. anthropophaga"
+        ]
+      }
     },
     {
       "id": "hypoderma-bovis",
@@ -4750,7 +6478,25 @@
         "en": "Cattle-raising regions worldwide",
         "fr": "Régions d'élevage bovin dans le monde"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Oestridae",
+        "genus": "Hypoderma",
+        "species": [
+          "H. bovis",
+          "H. lineatum"
+        ]
+      }
     },
     {
       "id": "oestrus-ovis",
@@ -4796,7 +6542,24 @@
         "en": "Sheep-raising regions worldwide",
         "fr": "Régions d'élevage ovin dans le monde"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Diptera",
+        "family": "Oestridae",
+        "genus": "Oestrus",
+        "species": [
+          "O. ovis"
+        ]
+      }
     },
     {
       "id": "xenopsylla-cheopis",
@@ -4842,7 +6605,27 @@
         "en": "Worldwide, plague-endemic foci",
         "fr": "Mondiale, foyers d'endémie pesteuse"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Siphonaptera (fleas)",
+          "fr": "Siphonaptera (puces)"
+        },
+        "family": "Pulicidae",
+        "genus": "Xenopsylla",
+        "species": [
+          "X. cheopis"
+        ]
+      }
     },
     {
       "id": "pulex-irritans",
@@ -4888,7 +6671,27 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Siphonaptera (fleas)",
+          "fr": "Siphonaptera (puces)"
+        },
+        "family": "Pulicidae",
+        "genus": "Pulex",
+        "species": [
+          "P. irritans"
+        ]
+      }
     },
     {
       "id": "ctenocephalides-canis",
@@ -4934,7 +6737,28 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Siphonaptera (fleas)",
+          "fr": "Siphonaptera (puces)"
+        },
+        "family": "Pulicidae",
+        "genus": "Ctenocephalides",
+        "species": [
+          "C. canis",
+          "C. felis"
+        ]
+      }
     },
     {
       "id": "tunga-penetrans",
@@ -4980,7 +6804,27 @@
         "en": "Intertropical Africa, Central and South America",
         "fr": "Afrique intertropicale, Amérique centrale et du Sud"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Siphonaptera (fleas)",
+          "fr": "Siphonaptera (puces)"
+        },
+        "family": "Tungidae",
+        "genus": "Tunga",
+        "species": [
+          "T. penetrans"
+        ]
+      }
     },
     {
       "id": "cimex-spp",
@@ -5026,7 +6870,25 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Hemiptera",
+        "family": "Cimicidae",
+        "genus": "Cimex",
+        "species": [
+          "C. lectularius",
+          "C. hemipterus"
+        ]
+      }
     },
     {
       "id": "triatoma-rhodnius",
@@ -5072,7 +6934,26 @@
         "en": "Latin America",
         "fr": "Amérique latine"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": "Hemiptera",
+        "family": "Reduviidae (sous-famille Triatominae)",
+        "genus": "Triatoma, Rhodnius, Panstrongylus",
+        "species": [
+          "T. infestans",
+          "R. prolixus",
+          "P. megistus"
+        ]
+      }
     },
     {
       "id": "pediculus-capitis",
@@ -5118,7 +6999,28 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Phthiraptera (Anoplura = lice)",
+          "fr": "Phthiraptera (Anoploures = poux)"
+        },
+        "family": "Pediculidae",
+        "genus": "Pediculus",
+        "species": [
+          "P. humanus capitis",
+          "P. humanus corporis"
+        ]
+      }
     },
     {
       "id": "pediculus-corporis",
@@ -5164,7 +7066,28 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Phthiraptera (Anoplura = lice)",
+          "fr": "Phthiraptera (Anoploures = poux)"
+        },
+        "family": "Pediculidae",
+        "genus": "Pediculus",
+        "species": [
+          "P. humanus capitis",
+          "P. humanus corporis"
+        ]
+      }
     },
     {
       "id": "phthirius-pubis",
@@ -5210,7 +7133,27 @@
         "en": "Worldwide",
         "fr": "Mondiale"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": "Animalia",
+        "phylum": {
+          "en": "Arthropoda",
+          "fr": "Arthropoda (arthropodes)"
+        },
+        "class": {
+          "en": "Insecta",
+          "fr": "Insecta (insectes)"
+        },
+        "order": {
+          "en": "Phthiraptera (Anoplura = lice)",
+          "fr": "Phthiraptera (Anoploures = poux)"
+        },
+        "family": "Pthiridae",
+        "genus": "Phthirius",
+        "species": [
+          "P. pubis (P. inguinalis)"
+        ]
+      }
     },
     {
       "id": "mycology-introduction",
@@ -5324,7 +7267,30 @@
         "en": "Worldwide (cosmopolitan)",
         "fr": "Mondiale (cosmopolite)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": {
+          "en": "Deuteromycotina (Basidiomycota for the sexual form)",
+          "fr": "Deuteromycotina (Basidiomycota pour la forme sexuée)"
+        },
+        "class": "Blastomycetes",
+        "order": "Cryptococcales",
+        "family": "Cryptococcaceae",
+        "genus": "Candida",
+        "species": [
+          "C. albicans",
+          "C. glabrata",
+          "C. tropicalis",
+          "C. parapsilosis",
+          "C. krusei",
+          "C. kefyr",
+          "C. auris"
+        ]
+      }
     },
     {
       "id": "malassezia-spp",
@@ -5374,7 +7340,24 @@
         "en": "Worldwide, more frequent in hot and humid conditions",
         "fr": "Mondiale, plus fréquente en climat chaud et humide"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Basidiomycota",
+        "class": "Malasseziomycetes",
+        "order": "Malasseziales",
+        "family": "Malasseziaceae",
+        "genus": "Malassezia",
+        "species": [
+          "M. furfur",
+          "M. globosa",
+          "M. restricta",
+          "M. sympodialis"
+        ]
+      }
     },
     {
       "id": "cryptococcus-neoformans",
@@ -5426,7 +7409,25 @@
         "en": "Worldwide (C. neoformans ubiquitous); C. gattii in tropical/subtropical zones (Africa, Southeast Asia, Australia, Southern California, Colombia, Pacific Northwest)",
         "fr": "Mondiale (C. neoformans ubiquitaire) ; C. gattii en zones tropicales/subtropicales (Afrique, Asie du Sud-Est, Australie, Californie du Sud, Colombie, Nord-Ouest du Pacifique)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": {
+          "en": "Deuteromycotina (Basidiomycota for the sexual form)",
+          "fr": "Deuteromycotina (Basidiomycota pour la forme sexuée)"
+        },
+        "class": "Blastomycetes",
+        "order": "Cryptococcales",
+        "family": "Cryptococcaceae",
+        "genus": "Cryptococcus",
+        "species": [
+          "C. neoformans",
+          "C. gattii"
+        ]
+      }
     },
     {
       "id": "pneumocystis-jirovecii",
@@ -5478,7 +7479,21 @@
         "en": "Worldwide (cosmopolitan)",
         "fr": "Mondiale (cosmopolite)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota (Taphrinomycotina)",
+        "class": "Pneumocystidomycetes",
+        "order": "Pneumocystidales",
+        "family": "Pneumocystidaceae",
+        "genus": "Pneumocystis",
+        "species": [
+          "P. jirovecii"
+        ]
+      }
     },
     {
       "id": "microsporidia-spp",
@@ -5530,7 +7545,22 @@
         "en": "Worldwide, mainly in immunocompromised patients (AIDS)",
         "fr": "Mondiale, surtout chez le patient immunodéprimé (SIDA)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Microsporidiomycota",
+        "order": "Microsporidia",
+        "genus": "Enterocytozoon, Encephalitozoon",
+        "species": [
+          "Enterocytozoon bieneusi",
+          "Encephalitozoon intestinalis",
+          "E. hellem",
+          "E. cuniculi"
+        ]
+      }
     },
     {
       "id": "dermatophytes",
@@ -5586,7 +7616,32 @@
         "en": "Worldwide; some species cosmopolitan (N. gypsea, M. audouinii, E. floccosum), others restricted: T. concentricum (Far East, Tokelau), M. ferrugineum (Asia, Central Africa), T. schoenleinii (Mediterranean rim), T. soudanense (West Africa)",
         "fr": "Mondiale ; certaines espèces cosmopolites (N. gypsea, M. audouinii, E. floccosum), d'autres à répartition limitée : T. concentricum (Extrême-Orient, Tokelau), M. ferrugineum (Asie, Afrique centrale), T. schoenleinii (rive méditerranéenne), T. soudanense (Afrique occidentale)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Onygenales",
+        "family": "Arthrodermataceae",
+        "genus": "Trichophyton, Microsporum, Epidermophyton",
+        "species": [
+          "T. rubrum",
+          "T. interdigitale",
+          "T. mentagrophytes",
+          "T. violaceum",
+          "T. tonsurans",
+          "T. schoenleinii",
+          "T. soudanense",
+          "T. verrucosum",
+          "M. canis",
+          "M. audouinii",
+          "E. floccosum",
+          "Nannizzia gypsea"
+        ]
+      }
     },
     {
       "id": "aspergillus-spp",
@@ -5640,7 +7695,25 @@
         "en": "Worldwide (ubiquitous environmental mould)",
         "fr": "Mondiale (moisissure environnementale ubiquitaire)"
       },
-      "eosinophilia": true
+      "eosinophilia": true,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Eurotiales",
+        "family": "Aspergillaceae",
+        "genus": "Aspergillus",
+        "species": [
+          "A. fumigatus",
+          "A. flavus",
+          "A. niger",
+          "A. terreus",
+          "A. nidulans"
+        ]
+      }
     },
     {
       "id": "mucorales",
@@ -5696,7 +7769,23 @@
         "en": "Worldwide; increased incidence in uncontrolled diabetics and immunosuppressed; surge during the COVID-19 pandemic",
         "fr": "Mondiale ; incidence accrue chez le diabétique déséquilibré et l'immunodéprimé ; recrudescence pendant la pandémie de COVID-19"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Mucoromycota",
+        "class": "Mucoromycetes",
+        "order": "Mucorales",
+        "family": "Mucoraceae, Lichtheimiaceae, Saksenaeaceae",
+        "genus": "Rhizopus, Mucor, Rhizomucor, Lichtheimia, Saksenaea",
+        "species": [
+          "R. arrhizus (oryzae)",
+          "M. racemosus",
+          "L. corymbifera"
+        ]
+      }
     },
     {
       "id": "fusarium-spp",
@@ -5750,7 +7839,24 @@
         "en": "Worldwide (cosmopolitan)",
         "fr": "Mondiale (cosmopolite)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Sordariomycetes",
+        "order": "Hypocreales",
+        "family": "Nectriaceae",
+        "genus": "Fusarium",
+        "species": [
+          "F. solani",
+          "F. oxysporum",
+          "F. verticillioides",
+          "F. moniliforme"
+        ]
+      }
     },
     {
       "id": "madurella-mycetomatis",
@@ -5800,7 +7906,23 @@
         "en": "Dry tropical zones between 15° S and 30° N with a long dry season; fungal mycetomas more frequent in more humid zones. North-tropical Africa (Senegal, Mali, Niger, Chad, Sudan), Latin America (Mexico, Brazil), Asia (India, where first described); rare cases in temperate regions (southern USA, Middle East, Europe)",
         "fr": "Zones tropicales sèches entre 15° S et 30° N avec une longue saison sèche ; mycétomes fongiques plus fréquents dans les zones plus humides. Afrique nord-tropicale (Sénégal, Mali, Niger, Tchad, Soudan), Amérique latine (Mexique, Brésil), Asie (Inde, où la maladie a été décrite pour la première fois) ; quelques cas en régions tempérées (sud des États-Unis, Moyen-Orient, Europe)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Sordariomycetes",
+        "order": "Sordariales",
+        "genus": "Madurella",
+        "species": [
+          "M. mycetomatis",
+          "M. grisea",
+          "Leptosphaeria senegalensis",
+          "Scedosporium apiospermum"
+        ]
+      }
     },
     {
       "id": "actinomadura-madurae",
@@ -5850,7 +7972,24 @@
         "en": "Dry tropical zones (15° S-30° N); actinomycetomas more frequent in semi-arid regions; Africa, Latin America, India; in Algeria A. madurae (bacterial form) predominates, mainly in the north",
         "fr": "Zones tropicales sèches (15° S-30° N) ; actinomycétomes plus fréquents dans les régions semi-arides ; Afrique, Amérique latine, Inde ; en Algérie A. madurae (forme bactérienne) prédomine, surtout au nord"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Bacteria",
+          "fr": "Bacteria (bactéries)"
+        },
+        "phylum": "Actinobacteria (Actinomycetota)",
+        "class": "Actinomycetia",
+        "order": "Streptosporangiales",
+        "family": "Thermomonosporaceae",
+        "genus": "Actinomadura",
+        "species": [
+          "A. madurae",
+          "A. pelletieri",
+          "Nocardia brasiliensis",
+          "Streptomyces somaliensis"
+        ]
+      }
     },
     {
       "id": "sporothrix-schenckii",
@@ -5904,7 +8043,27 @@
         "en": "Rare in semi-arid regions, almost disappeared from Europe, sporadic in Algeria; still frequent in tropical and subtropical zones: Central America (Mexico, Costa Rica, Guatemala), South America (Brazil, Venezuela, Peru), South Africa, Japan, New Caledonia, USA",
         "fr": "Peu observée dans les régions semi-arides, presque disparue d'Europe, sporadique en Algérie ; encore fréquente en zones tropicales et subtropicales : Amérique centrale (Mexique, Costa Rica, Guatemala), Amérique du Sud (Brésil, Venezuela, Pérou), Afrique du Sud, Japon, Nouvelle-Calédonie, États-Unis"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Sordariomycetes",
+        "order": "Microascales _(Ophiostomatales selon la classification récente)_",
+        "family": "Ophiostomataceae",
+        "genus": "Sporothrix",
+        "species": [
+          "S. schenckii",
+          "S. brasiliensis",
+          "S. globosa",
+          "S. luriei",
+          "S. mexicana",
+          "S. albicans",
+          "S. inflata"
+        ]
+      }
     },
     {
       "id": "histoplasma-capsulatum-capsulatum",
@@ -5956,7 +8115,22 @@
         "en": "All continents except Antarctica; endemic in eastern USA, south-east Mexico, Central and South America",
         "fr": "Tous les continents sauf l'Antarctique ; endémique dans l'Est des États-Unis, le sud-est du Mexique, l'Amérique centrale et du Sud"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Onygenales",
+        "family": "Ajellomycetaceae",
+        "genus": "Histoplasma",
+        "species": [
+          "H. capsulatum var. capsulatum",
+          "H. capsulatum var. duboisii"
+        ]
+      }
     },
     {
       "id": "histoplasma-capsulatum-duboisii",
@@ -6008,7 +8182,22 @@
         "en": "Limited to the African continent and Madagascar",
         "fr": "Limitée au continent africain et à Madagascar"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Onygenales",
+        "family": "Ajellomycetaceae",
+        "genus": "Histoplasma",
+        "species": [
+          "H. capsulatum var. capsulatum",
+          "H. capsulatum var. duboisii"
+        ]
+      }
     },
     {
       "id": "blastomyces-dermatitidis",
@@ -6058,7 +8247,21 @@
         "en": "Endemic in North America",
         "fr": "Endémique sur le continent nord-américain"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Onygenales",
+        "family": "Ajellomycetaceae",
+        "genus": "Blastomyces",
+        "species": [
+          "B. dermatitidis"
+        ]
+      }
     },
     {
       "id": "coccidioides-spp",
@@ -6110,7 +8313,22 @@
         "en": "Endemic in America (North, Central, South) — real public health problem (Arizona, California)",
         "fr": "Endémique en Amérique (Nord, centrale et du Sud) — réel problème de santé publique (Arizona, Californie)"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Onygenales",
+        "family": "Onygenaceae",
+        "genus": "Coccidioides",
+        "species": [
+          "C. immitis",
+          "C. posadasii"
+        ]
+      }
     },
     {
       "id": "paracoccidioides-brasiliensis",
@@ -6160,7 +8378,21 @@
         "en": "South American continent only; Brazil records 80% of reported cases",
         "fr": "Uniquement sur le continent sud-américain ; le Brésil enregistre 80 % des cas répertoriés"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Onygenales",
+        "family": "Ajellomycetaceae",
+        "genus": "Paracoccidioides",
+        "species": [
+          "P. brasiliensis"
+        ]
+      }
     },
     {
       "id": "talaromyces-marneffei",
@@ -6214,7 +8446,21 @@
         "en": "Endemic in Southeast Asia: Thailand, Vietnam, Myanmar, Taiwan…",
         "fr": "Endémique en Asie du Sud-Est : Thaïlande, Vietnam, Myanmar, Taïwan…"
       },
-      "eosinophilia": false
+      "eosinophilia": false,
+      "classification": {
+        "kingdom": {
+          "en": "Fungi",
+          "fr": "Fungi (champignons)"
+        },
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "order": "Eurotiales",
+        "family": "Trichocomaceae",
+        "genus": "Talaromyces",
+        "species": [
+          "T. marneffei (anciennement Penicillium marneffei)"
+        ]
+      }
     }
   ]
 }
